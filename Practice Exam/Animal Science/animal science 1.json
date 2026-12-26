@@ -1,0 +1,4556 @@
+{
+  "id": "animal-science-1",
+  "title": "Animal Science PRC Board Exam Reviewer",
+  "tag": "Anatomy and Physiology",
+  "description": "This examination covers the anatomy and physiology of farm animals, including commonly used animal science terminologies, digestive, nervous, endocrine, cardiovascular, respiratory, excretory, and reproductive systems. It also focuses on the structures and functions of major organs, physiological processes, hormonal regulation, digestion and nutrient absorption, blood circulation, respiration, urine formation, reproduction, body temperature regulation, homeostasis, metabolism, thermoregulation, and the physiological and behavioral responses of farm animals to environmental challenges, including heat stress, cold stress, and adaptation to tropical conditions.",
+  "sections": [
+    {
+      "title": "Part 1. Commonly Used Term in Farm Animals",
+      "description": "This examination covers the basic terminologies used in animal science, including the identification of male, female, and young farm animals; livestock grouping; reproductive terms; animal production; breeding practices; and common management procedures. It emphasizes essential concepts and vocabulary involving cattle, swine, goats, sheep, horses, and poultry relevant to the Agriculture Licensure Examination (AgLE).",
+      "questions": [
+        {
+          "question": "What is the term used to describe a mature male cattle primarily used for breeding purposes?",
+          "choices": [
+            "Bull",
+            "Steer",
+            "Ox",
+            "Heifer"
+          ],
+          "answer": "Bull"
+        },
+        {
+          "question": "What is a mature female cattle that has given birth to at least one calf called?",
+          "choices": [
+            "Cow",
+            "Heifer",
+            "Calf",
+            "Steer"
+          ],
+          "answer": "Cow"
+        },
+        {
+          "question": "What is the term for a young female cattle that has not yet given birth?",
+          "choices": [
+            "Heifer",
+            "Cow",
+            "Dam",
+            "Calf"
+          ],
+          "answer": "Heifer"
+        },
+        {
+          "question": "A castrated male cattle raised primarily for beef production is called a:",
+          "choices": [
+            "Steer",
+            "Bull",
+            "Heifer",
+            "Cow"
+          ],
+          "answer": "Steer"
+        },
+        {
+          "question": "What is the term for a castrated male cattle trained or used for draft purposes?",
+          "choices": [
+            "Ox",
+            "Bull",
+            "Calf",
+            "Heifer"
+          ],
+          "answer": "Ox"
+        },
+        {
+          "question": "What is the term for a young cattle, regardless of sex, before reaching maturity?",
+          "choices": [
+            "Calf",
+            "Heifer",
+            "Steer",
+            "Bull"
+          ],
+          "answer": "Calf"
+        },
+        {
+          "question": "What is a mature male pig used for breeding called?",
+          "choices": [
+            "Boar",
+            "Barrow",
+            "Gilt",
+            "Sow"
+          ],
+          "answer": "Boar"
+        },
+        {
+          "question": "What is a mature female pig that has given birth to one or more litters called?",
+          "choices": [
+            "Sow",
+            "Gilt",
+            "Barrow",
+            "Boar"
+          ],
+          "answer": "Sow"
+        },
+        {
+          "question": "What is the term for a young female pig that has not yet farrowed?",
+          "choices": [
+            "Gilt",
+            "Sow",
+            "Barrow",
+            "Boar"
+          ],
+          "answer": "Gilt"
+        },
+        {
+          "question": "A male pig that has been castrated before reaching sexual maturity is called a:",
+          "choices": [
+            "Barrow",
+            "Stag",
+            "Boar",
+            "Gilt"
+          ],
+          "answer": "Barrow"
+        },
+        {
+          "question": "What is the term for a male pig castrated after reaching sexual maturity?",
+          "choices": [
+            "Stag",
+            "Barrow",
+            "Gilt",
+            "Sow"
+          ],
+          "answer": "Stag"
+        },
+        {
+          "question": "What is the process of giving birth in swine called?",
+          "choices": [
+            "Farrowing",
+            "Calving",
+            "Lambing",
+            "Kidding"
+          ],
+          "answer": "Farrowing"
+        },
+        {
+          "question": "What is the term for a group of piglets born from one sow at one farrowing?",
+          "choices": [
+            "Litter",
+            "Flock",
+            "Herd",
+            "Brood"
+          ],
+          "answer": "Litter"
+        },
+        {
+          "question": "What is the mature male sheep used for breeding called?",
+          "choices": [
+            "Ram",
+            "Ewe",
+            "Wether",
+            "Lamb"
+          ],
+          "answer": "Ram"
+        },
+        {
+          "question": "What is a mature female sheep called?",
+          "choices": [
+            "Ewe",
+            "Ram",
+            "Wether",
+            "Buck"
+          ],
+          "answer": "Ewe"
+        },
+        {
+          "question": "A castrated male sheep is known as a:",
+          "choices": [
+            "Wether",
+            "Ram",
+            "Ewe",
+            "Lamb"
+          ],
+          "answer": "Wether"
+        },
+        {
+          "question": "What is a young sheep called?",
+          "choices": [
+            "Lamb",
+            "Kid",
+            "Calf",
+            "Foal"
+          ],
+          "answer": "Lamb"
+        },
+        {
+          "question": "What is the term for giving birth in sheep?",
+          "choices": [
+            "Lambing",
+            "Farrowing",
+            "Kidding",
+            "Calving"
+          ],
+          "answer": "Lambing"
+        },
+        {
+          "question": "What is a mature male goat called?",
+          "choices": [
+            "Buck",
+            "Doe",
+            "Wether",
+            "Kid"
+          ],
+          "answer": "Buck"
+        },
+        {
+          "question": "What is a mature female goat called?",
+          "choices": [
+            "Doe",
+            "Buck",
+            "Wether",
+            "Ram"
+          ],
+          "answer": "Doe"
+        },
+        {
+          "question": "What is a young goat called?",
+          "choices": [
+            "Kid",
+            "Lamb",
+            "Calf",
+            "Piglet"
+          ],
+          "answer": "Kid"
+        },
+        {
+          "question": "What is the process of giving birth in goats called?",
+          "choices": [
+            "Kidding",
+            "Lambing",
+            "Farrowing",
+            "Calving"
+          ],
+          "answer": "Kidding"
+        },
+        {
+          "question": "What is a castrated male goat called?",
+          "choices": [
+            "Wether",
+            "Buck",
+            "Doe",
+            "Kid"
+          ],
+          "answer": "Wether"
+        },
+        {
+          "question": "What is a mature male horse used for breeding called?",
+          "choices": [
+            "Stallion",
+            "Mare",
+            "Gelding",
+            "Filly"
+          ],
+          "answer": "Stallion"
+        },
+        {
+          "question": "What is a mature female horse called?",
+          "choices": [
+            "Mare",
+            "Stallion",
+            "Colt",
+            "Gelding"
+          ],
+          "answer": "Mare"
+        },
+        {
+          "question": "What is a castrated male horse called?",
+          "choices": [
+            "Gelding",
+            "Stallion",
+            "Colt",
+            "Filly"
+          ],
+          "answer": "Gelding"
+        },
+        {
+          "question": "What is a young male horse generally called?",
+          "choices": [
+            "Colt",
+            "Filly",
+            "Mare",
+            "Gelding"
+          ],
+          "answer": "Colt"
+        },
+        {
+          "question": "What is a young female horse generally called?",
+          "choices": [
+            "Filly",
+            "Colt",
+            "Stallion",
+            "Gelding"
+          ],
+          "answer": "Filly"
+        },
+        {
+          "question": "What is a young horse, regardless of sex, called?",
+          "choices": [
+            "Foal",
+            "Kid",
+            "Lamb",
+            "Calf"
+          ],
+          "answer": "Foal"
+        },
+        {
+          "question": "What is the process of giving birth in horses called?",
+          "choices": [
+            "Foaling",
+            "Calving",
+            "Lambing",
+            "Farrowing"
+          ],
+          "answer": "Foaling"
+        },
+        {
+          "question": "What is a mature male chicken called?",
+          "choices": [
+            "Rooster",
+            "Hen",
+            "Pullet",
+            "Capon"
+          ],
+          "answer": "Rooster"
+        },
+        {
+          "question": "What is a mature female chicken called?",
+          "choices": [
+            "Hen",
+            "Rooster",
+            "Cockerel",
+            "Capon"
+          ],
+          "answer": "Hen"
+        },
+        {
+          "question": "What is a young female chicken that has not yet started laying eggs called?",
+          "choices": [
+            "Pullet",
+            "Hen",
+            "Cockerel",
+            "Capon"
+          ],
+          "answer": "Pullet"
+        },
+        {
+          "question": "What is a young male chicken called?",
+          "choices": [
+            "Cockerel",
+            "Pullet",
+            "Hen",
+            "Capon"
+          ],
+          "answer": "Cockerel"
+        },
+        {
+          "question": "What is a castrated male chicken called?",
+          "choices": [
+            "Capon",
+            "Cockerel",
+            "Rooster",
+            "Pullet"
+          ],
+          "answer": "Capon"
+        },
+        {
+          "question": "What is the general term for a newly hatched chicken?",
+          "choices": [
+            "Chick",
+            "Pullet",
+            "Hen",
+            "Cockerel"
+          ],
+          "answer": "Chick"
+        },
+        {
+          "question": "What is a group of chickens maintained together commonly called?",
+          "choices": [
+            "Flock",
+            "Herd",
+            "Litter",
+            "Shoal"
+          ],
+          "answer": "Flock"
+        },
+        {
+          "question": "What is the term for the production and laying of eggs by poultry?",
+          "choices": [
+            "Ovulation and oviposition",
+            "Farrowing and lactation",
+            "Calving and weaning",
+            "Molting and gestation"
+          ],
+          "answer": "Ovulation and oviposition"
+        },
+        {
+          "question": "What is the term for the period when birds naturally shed and replace their feathers?",
+          "choices": [
+            "Molting",
+            "Brooding",
+            "Incubation",
+            "Candling"
+          ],
+          "answer": "Molting"
+        },
+        {
+          "question": "What is the process of providing heat and care to newly hatched chicks called?",
+          "choices": [
+            "Brooding",
+            "Molting",
+            "Oviposition",
+            "Fertilization"
+          ],
+          "answer": "Brooding"
+        },
+        {
+          "question": "What is the process of maintaining eggs under suitable temperature and humidity until hatching?",
+          "choices": [
+            "Incubation",
+            "Brooding",
+            "Candling",
+            "Molting"
+          ],
+          "answer": "Incubation"
+        },
+        {
+          "question": "What is the examination of eggs using light to determine their development called?",
+          "choices": [
+            "Candling",
+            "Brooding",
+            "Incubation",
+            "Debeaking"
+          ],
+          "answer": "Candling"
+        },
+        {
+          "question": "What is the term for the removal or trimming of a portion of the beak in poultry?",
+          "choices": [
+            "Beak trimming",
+            "Debudding",
+            "Dubbing",
+            "Docking"
+          ],
+          "answer": "Beak trimming"
+        },
+        {
+          "question": "What is the term for the removal of the comb and wattles of poultry?",
+          "choices": [
+            "Dubbing",
+            "Debeaking",
+            "Docking",
+            "Dehorning"
+          ],
+          "answer": "Dubbing"
+        },
+        {
+          "question": "What is the general term for a group of cattle maintained together?",
+          "choices": [
+            "Herd",
+            "Flock",
+            "Litter",
+            "Brood"
+          ],
+          "answer": "Herd"
+        },
+        {
+          "question": "What is the term for a group of sheep or goats maintained together?",
+          "choices": [
+            "Flock",
+            "Herd",
+            "Litter",
+            "Swarm"
+          ],
+          "answer": "Flock"
+        },
+        {
+          "question": "What is the term for a group of pigs maintained together?",
+          "choices": [
+            "Herd",
+            "Flock",
+            "Brood",
+            "Colony"
+          ],
+          "answer": "Herd"
+        },
+        {
+          "question": "What is the term for the biological process of giving birth in mammals?",
+          "choices": [
+            "Parturition",
+            "Fertilization",
+            "Ovulation",
+            "Implantation"
+          ],
+          "answer": "Parturition"
+        },
+        {
+          "question": "What is the period during which a female mammal carries its developing young in the uterus?",
+          "choices": [
+            "Gestation",
+            "Lactation",
+            "Estrus",
+            "Ovulation"
+          ],
+          "answer": "Gestation"
+        },
+        {
+          "question": "What is the period during which a female animal produces and secretes milk?",
+          "choices": [
+            "Lactation",
+            "Gestation",
+            "Estrus",
+            "Parturition"
+          ],
+          "answer": "Lactation"
+        },
+        {
+          "question": "What is the process of separating young animals from their mothers and stopping their dependence on maternal milk?",
+          "choices": [
+            "Weaning",
+            "Farrowing",
+            "Lactation",
+            "Ovulation"
+          ],
+          "answer": "Weaning"
+        },
+        {
+          "question": "What is the period when a female animal is sexually receptive to mating?",
+          "choices": [
+            "Estrus",
+            "Anestrus",
+            "Gestation",
+            "Lactation"
+          ],
+          "answer": "Estrus"
+        },
+        {
+          "question": "What is the term for the release of a mature egg cell from the ovary?",
+          "choices": [
+            "Ovulation",
+            "Fertilization",
+            "Implantation",
+            "Menstruation"
+          ],
+          "answer": "Ovulation"
+        },
+        {
+          "question": "What is the term for the union of the male and female gametes?",
+          "choices": [
+            "Fertilization",
+            "Ovulation",
+            "Implantation",
+            "Parturition"
+          ],
+          "answer": "Fertilization"
+        },
+        {
+          "question": "What is the period when a female animal is not showing regular estrous cycles?",
+          "choices": [
+            "Anestrus",
+            "Estrus",
+            "Proestrus",
+            "Metestrus"
+          ],
+          "answer": "Anestrus"
+        },
+        {
+          "question": "What is the term for the act of mating between male and female animals?",
+          "choices": [
+            "Copulation",
+            "Parturition",
+            "Ovulation",
+            "Lactation"
+          ],
+          "answer": "Copulation"
+        },
+        {
+          "question": "What is the term for the male animal selected and used for breeding?",
+          "choices": [
+            "Sire",
+            "Dam",
+            "Progeny",
+            "Offspring"
+          ],
+          "answer": "Sire"
+        },
+        {
+          "question": "What is the term for the female parent of an animal?",
+          "choices": [
+            "Dam",
+            "Sire",
+            "Bull",
+            "Progeny"
+          ],
+          "answer": "Dam"
+        },
+        {
+          "question": "What is the term for the male parent of an animal?",
+          "choices": [
+            "Sire",
+            "Dam",
+            "Doe",
+            "Heifer"
+          ],
+          "answer": "Sire"
+        },
+        {
+          "question": "What is the term for the offspring produced by a particular animal?",
+          "choices": [
+            "Progeny",
+            "Ancestor",
+            "Sire",
+            "Dam"
+          ],
+          "answer": "Progeny"
+        },
+        {
+          "question": "What is the term for the number of offspring produced by a female animal in one reproductive event?",
+          "choices": [
+            "Litter size",
+            "Birth weight",
+            "Weaning weight",
+            "Dressing percentage"
+          ],
+          "answer": "Litter size"
+        },
+        {
+          "question": "What is the term for the removal of the testes of a male animal?",
+          "choices": [
+            "Castration",
+            "Spaying",
+            "Dehorning",
+            "Docking"
+          ],
+          "answer": "Castration"
+        },
+        {
+          "question": "What is the surgical removal of the ovaries, usually with the uterus, in a female animal commonly called?",
+          "choices": [
+            "Spaying",
+            "Castration",
+            "Dehorning",
+            "Branding"
+          ],
+          "answer": "Spaying"
+        },
+        {
+          "question": "What is the removal of horns from an animal after they have developed called?",
+          "choices": [
+            "Dehorning",
+            "Disbudding",
+            "Docking",
+            "Castration"
+          ],
+          "answer": "Dehorning"
+        },
+        {
+          "question": "What is the removal or destruction of horn-producing tissue before horns develop called?",
+          "choices": [
+            "Disbudding",
+            "Dehorning",
+            "Branding",
+            "Tattooing"
+          ],
+          "answer": "Disbudding"
+        },
+        {
+          "question": "What is the removal of a portion of an animal's tail called?",
+          "choices": [
+            "Docking",
+            "Castration",
+            "Dehorning",
+            "Branding"
+          ],
+          "answer": "Docking"
+        },
+        {
+          "question": "What is the process of permanently marking livestock using heated or cold instruments called?",
+          "choices": [
+            "Branding",
+            "Tattooing",
+            "Tagging",
+            "Docking"
+          ],
+          "answer": "Branding"
+        },
+        {
+          "question": "What is the process of placing permanent identification marks under the skin using ink and needles called?",
+          "choices": [
+            "Tattooing",
+            "Branding",
+            "Ear tagging",
+            "Docking"
+          ],
+          "answer": "Tattooing"
+        },
+        {
+          "question": "What is the attachment of an identification tag to the ear of livestock called?",
+          "choices": [
+            "Ear tagging",
+            "Branding",
+            "Tattooing",
+            "Disbudding"
+          ],
+          "answer": "Ear tagging"
+        },
+        {
+          "question": "What is the term for the first milk produced by a mammal immediately after giving birth?",
+          "choices": [
+            "Colostrum",
+            "Skim milk",
+            "Whey",
+            "Cream"
+          ],
+          "answer": "Colostrum"
+        },
+        {
+          "question": "What is the main importance of colostrum to newborn farm animals?",
+          "choices": [
+            "It provides maternal antibodies for passive immunity.",
+            "It stimulates immediate tooth development.",
+            "It prevents all nutritional deficiencies permanently.",
+            "It replaces the need for vaccination throughout life."
+          ],
+          "answer": "It provides maternal antibodies for passive immunity."
+        },
+        {
+          "question": "What is the term for the weight of an animal immediately after birth?",
+          "choices": [
+            "Birth weight",
+            "Weaning weight",
+            "Market weight",
+            "Mature weight"
+          ],
+          "answer": "Birth weight"
+        },
+        {
+          "question": "What is the weight of an animal at the time it is separated from its mother?",
+          "choices": [
+            "Weaning weight",
+            "Birth weight",
+            "Slaughter weight",
+            "Mature weight"
+          ],
+          "answer": "Weaning weight"
+        },
+        {
+          "question": "What is the term for the weight of an animal immediately before slaughter?",
+          "choices": [
+            "Live weight",
+            "Carcass weight",
+            "Dressing weight",
+            "Retail weight"
+          ],
+          "answer": "Live weight"
+        },
+        {
+          "question": "What is the weight of an animal's body after slaughter and removal of the hide or skin, head, feet, and internal organs, according to standard dressing procedures?",
+          "choices": [
+            "Carcass weight",
+            "Live weight",
+            "Birth weight",
+            "Weaning weight"
+          ],
+          "answer": "Carcass weight"
+        },
+        {
+          "question": "What is the percentage obtained by dividing carcass weight by live weight and multiplying by 100?",
+          "choices": [
+            "Dressing percentage",
+            "Feed conversion ratio",
+            "Mortality percentage",
+            "Fertility rate"
+          ],
+          "answer": "Dressing percentage"
+        },
+        {
+          "question": "What is the amount of feed required to produce one unit of body weight gain called?",
+          "choices": [
+            "Feed conversion ratio",
+            "Dressing percentage",
+            "Stocking rate",
+            "Birth rate"
+          ],
+          "answer": "Feed conversion ratio"
+        },
+        {
+          "question": "Which feed conversion ratio indicates better feed efficiency, assuming comparable production conditions?",
+          "choices": [
+            "Lower feed conversion ratio",
+            "Higher feed conversion ratio",
+            "Zero feed conversion ratio",
+            "Feed conversion ratio equal to body weight"
+          ],
+          "answer": "Lower feed conversion ratio"
+        },
+        {
+          "question": "What is the term for the amount of feed consumed by an animal within a given period?",
+          "choices": [
+            "Feed intake",
+            "Feed conversion",
+            "Feed formulation",
+            "Feed digestibility"
+          ],
+          "answer": "Feed intake"
+        },
+        {
+          "question": "What is the term for the ability of an animal to convert consumed feed into useful products such as meat, milk, or eggs?",
+          "choices": [
+            "Feed efficiency",
+            "Feed wastage",
+            "Feed contamination",
+            "Feed palatability"
+          ],
+          "answer": "Feed efficiency"
+        },
+        {
+          "question": "What is the term for the amount of feed consumed by an animal relative to its body weight?",
+          "choices": [
+            "Feed intake relative to body weight",
+            "Dressing percentage",
+            "Carcass yield",
+            "Birth weight"
+          ],
+          "answer": "Feed intake relative to body weight"
+        },
+        {
+          "question": "What is the term for the total number of animals that die in a population during a specified period relative to the population at risk?",
+          "choices": [
+            "Mortality rate",
+            "Fertility rate",
+            "Conception rate",
+            "Hatchability rate"
+          ],
+          "answer": "Mortality rate"
+        },
+        {
+          "question": "What is the term for the proportion of females that become pregnant following mating or insemination?",
+          "choices": [
+            "Conception rate",
+            "Mortality rate",
+            "Hatchability rate",
+            "Dressing percentage"
+          ],
+          "answer": "Conception rate"
+        },
+        {
+          "question": "What is the term for the ability of an animal to reproduce successfully?",
+          "choices": [
+            "Fertility",
+            "Fecundity",
+            "Longevity",
+            "Adaptability"
+          ],
+          "answer": "Fertility"
+        },
+        {
+          "question": "What is the term describing the potential reproductive capacity of an animal, particularly its ability to produce offspring?",
+          "choices": [
+            "Fecundity",
+            "Longevity",
+            "Feed efficiency",
+            "Temperament"
+          ],
+          "answer": "Fecundity"
+        },
+        {
+          "question": "What is the term for the ability of an animal to survive and perform well under different environmental conditions?",
+          "choices": [
+            "Adaptability",
+            "Fertility",
+            "Carcass yield",
+            "Lactation"
+          ],
+          "answer": "Adaptability"
+        },
+        {
+          "question": "What is the term for an animal's ability to maintain production and performance over a long period?",
+          "choices": [
+            "Longevity",
+            "Fertility",
+            "Gestation",
+            "Palatability"
+          ],
+          "answer": "Longevity"
+        },
+        {
+          "question": "What is the term for the inherited characteristics passed from parents to offspring?",
+          "choices": [
+            "Heredity",
+            "Environment",
+            "Nutrition",
+            "Management"
+          ],
+          "answer": "Heredity"
+        },
+        {
+          "question": "What is the term for the observable characteristics or appearance of an animal resulting from genetic and environmental influences?",
+          "choices": [
+            "Phenotype",
+            "Genotype",
+            "Allele",
+            "Chromosome"
+          ],
+          "answer": "Phenotype"
+        },
+        {
+          "question": "What is the genetic constitution of an individual animal called?",
+          "choices": [
+            "Genotype",
+            "Phenotype",
+            "Environment",
+            "Adaptation"
+          ],
+          "answer": "Genotype"
+        },
+        {
+          "question": "What is the process of mating animals with desirable characteristics to improve the quality of future generations?",
+          "choices": [
+            "Selective breeding",
+            "Random feeding",
+            "Cross-fattening",
+            "Artificial incubation"
+          ],
+          "answer": "Selective breeding"
+        },
+        {
+          "question": "What is the mating of animals belonging to two different breeds of the same species called?",
+          "choices": [
+            "Crossbreeding",
+            "Inbreeding",
+            "Linebreeding",
+            "Purebreeding"
+          ],
+          "answer": "Crossbreeding"
+        },
+        {
+          "question": "What is the mating of closely related animals within the same breed or family called?",
+          "choices": [
+            "Inbreeding",
+            "Crossbreeding",
+            "Outcrossing",
+            "Random mating"
+          ],
+          "answer": "Inbreeding"
+        },
+        {
+          "question": "What is the mating of unrelated animals within the same breed called?",
+          "choices": [
+            "Outcrossing",
+            "Inbreeding",
+            "Crossbreeding",
+            "Hybridization"
+          ],
+          "answer": "Outcrossing"
+        },
+        {
+          "question": "What is the improvement in performance commonly observed in crossbred offspring compared with the average performance of their parental breeds called?",
+          "choices": [
+            "Heterosis",
+            "Heritability",
+            "Inbreeding depression",
+            "Mutation"
+          ],
+          "answer": "Heterosis"
+        },
+        {
+          "question": "What is the decrease in performance that may occur due to excessive mating among closely related animals?",
+          "choices": [
+            "Inbreeding depression",
+            "Heterosis",
+            "Hybrid vigor",
+            "Genetic improvement"
+          ],
+          "answer": "Inbreeding depression"
+        },
+        {
+          "question": "What is the term for the degree to which a characteristic is passed from parents to offspring through genetic inheritance?",
+          "choices": [
+            "Heritability",
+            "Heterosis",
+            "Fertility",
+            "Adaptability"
+          ],
+          "answer": "Heritability"
+        },
+        {
+          "question": "What is the term for the removal of an animal from a herd or flock because it is undesirable for breeding or production?",
+          "choices": [
+            "Culling",
+            "Weaning",
+            "Docking",
+            "Branding"
+          ],
+          "answer": "Culling"
+        },
+        {
+          "question": "What is the term for the practice of keeping animals at a density appropriate to the available grazing area?",
+          "choices": [
+            "Stocking rate management",
+            "Artificial insemination",
+            "Castration",
+            "Incubation"
+          ],
+          "answer": "Stocking rate management"
+        },
+        {
+          "question": "What is the introduction of semen into the female reproductive tract by means other than natural mating called?",
+          "choices": [
+            "Artificial insemination",
+            "Natural selection",
+            "Embryo implantation",
+            "Superovulation"
+          ],
+          "answer": "Artificial insemination"
+        }
+      ]
+    },
+    {
+      "title": "Part 2. The Digestive System",
+      "description": "This examination covers the anatomy and functions of the digestive organs of farm animals, including the digestive processes of ruminants, monogastrics, hindgut fermenters, and poultry. It focuses on stomach compartments, rumination, microbial fermentation, digestive enzymes, nutrient absorption, and the physiological functions of major digestive organs.",
+      "questions": [
+        {
+          "question": "What is the primary function of the digestive system in farm animals?",
+          "choices": [
+            "To digest feed, absorb nutrients, and eliminate undigested waste.",
+            "To regulate body temperature only.",
+            "To transport oxygen throughout the body.",
+            "To produce reproductive hormones."
+          ],
+          "answer": "To digest feed, absorb nutrients, and eliminate undigested waste."
+        },
+        {
+          "question": "Which organ is primarily responsible for the mechanical breakdown of feed through chewing?",
+          "choices": [
+            "Mouth",
+            "Stomach",
+            "Small intestine",
+            "Large intestine"
+          ],
+          "answer": "Mouth"
+        },
+        {
+          "question": "Which structure in the mouth of cattle helps in grasping and pulling grass?",
+          "choices": [
+            "Tongue",
+            "Incisors",
+            "Hard palate",
+            "Salivary glands"
+          ],
+          "answer": "Tongue"
+        },
+        {
+          "question": "Which type of teeth is generally absent in the upper jaw of adult cattle?",
+          "choices": [
+            "Incisors",
+            "Molars",
+            "Premolars",
+            "Canines"
+          ],
+          "answer": "Incisors"
+        },
+        {
+          "question": "What structure replaces the upper incisors in ruminants?",
+          "choices": [
+            "Dental pad",
+            "Hard palate",
+            "Soft palate",
+            "Gingiva"
+          ],
+          "answer": "Dental pad"
+        },
+        {
+          "question": "What is the main function of saliva in ruminants?",
+          "choices": [
+            "To lubricate feed and help maintain rumen pH through bicarbonate and phosphate buffering.",
+            "To digest all dietary proteins completely.",
+            "To absorb fatty acids directly into the blood.",
+            "To produce bile for fat digestion."
+          ],
+          "answer": "To lubricate feed and help maintain rumen pH through bicarbonate and phosphate buffering."
+        },
+        {
+          "question": "Which enzyme in saliva initiates starch digestion in some animal species?",
+          "choices": [
+            "Salivary amylase",
+            "Pepsin",
+            "Trypsin",
+            "Lipase"
+          ],
+          "answer": "Salivary amylase"
+        },
+        {
+          "question": "Which of the following animals is classified as a true ruminant?",
+          "choices": [
+            "Cattle",
+            "Pig",
+            "Horse",
+            "Chicken"
+          ],
+          "answer": "Cattle"
+        },
+        {
+          "question": "How many compartments are present in the stomach of a typical ruminant?",
+          "choices": [
+            "Four",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": "Four"
+        },
+        {
+          "question": "Which is the largest compartment of the ruminant stomach?",
+          "choices": [
+            "Rumen",
+            "Reticulum",
+            "Omasum",
+            "Abomasum"
+          ],
+          "answer": "Rumen"
+        },
+        {
+          "question": "What is the primary function of the rumen?",
+          "choices": [
+            "Microbial fermentation of feed materials, especially fiber.",
+            "Production of bile.",
+            "Filtration of blood.",
+            "Absorption of oxygen."
+          ],
+          "answer": "Microbial fermentation of feed materials, especially fiber."
+        },
+        {
+          "question": "Which stomach compartment is commonly called the honeycomb?",
+          "choices": [
+            "Reticulum",
+            "Rumen",
+            "Omasum",
+            "Abomasum"
+          ],
+          "answer": "Reticulum"
+        },
+        {
+          "question": "What is the primary function of the reticulum?",
+          "choices": [
+            "Sorting feed particles and participating in rumination.",
+            "Producing digestive enzymes for protein digestion.",
+            "Absorbing most dietary fats.",
+            "Producing bile."
+          ],
+          "answer": "Sorting feed particles and participating in rumination."
+        },
+        {
+          "question": "Which compartment of the ruminant stomach is commonly called the manyplies?",
+          "choices": [
+            "Omasum",
+            "Rumen",
+            "Reticulum",
+            "Abomasum"
+          ],
+          "answer": "Omasum"
+        },
+        {
+          "question": "What is the major function of the omasum?",
+          "choices": [
+            "Absorption of water and minerals and reduction of feed particle size.",
+            "Production of hydrochloric acid.",
+            "Synthesis of insulin.",
+            "Production of bile."
+          ],
+          "answer": "Absorption of water and minerals and reduction of feed particle size."
+        },
+        {
+          "question": "Which compartment is considered the true stomach of ruminants?",
+          "choices": [
+            "Abomasum",
+            "Rumen",
+            "Reticulum",
+            "Omasum"
+          ],
+          "answer": "Abomasum"
+        },
+        {
+          "question": "Which substance is secreted by the abomasum to provide an acidic environment for digestion?",
+          "choices": [
+            "Hydrochloric acid",
+            "Bicarbonate",
+            "Bile",
+            "Ammonia"
+          ],
+          "answer": "Hydrochloric acid"
+        },
+        {
+          "question": "Which enzyme is primarily responsible for protein digestion in the abomasum?",
+          "choices": [
+            "Pepsin",
+            "Amylase",
+            "Maltase",
+            "Cellulase"
+          ],
+          "answer": "Pepsin"
+        },
+        {
+          "question": "What is rumination?",
+          "choices": [
+            "Regurgitation, rechewing, reinsalivation, and reswallowing of feed.",
+            "Rapid passage of feed through the intestine.",
+            "Fermentation of feed in the large intestine.",
+            "Absorption of nutrients through the rumen wall."
+          ],
+          "answer": "Regurgitation, rechewing, reinsalivation, and reswallowing of feed."
+        },
+        {
+          "question": "What is the main purpose of rumination?",
+          "choices": [
+            "To reduce feed particle size and improve digestion of fibrous materials.",
+            "To increase the acidity of saliva.",
+            "To prevent microbial fermentation.",
+            "To eliminate excess water from the body."
+          ],
+          "answer": "To reduce feed particle size and improve digestion of fibrous materials."
+        },
+        {
+          "question": "Which group of microorganisms plays the most important role in ruminal fiber digestion?",
+          "choices": [
+            "Cellulolytic bacteria",
+            "Pathogenic viruses",
+            "Blood platelets",
+            "Red blood cells"
+          ],
+          "answer": "Cellulolytic bacteria"
+        },
+        {
+          "question": "Which of the following is a major volatile fatty acid produced during ruminal fermentation?",
+          "choices": [
+            "Acetate",
+            "Hydrochloric acid",
+            "Lactic acid only",
+            "Uric acid"
+          ],
+          "answer": "Acetate"
+        },
+        {
+          "question": "Which volatile fatty acid is generally associated with glucose production through gluconeogenesis in ruminants?",
+          "choices": [
+            "Propionate",
+            "Acetate",
+            "Butyrate",
+            "Formate"
+          ],
+          "answer": "Propionate"
+        },
+        {
+          "question": "Which volatile fatty acid is an important energy source for rumen epithelial cells?",
+          "choices": [
+            "Butyrate",
+            "Propionate",
+            "Acetate",
+            "Oxalate"
+          ],
+          "answer": "Butyrate"
+        },
+        {
+          "question": "What is the major gas produced during ruminal fermentation that is commonly released through eructation?",
+          "choices": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Nitrogen",
+            "Sulfur dioxide"
+          ],
+          "answer": "Carbon dioxide"
+        },
+        {
+          "question": "What is eructation?",
+          "choices": [
+            "The expulsion of gases from the rumen through the mouth.",
+            "The regurgitation of cud for rechewing.",
+            "The swallowing of feed.",
+            "The elimination of feces."
+          ],
+          "answer": "The expulsion of gases from the rumen through the mouth."
+        },
+        {
+          "question": "What condition results from excessive accumulation of gas in the rumen?",
+          "choices": [
+            "Bloat",
+            "Acidosis",
+            "Ketosis",
+            "Enteritis"
+          ],
+          "answer": "Bloat"
+        },
+        {
+          "question": "Which of the following is a major cause of frothy bloat in cattle?",
+          "choices": [
+            "Formation of stable foam that traps fermentation gases in the rumen.",
+            "Excessive urine production.",
+            "Reduced bile secretion.",
+            "Insufficient oxygen absorption."
+          ],
+          "answer": "Formation of stable foam that traps fermentation gases in the rumen."
+        },
+        {
+          "question": "Which digestive organ is primarily responsible for most enzymatic digestion and nutrient absorption?",
+          "choices": [
+            "Small intestine",
+            "Esophagus",
+            "Rumen",
+            "Rectum"
+          ],
+          "answer": "Small intestine"
+        },
+        {
+          "question": "Which section of the small intestine receives bile and pancreatic secretions?",
+          "choices": [
+            "Duodenum",
+            "Jejunum",
+            "Ileum",
+            "Cecum"
+          ],
+          "answer": "Duodenum"
+        },
+        {
+          "question": "Which part of the small intestine is generally the major site of nutrient absorption?",
+          "choices": [
+            "Jejunum",
+            "Duodenum",
+            "Esophagus",
+            "Rectum"
+          ],
+          "answer": "Jejunum"
+        },
+        {
+          "question": "What are the finger-like projections lining the small intestine that increase the surface area for absorption?",
+          "choices": [
+            "Villi",
+            "Alveoli",
+            "Nephrons",
+            "Papillae"
+          ],
+          "answer": "Villi"
+        },
+        {
+          "question": "What are the microscopic projections on the surface of intestinal epithelial cells called?",
+          "choices": [
+            "Microvilli",
+            "Rugae",
+            "Cilia",
+            "Crypts"
+          ],
+          "answer": "Microvilli"
+        },
+        {
+          "question": "Which organ produces bile?",
+          "choices": [
+            "Liver",
+            "Pancreas",
+            "Gallbladder",
+            "Spleen"
+          ],
+          "answer": "Liver"
+        },
+        {
+          "question": "What is the primary digestive function of bile?",
+          "choices": [
+            "Emulsification of fats.",
+            "Digestion of proteins into amino acids.",
+            "Conversion of starch into glucose.",
+            "Breakdown of cellulose."
+          ],
+          "answer": "Emulsification of fats."
+        },
+        {
+          "question": "Which organ stores and concentrates bile in animals that possess a gallbladder?",
+          "choices": [
+            "Gallbladder",
+            "Pancreas",
+            "Liver",
+            "Abomasum"
+          ],
+          "answer": "Gallbladder"
+        },
+        {
+          "question": "Which digestive organ produces pancreatic enzymes?",
+          "choices": [
+            "Pancreas",
+            "Liver",
+            "Gallbladder",
+            "Spleen"
+          ],
+          "answer": "Pancreas"
+        },
+        {
+          "question": "Which pancreatic enzyme is responsible for the digestion of starch?",
+          "choices": [
+            "Pancreatic amylase",
+            "Trypsin",
+            "Pancreatic lipase",
+            "Pepsin"
+          ],
+          "answer": "Pancreatic amylase"
+        },
+        {
+          "question": "Which enzyme is primarily responsible for the digestion of fats?",
+          "choices": [
+            "Lipase",
+            "Amylase",
+            "Pepsin",
+            "Maltase"
+          ],
+          "answer": "Lipase"
+        },
+        {
+          "question": "Which enzyme breaks down proteins into smaller peptides in the small intestine?",
+          "choices": [
+            "Trypsin",
+            "Amylase",
+            "Lipase",
+            "Lactase"
+          ],
+          "answer": "Trypsin"
+        },
+        {
+          "question": "Which part of the digestive tract is primarily responsible for the absorption of water and electrolyte recovery in many farm animals?",
+          "choices": [
+            "Large intestine",
+            "Esophagus",
+            "Stomach",
+            "Mouth"
+          ],
+          "answer": "Large intestine"
+        },
+        {
+          "question": "Which section of the large intestine is particularly important for microbial fermentation in horses?",
+          "choices": [
+            "Cecum",
+            "Rectum",
+            "Esophagus",
+            "Duodenum"
+          ],
+          "answer": "Cecum"
+        },
+        {
+          "question": "Horses are classified as which type of digestive animal?",
+          "choices": [
+            "Hindgut fermenter",
+            "Foregut fermenter",
+            "True ruminant",
+            "Monogastric carnivore"
+          ],
+          "answer": "Hindgut fermenter"
+        },
+        {
+          "question": "Which farm animal has a simple, single-compartment stomach?",
+          "choices": [
+            "Pig",
+            "Cattle",
+            "Sheep",
+            "Goat"
+          ],
+          "answer": "Pig"
+        },
+        {
+          "question": "What type of digestive system is found in poultry?",
+          "choices": [
+            "Monogastric digestive system with specialized organs.",
+            "Four-compartment ruminant stomach.",
+            "Two-compartment stomach without a gizzard.",
+            "Foregut fermentation system."
+          ],
+          "answer": "Monogastric digestive system with specialized organs."
+        },
+        {
+          "question": "What is the function of the crop in poultry?",
+          "choices": [
+            "Temporary storage and softening of feed.",
+            "Grinding of feed.",
+            "Production of bile.",
+            "Absorption of oxygen."
+          ],
+          "answer": "Temporary storage and softening of feed."
+        },
+        {
+          "question": "Which organ in poultry performs mechanical grinding of feed?",
+          "choices": [
+            "Gizzard",
+            "Crop",
+            "Proventriculus",
+            "Cloaca"
+          ],
+          "answer": "Gizzard"
+        },
+        {
+          "question": "What is the glandular stomach of poultry called?",
+          "choices": [
+            "Proventriculus",
+            "Gizzard",
+            "Crop",
+            "Cecum"
+          ],
+          "answer": "Proventriculus"
+        },
+        {
+          "question": "Which structure serves as the common chamber for the digestive, urinary, and reproductive tracts in birds?",
+          "choices": [
+            "Cloaca",
+            "Crop",
+            "Gizzard",
+            "Proventriculus"
+          ],
+          "answer": "Cloaca"
+        },
+        {
+          "question": "Which of the following best describes the digestive advantage of ruminants over monogastric animals when consuming fibrous feeds?",
+          "choices": [
+            "They possess rumen microorganisms capable of fermenting cellulose and other structural carbohydrates.",
+            "They produce more hydrochloric acid than all other animals.",
+            "They digest cellulose entirely through their own digestive enzymes.",
+            "They do not require microbial activity for digestion."
+          ],
+          "answer": "They possess rumen microorganisms capable of fermenting cellulose and other structural carbohydrates."
+        }
+      ]
+    },
+    {
+      "title": "Part 3. The Nervous System",
+      "description": "This examination covers the anatomy and functions of the nervous system, including neurons, the brain, spinal cord, peripheral nerves, sensory organs, and reflex actions. It emphasizes nerve impulse transmission, neurotransmitters, and the roles of the somatic, sympathetic, and parasympathetic nervous systems in regulating animal body activities.",
+      "questions": [
+        {
+          "question": "What is the primary function of the nervous system in farm animals?",
+          "choices": [
+            "To receive, process, and transmit information to coordinate body activities.",
+            "To produce digestive enzymes only.",
+            "To transport nutrients throughout the body.",
+            "To regulate blood filtration only."
+          ],
+          "answer": "To receive, process, and transmit information to coordinate body activities."
+        },
+        {
+          "question": "What is the basic structural and functional unit of the nervous system?",
+          "choices": [
+            "Neuron",
+            "Nephron",
+            "Osteon",
+            "Alveolus"
+          ],
+          "answer": "Neuron"
+        },
+        {
+          "question": "Which part of the neuron receives nerve impulses from other neurons or receptors?",
+          "choices": [
+            "Dendrites",
+            "Axon",
+            "Myelin sheath",
+            "Axon terminal"
+          ],
+          "answer": "Dendrites"
+        },
+        {
+          "question": "Which part of the neuron carries nerve impulses away from the cell body?",
+          "choices": [
+            "Axon",
+            "Dendrite",
+            "Nucleus",
+            "Cell membrane"
+          ],
+          "answer": "Axon"
+        },
+        {
+          "question": "What is the main function of the myelin sheath?",
+          "choices": [
+            "To insulate the axon and increase the speed of nerve impulse conduction.",
+            "To produce neurotransmitters.",
+            "To receive sensory information.",
+            "To destroy damaged neurons."
+          ],
+          "answer": "To insulate the axon and increase the speed of nerve impulse conduction."
+        },
+        {
+          "question": "What are the gaps between adjacent segments of the myelin sheath called?",
+          "choices": [
+            "Nodes of Ranvier",
+            "Synaptic clefts",
+            "Dendritic spines",
+            "Neural ganglia"
+          ],
+          "answer": "Nodes of Ranvier"
+        },
+        {
+          "question": "What is the junction between two neurons or between a neuron and an effector cell called?",
+          "choices": [
+            "Synapse",
+            "Axon",
+            "Ganglion",
+            "Receptor"
+          ],
+          "answer": "Synapse"
+        },
+        {
+          "question": "Which chemical substances transmit signals across most chemical synapses?",
+          "choices": [
+            "Neurotransmitters",
+            "Hormones only",
+            "Enzymes",
+            "Antibodies"
+          ],
+          "answer": "Neurotransmitters"
+        },
+        {
+          "question": "Which neurotransmitter is primarily responsible for transmission at the neuromuscular junction of skeletal muscles?",
+          "choices": [
+            "Acetylcholine",
+            "Insulin",
+            "Thyroxine",
+            "Cortisol"
+          ],
+          "answer": "Acetylcholine"
+        },
+        {
+          "question": "What is the central nervous system composed of?",
+          "choices": [
+            "Brain and spinal cord",
+            "Brain and peripheral nerves",
+            "Spinal nerves and cranial nerves",
+            "Sensory receptors and muscles"
+          ],
+          "answer": "Brain and spinal cord"
+        },
+        {
+          "question": "Which structure protects the brain in farm animals?",
+          "choices": [
+            "Skull",
+            "Vertebral column",
+            "Rib cage",
+            "Pelvic girdle"
+          ],
+          "answer": "Skull"
+        },
+        {
+          "question": "Which structure protects the spinal cord?",
+          "choices": [
+            "Vertebral column",
+            "Skull",
+            "Sternum",
+            "Scapula"
+          ],
+          "answer": "Vertebral column"
+        },
+        {
+          "question": "What are the three protective membranes covering the brain and spinal cord collectively called?",
+          "choices": [
+            "Meninges",
+            "Periosteum",
+            "Pleura",
+            "Peritoneum"
+          ],
+          "answer": "Meninges"
+        },
+        {
+          "question": "Which is the outermost layer of the meninges?",
+          "choices": [
+            "Dura mater",
+            "Pia mater",
+            "Arachnoid mater",
+            "Cerebral cortex"
+          ],
+          "answer": "Dura mater"
+        },
+        {
+          "question": "Which meningeal layer is located between the dura mater and pia mater?",
+          "choices": [
+            "Arachnoid mater",
+            "Dura mater",
+            "Pia mater",
+            "Periosteum"
+          ],
+          "answer": "Arachnoid mater"
+        },
+        {
+          "question": "Which meningeal layer is closely attached to the surface of the brain and spinal cord?",
+          "choices": [
+            "Pia mater",
+            "Dura mater",
+            "Arachnoid mater",
+            "Epidermis"
+          ],
+          "answer": "Pia mater"
+        },
+        {
+          "question": "What fluid cushions the brain and spinal cord against mechanical injury?",
+          "choices": [
+            "Cerebrospinal fluid",
+            "Synovial fluid",
+            "Lymph",
+            "Plasma"
+          ],
+          "answer": "Cerebrospinal fluid"
+        },
+        {
+          "question": "Which part of the brain is primarily responsible for voluntary movements, intelligence, memory, and conscious activities?",
+          "choices": [
+            "Cerebrum",
+            "Cerebellum",
+            "Medulla oblongata",
+            "Hypothalamus"
+          ],
+          "answer": "Cerebrum"
+        },
+        {
+          "question": "Which part of the brain coordinates voluntary muscular movements and maintains balance?",
+          "choices": [
+            "Cerebellum",
+            "Cerebrum",
+            "Thalamus",
+            "Medulla oblongata"
+          ],
+          "answer": "Cerebellum"
+        },
+        {
+          "question": "Which part of the brain regulates vital involuntary functions such as respiration and heart rate?",
+          "choices": [
+            "Medulla oblongata",
+            "Cerebellum",
+            "Cerebrum",
+            "Corpus callosum"
+          ],
+          "answer": "Medulla oblongata"
+        },
+        {
+          "question": "Which brain structure plays an important role in regulating body temperature, hunger, thirst, and endocrine functions?",
+          "choices": [
+            "Hypothalamus",
+            "Cerebellum",
+            "Medulla oblongata",
+            "Occipital lobe"
+          ],
+          "answer": "Hypothalamus"
+        },
+        {
+          "question": "Which brain structure serves as a major relay station for sensory information traveling to the cerebral cortex?",
+          "choices": [
+            "Thalamus",
+            "Hypothalamus",
+            "Cerebellum",
+            "Medulla oblongata"
+          ],
+          "answer": "Thalamus"
+        },
+        {
+          "question": "Which part of the brain is primarily responsible for processing visual information?",
+          "choices": [
+            "Occipital lobe",
+            "Frontal lobe",
+            "Temporal lobe",
+            "Parietal lobe"
+          ],
+          "answer": "Occipital lobe"
+        },
+        {
+          "question": "Which lobe of the cerebrum is mainly associated with voluntary motor control?",
+          "choices": [
+            "Frontal lobe",
+            "Occipital lobe",
+            "Temporal lobe",
+            "Parietal lobe"
+          ],
+          "answer": "Frontal lobe"
+        },
+        {
+          "question": "Which part of the brain is associated with hearing and aspects of memory?",
+          "choices": [
+            "Temporal lobe",
+            "Occipital lobe",
+            "Frontal lobe",
+            "Parietal lobe"
+          ],
+          "answer": "Temporal lobe"
+        },
+        {
+          "question": "Which division of the nervous system includes nerves located outside the brain and spinal cord?",
+          "choices": [
+            "Peripheral nervous system",
+            "Central nervous system",
+            "Endocrine system",
+            "Autonomic system only"
+          ],
+          "answer": "Peripheral nervous system"
+        },
+        {
+          "question": "What are the nerves that originate directly from the brain called?",
+          "choices": [
+            "Cranial nerves",
+            "Spinal nerves",
+            "Sympathetic nerves",
+            "Motor end plates"
+          ],
+          "answer": "Cranial nerves"
+        },
+        {
+          "question": "What are the nerves that arise from the spinal cord called?",
+          "choices": [
+            "Spinal nerves",
+            "Cranial nerves",
+            "Cerebral nerves",
+            "Optic nerves"
+          ],
+          "answer": "Spinal nerves"
+        },
+        {
+          "question": "Which division of the peripheral nervous system carries sensory information from receptors toward the central nervous system?",
+          "choices": [
+            "Afferent division",
+            "Efferent division",
+            "Sympathetic division",
+            "Parasympathetic division"
+          ],
+          "answer": "Afferent division"
+        },
+        {
+          "question": "Which division of the nervous system carries commands from the central nervous system to muscles and glands?",
+          "choices": [
+            "Efferent division",
+            "Afferent division",
+            "Sensory division",
+            "Receptor division"
+          ],
+          "answer": "Efferent division"
+        },
+        {
+          "question": "Which division of the nervous system controls voluntary movements of skeletal muscles?",
+          "choices": [
+            "Somatic nervous system",
+            "Autonomic nervous system",
+            "Endocrine system",
+            "Enteric nervous system only"
+          ],
+          "answer": "Somatic nervous system"
+        },
+        {
+          "question": "Which division of the nervous system regulates involuntary activities of internal organs, smooth muscles, cardiac muscles, and glands?",
+          "choices": [
+            "Autonomic nervous system",
+            "Somatic nervous system",
+            "Central nervous system only",
+            "Skeletal nervous system"
+          ],
+          "answer": "Autonomic nervous system"
+        },
+        {
+          "question": "Which division of the autonomic nervous system is commonly associated with the fight-or-flight response?",
+          "choices": [
+            "Sympathetic nervous system",
+            "Parasympathetic nervous system",
+            "Somatic nervous system",
+            "Sensory nervous system"
+          ],
+          "answer": "Sympathetic nervous system"
+        },
+        {
+          "question": "Which division of the autonomic nervous system is commonly associated with rest-and-digest activities?",
+          "choices": [
+            "Parasympathetic nervous system",
+            "Sympathetic nervous system",
+            "Somatic nervous system",
+            "Motor nervous system"
+          ],
+          "answer": "Parasympathetic nervous system"
+        },
+        {
+          "question": "What is the general effect of sympathetic stimulation on the heart?",
+          "choices": [
+            "Increases heart rate and cardiac activity.",
+            "Decreases heart rate in all circumstances.",
+            "Stops the heartbeat temporarily.",
+            "Prevents blood circulation."
+          ],
+          "answer": "Increases heart rate and cardiac activity."
+        },
+        {
+          "question": "What is the general effect of parasympathetic stimulation on the heart?",
+          "choices": [
+            "Decreases heart rate.",
+            "Increases heart rate.",
+            "Causes permanent cardiac arrest.",
+            "Increases skeletal muscle contraction."
+          ],
+          "answer": "Decreases heart rate."
+        },
+        {
+          "question": "What is a rapid, automatic, and involuntary response to a stimulus called?",
+          "choices": [
+            "Reflex action",
+            "Voluntary action",
+            "Learned behavior",
+            "Conscious perception"
+          ],
+          "answer": "Reflex action"
+        },
+        {
+          "question": "What is the neural pathway followed by a nerve impulse during a reflex action called?",
+          "choices": [
+            "Reflex arc",
+            "Synaptic pathway",
+            "Cerebral tract",
+            "Motor unit"
+          ],
+          "answer": "Reflex arc"
+        },
+        {
+          "question": "Which structure detects changes in the internal or external environment?",
+          "choices": [
+            "Receptor",
+            "Effector",
+            "Motor neuron",
+            "Synapse"
+          ],
+          "answer": "Receptor"
+        },
+        {
+          "question": "Which structure carries sensory impulses from a receptor toward the spinal cord?",
+          "choices": [
+            "Sensory neuron",
+            "Motor neuron",
+            "Interneuron",
+            "Effector cell"
+          ],
+          "answer": "Sensory neuron"
+        },
+        {
+          "question": "Which neuron carries impulses from the central nervous system to an effector?",
+          "choices": [
+            "Motor neuron",
+            "Sensory neuron",
+            "Receptor neuron",
+            "Association receptor"
+          ],
+          "answer": "Motor neuron"
+        },
+        {
+          "question": "Which neuron connects sensory and motor neurons within the central nervous system?",
+          "choices": [
+            "Interneuron",
+            "Sensory neuron",
+            "Motor neuron",
+            "Receptor neuron"
+          ],
+          "answer": "Interneuron"
+        },
+        {
+          "question": "What is the minimum intensity of a stimulus required to initiate a nerve impulse called?",
+          "choices": [
+            "Threshold stimulus",
+            "Maximum stimulus",
+            "Subliminal stimulus",
+            "Adaptation stimulus"
+          ],
+          "answer": "Threshold stimulus"
+        },
+        {
+          "question": "According to the all-or-none principle, what happens when a neuron receives a stimulus at or above threshold?",
+          "choices": [
+            "It generates a full action potential.",
+            "It generates a half-sized action potential.",
+            "It produces an action potential only if stimulated continuously.",
+            "It stops transmitting nerve impulses."
+          ],
+          "answer": "It generates a full action potential."
+        },
+        {
+          "question": "What is the electrical change across a neuron's membrane during the transmission of a nerve impulse called?",
+          "choices": [
+            "Action potential",
+            "Resting potential",
+            "Synaptic inhibition",
+            "Hormonal response"
+          ],
+          "answer": "Action potential"
+        },
+        {
+          "question": "Which sensory organ is responsible for detecting light and enabling vision in farm animals?",
+          "choices": [
+            "Eye",
+            "Ear",
+            "Nose",
+            "Tongue"
+          ],
+          "answer": "Eye"
+        },
+        {
+          "question": "Which part of the eye contains photoreceptor cells responsible for detecting light?",
+          "choices": [
+            "Retina",
+            "Cornea",
+            "Iris",
+            "Lens"
+          ],
+          "answer": "Retina"
+        },
+        {
+          "question": "Which structure of the eye regulates the amount of light entering through the pupil?",
+          "choices": [
+            "Iris",
+            "Retina",
+            "Lens",
+            "Optic nerve"
+          ],
+          "answer": "Iris"
+        },
+        {
+          "question": "Which sensory organ is responsible for hearing and maintaining equilibrium?",
+          "choices": [
+            "Ear",
+            "Eye",
+            "Nose",
+            "Tongue"
+          ],
+          "answer": "Ear"
+        },
+        {
+          "question": "Which part of the inner ear contains receptors responsible for maintaining balance and detecting head movements?",
+          "choices": [
+            "Vestibular apparatus",
+            "Cochlea",
+            "Tympanic membrane",
+            "External auditory canal"
+          ],
+          "answer": "Vestibular apparatus"
+        }
+      ]
+    },
+    {
+      "title": "Part 4. The Endocrine System",
+      "description": "This examination covers the major endocrine glands and their functions in farm animals, including the pituitary, thyroid, parathyroid, adrenal glands, pancreas, and reproductive glands. It focuses on hormone production and regulation, hormonal feedback mechanisms, and the roles of hormones in growth, metabolism, reproduction, lactation, and stress responses.",
+      "questions": [
+        {
+          "question": "What is the primary function of the endocrine system in farm animals?",
+          "choices": [
+            "To produce and secrete hormones that regulate body functions.",
+            "To transport oxygen throughout the body.",
+            "To digest fibrous feeds.",
+            "To eliminate undigested food materials."
+          ],
+          "answer": "To produce and secrete hormones that regulate body functions."
+        },
+        {
+          "question": "What are the chemical messengers produced by endocrine glands called?",
+          "choices": [
+            "Hormones",
+            "Enzymes",
+            "Antibodies",
+            "Neurotransmitters"
+          ],
+          "answer": "Hormones"
+        },
+        {
+          "question": "Which gland is commonly known as the master gland because it regulates several other endocrine glands?",
+          "choices": [
+            "Pituitary gland",
+            "Thyroid gland",
+            "Adrenal gland",
+            "Pineal gland"
+          ],
+          "answer": "Pituitary gland"
+        },
+        {
+          "question": "Which part of the brain controls the pituitary gland through hormonal and neural signals?",
+          "choices": [
+            "Hypothalamus",
+            "Cerebellum",
+            "Medulla oblongata",
+            "Cerebrum"
+          ],
+          "answer": "Hypothalamus"
+        },
+        {
+          "question": "Which hormone stimulates body growth by promoting protein synthesis and cell growth?",
+          "choices": [
+            "Growth hormone (GH)",
+            "Insulin",
+            "Thyroxine",
+            "Oxytocin"
+          ],
+          "answer": "Growth hormone (GH)"
+        },
+        {
+          "question": "Which hormone stimulates milk production in the mammary glands?",
+          "choices": [
+            "Prolactin",
+            "Oxytocin",
+            "Estrogen",
+            "Progesterone"
+          ],
+          "answer": "Prolactin"
+        },
+        {
+          "question": "Which hormone stimulates uterine contractions during parturition and milk ejection during lactation?",
+          "choices": [
+            "Oxytocin",
+            "Prolactin",
+            "Insulin",
+            "Cortisol"
+          ],
+          "answer": "Oxytocin"
+        },
+        {
+          "question": "Which hormone stimulates the thyroid gland to produce thyroid hormones?",
+          "choices": [
+            "Thyroid-stimulating hormone (TSH)",
+            "Adrenocorticotropic hormone (ACTH)",
+            "Follicle-stimulating hormone (FSH)",
+            "Luteinizing hormone (LH)"
+          ],
+          "answer": "Thyroid-stimulating hormone (TSH)"
+        },
+        {
+          "question": "Which pituitary hormone stimulates the adrenal cortex?",
+          "choices": [
+            "Adrenocorticotropic hormone (ACTH)",
+            "Thyroid-stimulating hormone (TSH)",
+            "Prolactin",
+            "Oxytocin"
+          ],
+          "answer": "Adrenocorticotropic hormone (ACTH)"
+        },
+        {
+          "question": "Which hormone stimulates the development of ovarian follicles in female farm animals?",
+          "choices": [
+            "Follicle-stimulating hormone (FSH)",
+            "Luteinizing hormone (LH)",
+            "Progesterone",
+            "Oxytocin"
+          ],
+          "answer": "Follicle-stimulating hormone (FSH)"
+        },
+        {
+          "question": "Which hormone triggers ovulation and stimulates the formation of the corpus luteum?",
+          "choices": [
+            "Luteinizing hormone (LH)",
+            "Follicle-stimulating hormone (FSH)",
+            "Prolactin",
+            "Thyroxine"
+          ],
+          "answer": "Luteinizing hormone (LH)"
+        },
+        {
+          "question": "Which endocrine gland is located in the neck and produces thyroxine?",
+          "choices": [
+            "Thyroid gland",
+            "Parathyroid gland",
+            "Adrenal gland",
+            "Pituitary gland"
+          ],
+          "answer": "Thyroid gland"
+        },
+        {
+          "question": "Which hormone primarily regulates the metabolic rate of farm animals?",
+          "choices": [
+            "Thyroxine (T4)",
+            "Insulin",
+            "Oxytocin",
+            "Aldosterone"
+          ],
+          "answer": "Thyroxine (T4)"
+        },
+        {
+          "question": "Which mineral is essential for the synthesis of thyroid hormones?",
+          "choices": [
+            "Iodine",
+            "Iron",
+            "Calcium",
+            "Sodium"
+          ],
+          "answer": "Iodine"
+        },
+        {
+          "question": "What condition may develop in livestock due to insufficient iodine intake?",
+          "choices": [
+            "Goiter",
+            "Diabetes mellitus",
+            "Acromegaly",
+            "Cushing's syndrome"
+          ],
+          "answer": "Goiter"
+        },
+        {
+          "question": "Which glands are located near or embedded in the thyroid gland and regulate calcium levels?",
+          "choices": [
+            "Parathyroid glands",
+            "Adrenal glands",
+            "Pineal glands",
+            "Salivary glands"
+          ],
+          "answer": "Parathyroid glands"
+        },
+        {
+          "question": "Which hormone increases blood calcium concentration?",
+          "choices": [
+            "Parathyroid hormone (PTH)",
+            "Calcitonin",
+            "Insulin",
+            "Melatonin"
+          ],
+          "answer": "Parathyroid hormone (PTH)"
+        },
+        {
+          "question": "Which hormone helps lower blood calcium concentration?",
+          "choices": [
+            "Calcitonin",
+            "Parathyroid hormone",
+            "Glucagon",
+            "Cortisol"
+          ],
+          "answer": "Calcitonin"
+        },
+        {
+          "question": "Which endocrine organ is responsible for producing insulin and glucagon?",
+          "choices": [
+            "Pancreas",
+            "Liver",
+            "Thyroid gland",
+            "Adrenal gland"
+          ],
+          "answer": "Pancreas"
+        },
+        {
+          "question": "Which pancreatic cells produce insulin?",
+          "choices": [
+            "Beta cells",
+            "Alpha cells",
+            "Delta cells",
+            "Acinar cells"
+          ],
+          "answer": "Beta cells"
+        },
+        {
+          "question": "Which pancreatic cells produce glucagon?",
+          "choices": [
+            "Alpha cells",
+            "Beta cells",
+            "Delta cells",
+            "Acinar cells"
+          ],
+          "answer": "Alpha cells"
+        },
+        {
+          "question": "What is the primary function of insulin?",
+          "choices": [
+            "To lower blood glucose concentration.",
+            "To increase blood glucose concentration.",
+            "To increase blood calcium concentration.",
+            "To stimulate uterine contractions."
+          ],
+          "answer": "To lower blood glucose concentration."
+        },
+        {
+          "question": "What is the primary function of glucagon?",
+          "choices": [
+            "To increase blood glucose concentration.",
+            "To decrease blood glucose concentration.",
+            "To stimulate milk ejection.",
+            "To lower body temperature."
+          ],
+          "answer": "To increase blood glucose concentration."
+        },
+        {
+          "question": "Which hormone stimulates glycogen breakdown in the liver to increase blood glucose?",
+          "choices": [
+            "Glucagon",
+            "Insulin",
+            "Prolactin",
+            "Oxytocin"
+          ],
+          "answer": "Glucagon"
+        },
+        {
+          "question": "Which endocrine glands are located near the kidneys?",
+          "choices": [
+            "Adrenal glands",
+            "Thyroid glands",
+            "Parathyroid glands",
+            "Pituitary glands"
+          ],
+          "answer": "Adrenal glands"
+        },
+        {
+          "question": "Which part of the adrenal gland produces epinephrine and norepinephrine?",
+          "choices": [
+            "Adrenal medulla",
+            "Adrenal cortex",
+            "Zona glomerulosa",
+            "Zona fasciculata"
+          ],
+          "answer": "Adrenal medulla"
+        },
+        {
+          "question": "Which hormone is released during emergency or stressful situations and increases heart rate?",
+          "choices": [
+            "Epinephrine",
+            "Insulin",
+            "Progesterone",
+            "Melatonin"
+          ],
+          "answer": "Epinephrine"
+        },
+        {
+          "question": "Which hormone is commonly associated with long-term stress responses and metabolism?",
+          "choices": [
+            "Cortisol",
+            "Oxytocin",
+            "Prolactin",
+            "Calcitonin"
+          ],
+          "answer": "Cortisol"
+        },
+        {
+          "question": "Which hormone regulates sodium retention and potassium excretion in the kidneys?",
+          "choices": [
+            "Aldosterone",
+            "Cortisol",
+            "Thyroxine",
+            "Insulin"
+          ],
+          "answer": "Aldosterone"
+        },
+        {
+          "question": "Which part of the adrenal gland produces cortisol and aldosterone?",
+          "choices": [
+            "Adrenal cortex",
+            "Adrenal medulla",
+            "Pituitary gland",
+            "Thyroid gland"
+          ],
+          "answer": "Adrenal cortex"
+        },
+        {
+          "question": "Which endocrine gland produces melatonin and helps regulate biological rhythms?",
+          "choices": [
+            "Pineal gland",
+            "Thyroid gland",
+            "Adrenal gland",
+            "Pancreas"
+          ],
+          "answer": "Pineal gland"
+        },
+        {
+          "question": "Which hormone is primarily responsible for regulating the sleep-wake cycle?",
+          "choices": [
+            "Melatonin",
+            "Insulin",
+            "Glucagon",
+            "Thyroxine"
+          ],
+          "answer": "Melatonin"
+        },
+        {
+          "question": "Which female reproductive hormone is primarily responsible for the development of female secondary sex characteristics and growth of the reproductive tract?",
+          "choices": [
+            "Estrogen",
+            "Testosterone",
+            "Oxytocin",
+            "Cortisol"
+          ],
+          "answer": "Estrogen"
+        },
+        {
+          "question": "Which hormone prepares and maintains the uterus for pregnancy?",
+          "choices": [
+            "Progesterone",
+            "Estrogen",
+            "Testosterone",
+            "Prolactin"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "Which hormone is primarily produced by the corpus luteum in the ovary?",
+          "choices": [
+            "Progesterone",
+            "Testosterone",
+            "Oxytocin",
+            "Thyroxine"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "Which hormone is primarily produced by the Leydig cells of the testes?",
+          "choices": [
+            "Testosterone",
+            "Estrogen",
+            "Progesterone",
+            "Prolactin"
+          ],
+          "answer": "Testosterone"
+        },
+        {
+          "question": "Which male reproductive hormone promotes sperm production indirectly by stimulating Sertoli cells?",
+          "choices": [
+            "Follicle-stimulating hormone (FSH)",
+            "Oxytocin",
+            "Progesterone",
+            "Calcitonin"
+          ],
+          "answer": "Follicle-stimulating hormone (FSH)"
+        },
+        {
+          "question": "Which hormone stimulates Leydig cells to produce testosterone?",
+          "choices": [
+            "Luteinizing hormone (LH)",
+            "Follicle-stimulating hormone (FSH)",
+            "Prolactin",
+            "Thyroid-stimulating hormone (TSH)"
+          ],
+          "answer": "Luteinizing hormone (LH)"
+        },
+        {
+          "question": "Which hormone is produced by the placenta in many farm animal species and helps maintain pregnancy?",
+          "choices": [
+            "Progesterone",
+            "Insulin",
+            "Melatonin",
+            "Glucagon"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "Which hormone is responsible for initiating milk production after parturition?",
+          "choices": [
+            "Prolactin",
+            "Oxytocin",
+            "Testosterone",
+            "Aldosterone"
+          ],
+          "answer": "Prolactin"
+        },
+        {
+          "question": "Which hormone causes contraction of the myoepithelial cells surrounding the alveoli of the mammary gland?",
+          "choices": [
+            "Oxytocin",
+            "Prolactin",
+            "Estrogen",
+            "Progesterone"
+          ],
+          "answer": "Oxytocin"
+        },
+        {
+          "question": "What is the term for the process by which hormones regulate the secretion of other hormones to maintain physiological balance?",
+          "choices": [
+            "Feedback mechanism",
+            "Filtration",
+            "Diffusion",
+            "Fermentation"
+          ],
+          "answer": "Feedback mechanism"
+        },
+        {
+          "question": "Which type of feedback mechanism reduces the original stimulus and helps maintain hormonal balance?",
+          "choices": [
+            "Negative feedback",
+            "Positive feedback",
+            "Feedforward stimulation",
+            "Neural inhibition only"
+          ],
+          "answer": "Negative feedback"
+        },
+        {
+          "question": "Which process is an example of positive feedback during animal reproduction?",
+          "choices": [
+            "Oxytocin-induced uterine contractions during parturition.",
+            "Insulin regulation of blood glucose.",
+            "Thyroxine regulation of metabolic rate.",
+            "Parathyroid hormone regulation of calcium."
+          ],
+          "answer": "Oxytocin-induced uterine contractions during parturition."
+        },
+        {
+          "question": "Which hormone stimulates the kidneys to reabsorb more water, thereby reducing urine volume?",
+          "choices": [
+            "Antidiuretic hormone (ADH)",
+            "Oxytocin",
+            "Prolactin",
+            "Glucagon"
+          ],
+          "answer": "Antidiuretic hormone (ADH)"
+        },
+        {
+          "question": "From which part of the pituitary gland is antidiuretic hormone released into the bloodstream?",
+          "choices": [
+            "Posterior pituitary",
+            "Anterior pituitary",
+            "Intermediate lobe only",
+            "Adrenal cortex"
+          ],
+          "answer": "Posterior pituitary"
+        },
+        {
+          "question": "Which hormone stimulates red blood cell production in response to low oxygen availability?",
+          "choices": [
+            "Erythropoietin",
+            "Insulin",
+            "Thyroxine",
+            "Oxytocin"
+          ],
+          "answer": "Erythropoietin"
+        },
+        {
+          "question": "Which organ is the primary source of erythropoietin production in adult farm animals?",
+          "choices": [
+            "Kidney",
+            "Pancreas",
+            "Thyroid gland",
+            "Gallbladder"
+          ],
+          "answer": "Kidney"
+        },
+        {
+          "question": "Which hormone stimulates calcium absorption from the intestine indirectly through activation of vitamin D?",
+          "choices": [
+            "Parathyroid hormone",
+            "Insulin",
+            "Melatonin",
+            "Oxytocin"
+          ],
+          "answer": "Parathyroid hormone"
+        },
+        {
+          "question": "What is the primary importance of the endocrine system in animal production?",
+          "choices": [
+            "It regulates growth, metabolism, reproduction, lactation, and adaptation to stress.",
+            "It is responsible only for digestion.",
+            "It functions exclusively in blood circulation.",
+            "It controls only voluntary muscular movements."
+          ],
+          "answer": "It regulates growth, metabolism, reproduction, lactation, and adaptation to stress."
+        }
+      ]
+    },
+    {
+      "title": "Part 5. The Cardiovascular System",
+      "description": "This examination covers the anatomy and functions of the heart, blood vessels, and blood components in farm animals. It focuses on heart chambers and valves, pulmonary and systemic circulation, blood composition, cardiac cycle, blood pressure, pulse rate, and the physiological mechanisms responsible for transporting oxygen, nutrients, hormones, and metabolic wastes throughout the body.",
+      "questions": [
+        {
+          "question": "What is the primary function of the cardiovascular system in farm animals?",
+          "choices": [
+            "To transport blood, oxygen, nutrients, hormones, and metabolic wastes throughout the body.",
+            "To digest feed and absorb nutrients.",
+            "To produce reproductive cells.",
+            "To regulate body movements only."
+          ],
+          "answer": "To transport blood, oxygen, nutrients, hormones, and metabolic wastes throughout the body."
+        },
+        {
+          "question": "What is the main pumping organ of the cardiovascular system?",
+          "choices": [
+            "Heart",
+            "Liver",
+            "Kidney",
+            "Lung"
+          ],
+          "answer": "Heart"
+        },
+        {
+          "question": "How many chambers are present in the normal adult mammalian heart?",
+          "choices": [
+            "Four",
+            "Two",
+            "Three",
+            "Five"
+          ],
+          "answer": "Four"
+        },
+        {
+          "question": "Which chambers of the heart receive blood returning from the body and lungs?",
+          "choices": [
+            "Right and left atria",
+            "Right and left ventricles",
+            "Aorta and pulmonary artery",
+            "Septum and myocardium"
+          ],
+          "answer": "Right and left atria"
+        },
+        {
+          "question": "Which chambers of the heart pump blood out of the heart?",
+          "choices": [
+            "Right and left ventricles",
+            "Right and left atria",
+            "Superior and inferior vena cava",
+            "Pulmonary veins"
+          ],
+          "answer": "Right and left ventricles"
+        },
+        {
+          "question": "Which chamber receives deoxygenated blood returning from the body?",
+          "choices": [
+            "Right atrium",
+            "Left atrium",
+            "Right ventricle",
+            "Left ventricle"
+          ],
+          "answer": "Right atrium"
+        },
+        {
+          "question": "Which chamber pumps deoxygenated blood to the lungs?",
+          "choices": [
+            "Right ventricle",
+            "Left ventricle",
+            "Right atrium",
+            "Left atrium"
+          ],
+          "answer": "Right ventricle"
+        },
+        {
+          "question": "Which chamber receives oxygenated blood from the lungs?",
+          "choices": [
+            "Left atrium",
+            "Right atrium",
+            "Left ventricle",
+            "Right ventricle"
+          ],
+          "answer": "Left atrium"
+        },
+        {
+          "question": "Which chamber has the thickest muscular wall because it pumps blood throughout the systemic circulation?",
+          "choices": [
+            "Left ventricle",
+            "Right ventricle",
+            "Left atrium",
+            "Right atrium"
+          ],
+          "answer": "Left ventricle"
+        },
+        {
+          "question": "What is the muscular middle layer of the heart wall called?",
+          "choices": [
+            "Myocardium",
+            "Endocardium",
+            "Epicardium",
+            "Pericardium"
+          ],
+          "answer": "Myocardium"
+        },
+        {
+          "question": "What is the innermost layer lining the chambers of the heart?",
+          "choices": [
+            "Endocardium",
+            "Myocardium",
+            "Epicardium",
+            "Pericardium"
+          ],
+          "answer": "Endocardium"
+        },
+        {
+          "question": "What is the protective sac surrounding the heart called?",
+          "choices": [
+            "Pericardium",
+            "Endocardium",
+            "Myocardium",
+            "Pleura"
+          ],
+          "answer": "Pericardium"
+        },
+        {
+          "question": "Which valve prevents the backflow of blood from the right ventricle into the right atrium?",
+          "choices": [
+            "Tricuspid valve",
+            "Mitral valve",
+            "Aortic valve",
+            "Pulmonary valve"
+          ],
+          "answer": "Tricuspid valve"
+        },
+        {
+          "question": "Which valve is located between the left atrium and left ventricle?",
+          "choices": [
+            "Mitral valve",
+            "Tricuspid valve",
+            "Pulmonary valve",
+            "Aortic valve"
+          ],
+          "answer": "Mitral valve"
+        },
+        {
+          "question": "Which valve prevents blood from flowing back into the right ventricle from the pulmonary artery?",
+          "choices": [
+            "Pulmonary semilunar valve",
+            "Aortic semilunar valve",
+            "Tricuspid valve",
+            "Mitral valve"
+          ],
+          "answer": "Pulmonary semilunar valve"
+        },
+        {
+          "question": "Which valve prevents the backflow of blood from the aorta into the left ventricle?",
+          "choices": [
+            "Aortic semilunar valve",
+            "Pulmonary semilunar valve",
+            "Tricuspid valve",
+            "Mitral valve"
+          ],
+          "answer": "Aortic semilunar valve"
+        },
+        {
+          "question": "Which blood vessel carries deoxygenated blood from the heart to the lungs?",
+          "choices": [
+            "Pulmonary artery",
+            "Pulmonary vein",
+            "Aorta",
+            "Vena cava"
+          ],
+          "answer": "Pulmonary artery"
+        },
+        {
+          "question": "Which blood vessels carry oxygenated blood from the lungs to the heart?",
+          "choices": [
+            "Pulmonary veins",
+            "Pulmonary arteries",
+            "Vena cava",
+            "Coronary arteries"
+          ],
+          "answer": "Pulmonary veins"
+        },
+        {
+          "question": "Which is the largest artery in the body?",
+          "choices": [
+            "Aorta",
+            "Pulmonary artery",
+            "Carotid artery",
+            "Femoral artery"
+          ],
+          "answer": "Aorta"
+        },
+        {
+          "question": "Which blood vessels return deoxygenated blood from the body to the right atrium?",
+          "choices": [
+            "Venae cavae",
+            "Pulmonary veins",
+            "Aorta",
+            "Coronary arteries"
+          ],
+          "answer": "Venae cavae"
+        },
+        {
+          "question": "Which type of blood vessel carries blood away from the heart?",
+          "choices": [
+            "Arteries",
+            "Veins",
+            "Capillaries",
+            "Venules"
+          ],
+          "answer": "Arteries"
+        },
+        {
+          "question": "Which blood vessels carry blood toward the heart?",
+          "choices": [
+            "Veins",
+            "Arteries",
+            "Arterioles",
+            "Capillaries"
+          ],
+          "answer": "Veins"
+        },
+        {
+          "question": "Which blood vessels are primarily responsible for the exchange of gases, nutrients, and metabolic wastes between blood and tissues?",
+          "choices": [
+            "Capillaries",
+            "Arteries",
+            "Veins",
+            "Venules"
+          ],
+          "answer": "Capillaries"
+        },
+        {
+          "question": "What are the smallest branches of arteries called?",
+          "choices": [
+            "Arterioles",
+            "Venules",
+            "Capillaries",
+            "Venae cavae"
+          ],
+          "answer": "Arterioles"
+        },
+        {
+          "question": "What are the small vessels that collect blood from capillaries and carry it toward larger veins?",
+          "choices": [
+            "Venules",
+            "Arterioles",
+            "Aorta",
+            "Coronary arteries"
+          ],
+          "answer": "Venules"
+        },
+        {
+          "question": "Which blood component is primarily responsible for transporting oxygen?",
+          "choices": [
+            "Red blood cells",
+            "White blood cells",
+            "Platelets",
+            "Plasma proteins"
+          ],
+          "answer": "Red blood cells"
+        },
+        {
+          "question": "Which pigment in red blood cells binds and transports oxygen?",
+          "choices": [
+            "Hemoglobin",
+            "Myoglobin",
+            "Fibrinogen",
+            "Albumin"
+          ],
+          "answer": "Hemoglobin"
+        },
+        {
+          "question": "Which blood cells are primarily responsible for body defense against infections?",
+          "choices": [
+            "White blood cells",
+            "Red blood cells",
+            "Platelets",
+            "Erythrocytes"
+          ],
+          "answer": "White blood cells"
+        },
+        {
+          "question": "Which blood component is primarily involved in blood clotting?",
+          "choices": [
+            "Platelets",
+            "Red blood cells",
+            "White blood cells",
+            "Albumin"
+          ],
+          "answer": "Platelets"
+        },
+        {
+          "question": "What is the liquid portion of blood in which blood cells are suspended?",
+          "choices": [
+            "Plasma",
+            "Serum",
+            "Hemoglobin",
+            "Lymph"
+          ],
+          "answer": "Plasma"
+        },
+        {
+          "question": "Which plasma protein plays an important role in maintaining blood osmotic pressure?",
+          "choices": [
+            "Albumin",
+            "Hemoglobin",
+            "Fibrin",
+            "Myosin"
+          ],
+          "answer": "Albumin"
+        },
+        {
+          "question": "Which plasma protein is essential for blood clot formation?",
+          "choices": [
+            "Fibrinogen",
+            "Albumin",
+            "Globulin",
+            "Hemoglobin"
+          ],
+          "answer": "Fibrinogen"
+        },
+        {
+          "question": "What is the process by which blood changes from a liquid into a clot to prevent excessive bleeding?",
+          "choices": [
+            "Coagulation",
+            "Hemolysis",
+            "Hematopoiesis",
+            "Osmosis"
+          ],
+          "answer": "Coagulation"
+        },
+        {
+          "question": "What is the process of producing blood cells called?",
+          "choices": [
+            "Hematopoiesis",
+            "Hemolysis",
+            "Hemostasis",
+            "Phagocytosis"
+          ],
+          "answer": "Hematopoiesis"
+        },
+        {
+          "question": "Which organ is the major site of blood cell production in healthy adult mammals?",
+          "choices": [
+            "Red bone marrow",
+            "Gallbladder",
+            "Pancreas",
+            "Urinary bladder"
+          ],
+          "answer": "Red bone marrow"
+        },
+        {
+          "question": "Which type of circulation carries blood from the heart to the lungs and back?",
+          "choices": [
+            "Pulmonary circulation",
+            "Systemic circulation",
+            "Coronary circulation",
+            "Portal circulation"
+          ],
+          "answer": "Pulmonary circulation"
+        },
+        {
+          "question": "Which type of circulation supplies oxygenated blood to the body tissues and returns deoxygenated blood to the heart?",
+          "choices": [
+            "Systemic circulation",
+            "Pulmonary circulation",
+            "Hepatic circulation",
+            "Renal circulation"
+          ],
+          "answer": "Systemic circulation"
+        },
+        {
+          "question": "Which blood vessels supply oxygen and nutrients directly to the heart muscle?",
+          "choices": [
+            "Coronary arteries",
+            "Pulmonary veins",
+            "Venae cavae",
+            "Carotid veins"
+          ],
+          "answer": "Coronary arteries"
+        },
+        {
+          "question": "What is the term for the amount of blood pumped by one ventricle during each heartbeat?",
+          "choices": [
+            "Stroke volume",
+            "Cardiac output",
+            "Blood pressure",
+            "Pulse rate"
+          ],
+          "answer": "Stroke volume"
+        },
+        {
+          "question": "What is cardiac output?",
+          "choices": [
+            "The volume of blood pumped by one ventricle per minute.",
+            "The volume of blood pumped per heartbeat.",
+            "The pressure exerted by blood on artery walls.",
+            "The number of white blood cells per minute."
+          ],
+          "answer": "The volume of blood pumped by one ventricle per minute."
+        },
+        {
+          "question": "Which formula correctly represents cardiac output?",
+          "choices": [
+            "Heart rate × Stroke volume",
+            "Heart rate ÷ Stroke volume",
+            "Blood pressure × Blood volume",
+            "Stroke volume ÷ Heart rate"
+          ],
+          "answer": "Heart rate × Stroke volume"
+        },
+        {
+          "question": "What is the term for the rhythmic expansion of arteries caused by the pumping action of the heart?",
+          "choices": [
+            "Pulse",
+            "Respiration",
+            "Peristalsis",
+            "Diffusion"
+          ],
+          "answer": "Pulse"
+        },
+        {
+          "question": "What is the pressure exerted by circulating blood against the walls of blood vessels called?",
+          "choices": [
+            "Blood pressure",
+            "Osmotic pressure",
+            "Atmospheric pressure",
+            "Hydrostatic pressure of the lungs"
+          ],
+          "answer": "Blood pressure"
+        },
+        {
+          "question": "Which phase of the cardiac cycle occurs when the heart muscle contracts?",
+          "choices": [
+            "Systole",
+            "Diastole",
+            "Depolarization only",
+            "Repolarization only"
+          ],
+          "answer": "Systole"
+        },
+        {
+          "question": "Which phase of the cardiac cycle occurs when the heart muscle relaxes and its chambers fill with blood?",
+          "choices": [
+            "Diastole",
+            "Systole",
+            "Coagulation",
+            "Hemolysis"
+          ],
+          "answer": "Diastole"
+        },
+        {
+          "question": "Which structure normally initiates the electrical impulse that regulates the heartbeat?",
+          "choices": [
+            "Sinoatrial (SA) node",
+            "Atrioventricular (AV) node",
+            "Bundle of His",
+            "Purkinje fibers"
+          ],
+          "answer": "Sinoatrial (SA) node"
+        },
+        {
+          "question": "What is commonly known as the natural pacemaker of the heart?",
+          "choices": [
+            "Sinoatrial (SA) node",
+            "Atrioventricular (AV) node",
+            "Aorta",
+            "Pulmonary artery"
+          ],
+          "answer": "Sinoatrial (SA) node"
+        },
+        {
+          "question": "Which structure delays the electrical impulse before it passes from the atria to the ventricles?",
+          "choices": [
+            "Atrioventricular (AV) node",
+            "Sinoatrial (SA) node",
+            "Aorta",
+            "Coronary sinus"
+          ],
+          "answer": "Atrioventricular (AV) node"
+        },
+        {
+          "question": "Which blood component is responsible for transporting most carbon dioxide from body tissues to the lungs in the form of bicarbonate ions?",
+          "choices": [
+            "Plasma",
+            "Platelets",
+            "Red blood cells only",
+            "White blood cells"
+          ],
+          "answer": "Plasma"
+        },
+        {
+          "question": "What is the overall importance of the cardiovascular system in farm animal production?",
+          "choices": [
+            "It maintains tissue perfusion and transports oxygen, nutrients, hormones, and metabolic wastes necessary for growth and production.",
+            "It is responsible only for digestion.",
+            "It controls only voluntary movements.",
+            "It produces all reproductive hormones."
+          ],
+          "answer": "It maintains tissue perfusion and transports oxygen, nutrients, hormones, and metabolic wastes necessary for growth and production."
+        }
+      ]
+    },
+    {
+      "title": "Part 6. The Excretory System",
+      "description": "This examination covers the anatomy and physiology of the excretory system of farm animals, including kidney functions, nephron structure, urine formation, waste elimination, water and electrolyte balance, hormonal regulation, and common urinary disorders.",
+      "questions": [
+        {
+          "question": "What is the primary organ responsible for removing metabolic waste products from the blood in farm animals?",
+          "choices": [
+            "Kidneys",
+            "Liver",
+            "Lungs",
+            "Pancreas"
+          ],
+          "answer": "Kidneys"
+        },
+        {
+          "question": "What is the functional unit of the kidney?",
+          "choices": [
+            "Nephron",
+            "Neuron",
+            "Alveolus",
+            "Neurilemma"
+          ],
+          "answer": "Nephron"
+        },
+        {
+          "question": "Which structure of the nephron is primarily responsible for the initial filtration of blood?",
+          "choices": [
+            "Glomerulus",
+            "Loop of Henle",
+            "Collecting duct",
+            "Distal convoluted tubule"
+          ],
+          "answer": "Glomerulus"
+        },
+        {
+          "question": "The glomerulus is enclosed by which structure?",
+          "choices": [
+            "Bowman's capsule",
+            "Renal pelvis",
+            "Loop of Henle",
+            "Collecting duct"
+          ],
+          "answer": "Bowman's capsule"
+        },
+        {
+          "question": "What is the primary function of Bowman's capsule?",
+          "choices": [
+            "Collecting the filtrate from the glomerulus",
+            "Producing erythrocytes",
+            "Storing concentrated urine",
+            "Secreting bile pigments"
+          ],
+          "answer": "Collecting the filtrate from the glomerulus"
+        },
+        {
+          "question": "Which process involves the movement of water and small dissolved substances from the blood into Bowman's capsule?",
+          "choices": [
+            "Glomerular filtration",
+            "Tubular secretion",
+            "Tubular reabsorption",
+            "Active transport"
+          ],
+          "answer": "Glomerular filtration"
+        },
+        {
+          "question": "Where does the majority of water and nutrient reabsorption occur in the nephron?",
+          "choices": [
+            "Proximal convoluted tubule",
+            "Distal convoluted tubule",
+            "Collecting duct",
+            "Bowman's capsule"
+          ],
+          "answer": "Proximal convoluted tubule"
+        },
+        {
+          "question": "Which part of the nephron plays a major role in establishing the osmotic gradient necessary for producing concentrated urine?",
+          "choices": [
+            "Loop of Henle",
+            "Glomerulus",
+            "Bowman's capsule",
+            "Renal artery"
+          ],
+          "answer": "Loop of Henle"
+        },
+        {
+          "question": "Which portion of the nephron is primarily responsible for fine-tuning electrolyte balance through selective reabsorption and secretion?",
+          "choices": [
+            "Distal convoluted tubule",
+            "Bowman's capsule",
+            "Glomerulus",
+            "Renal capsule"
+          ],
+          "answer": "Distal convoluted tubule"
+        },
+        {
+          "question": "Which hormone increases water reabsorption in the collecting ducts of the kidneys?",
+          "choices": [
+            "Antidiuretic hormone (ADH)",
+            "Insulin",
+            "Glucagon",
+            "Thyroxine"
+          ],
+          "answer": "Antidiuretic hormone (ADH)"
+        },
+        {
+          "question": "Antidiuretic hormone (ADH) is released into the bloodstream from which gland?",
+          "choices": [
+            "Posterior pituitary gland",
+            "Anterior pituitary gland",
+            "Thyroid gland",
+            "Adrenal cortex"
+          ],
+          "answer": "Posterior pituitary gland"
+        },
+        {
+          "question": "What is the principal nitrogenous waste product excreted by mammals?",
+          "choices": [
+            "Urea",
+            "Uric acid",
+            "Ammonia",
+            "Creatinine phosphate"
+          ],
+          "answer": "Urea"
+        },
+        {
+          "question": "Which nitrogenous waste product is the principal form of nitrogen excretion in birds?",
+          "choices": [
+            "Uric acid",
+            "Urea",
+            "Ammonia",
+            "Creatinine"
+          ],
+          "answer": "Uric acid"
+        },
+        {
+          "question": "Which nitrogenous waste product is produced primarily through the metabolism of amino acids and detoxification of ammonia in the liver?",
+          "choices": [
+            "Urea",
+            "Glucose",
+            "Glycogen",
+            "Cholesterol"
+          ],
+          "answer": "Urea"
+        },
+        {
+          "question": "Which organ converts toxic ammonia into urea through the urea cycle in mammals?",
+          "choices": [
+            "Liver",
+            "Kidney",
+            "Spleen",
+            "Pancreas"
+          ],
+          "answer": "Liver"
+        },
+        {
+          "question": "What is the main function of the renal artery?",
+          "choices": [
+            "To carry blood to the kidneys for filtration",
+            "To transport urine to the bladder",
+            "To carry urine to the urethra",
+            "To transport filtered blood to the heart"
+          ],
+          "answer": "To carry blood to the kidneys for filtration"
+        },
+        {
+          "question": "Which blood vessel carries filtered blood away from the kidneys?",
+          "choices": [
+            "Renal vein",
+            "Renal artery",
+            "Ureter",
+            "Urethra"
+          ],
+          "answer": "Renal vein"
+        },
+        {
+          "question": "What is the function of the ureters?",
+          "choices": [
+            "To transport urine from the kidneys to the urinary bladder",
+            "To transport blood to the kidneys",
+            "To filter blood plasma",
+            "To release urine outside the body"
+          ],
+          "answer": "To transport urine from the kidneys to the urinary bladder"
+        },
+        {
+          "question": "Which structure temporarily stores urine before it is eliminated from the body?",
+          "choices": [
+            "Urinary bladder",
+            "Renal pelvis",
+            "Glomerulus",
+            "Adrenal gland"
+          ],
+          "answer": "Urinary bladder"
+        },
+        {
+          "question": "What is the function of the urethra?",
+          "choices": [
+            "To transport urine from the urinary bladder to the exterior",
+            "To transport urine from the kidneys to the bladder",
+            "To filter nitrogenous waste",
+            "To produce urine"
+          ],
+          "answer": "To transport urine from the urinary bladder to the exterior"
+        },
+        {
+          "question": "Which structure regulates the passage of urine from the urinary bladder through voluntary control in humans and many domestic mammals?",
+          "choices": [
+            "External urethral sphincter",
+            "Renal pelvis",
+            "Glomerulus",
+            "Ureter"
+          ],
+          "answer": "External urethral sphincter"
+        },
+        {
+          "question": "Which hormone promotes sodium reabsorption and potassium secretion in the distal nephron?",
+          "choices": [
+            "Aldosterone",
+            "Insulin",
+            "Melatonin",
+            "Oxytocin"
+          ],
+          "answer": "Aldosterone"
+        },
+        {
+          "question": "Aldosterone is secreted by which part of the adrenal gland?",
+          "choices": [
+            "Zona glomerulosa of the adrenal cortex",
+            "Adrenal medulla",
+            "Zona reticularis",
+            "Zona fasciculata"
+          ],
+          "answer": "Zona glomerulosa of the adrenal cortex"
+        },
+        {
+          "question": "What is the primary effect of aldosterone on kidney function?",
+          "choices": [
+            "Increased sodium reabsorption and potassium secretion",
+            "Decreased sodium reabsorption",
+            "Increased glucose excretion",
+            "Complete inhibition of water reabsorption"
+          ],
+          "answer": "Increased sodium reabsorption and potassium secretion"
+        },
+        {
+          "question": "Which hormone is released by the heart in response to increased blood volume and promotes sodium excretion by the kidneys?",
+          "choices": [
+            "Atrial natriuretic peptide (ANP)",
+            "Aldosterone",
+            "Antidiuretic hormone",
+            "Cortisol"
+          ],
+          "answer": "Atrial natriuretic peptide (ANP)"
+        },
+        {
+          "question": "What is the primary function of the kidneys in maintaining homeostasis?",
+          "choices": [
+            "Regulating water, electrolytes, and acid-base balance",
+            "Producing digestive enzymes",
+            "Synthesizing bile",
+            "Regulating voluntary muscle contraction"
+          ],
+          "answer": "Regulating water, electrolytes, and acid-base balance"
+        },
+        {
+          "question": "Which part of the kidney collects urine from the renal papillae before it enters the ureter?",
+          "choices": [
+            "Renal calyces",
+            "Renal cortex",
+            "Glomerulus",
+            "Renal artery"
+          ],
+          "answer": "Renal calyces"
+        },
+        {
+          "question": "Which region of the kidney contains most of the renal corpuscles and convoluted tubules?",
+          "choices": [
+            "Renal cortex",
+            "Renal medulla",
+            "Renal pelvis",
+            "Renal capsule"
+          ],
+          "answer": "Renal cortex"
+        },
+        {
+          "question": "Which region of the kidney contains the loops of Henle and collecting ducts?",
+          "choices": [
+            "Renal medulla",
+            "Renal cortex",
+            "Renal capsule",
+            "Renal hilus"
+          ],
+          "answer": "Renal medulla"
+        },
+        {
+          "question": "Which structure is responsible for carrying urine from the renal pelvis toward the urinary bladder?",
+          "choices": [
+            "Ureter",
+            "Urethra",
+            "Renal artery",
+            "Renal vein"
+          ],
+          "answer": "Ureter"
+        },
+        {
+          "question": "Which animal group generally has a highly efficient renal mechanism for conserving water through the production of concentrated urine?",
+          "choices": [
+            "Desert-adapted mammals",
+            "Aquatic mammals",
+            "Animals with no functional kidneys",
+            "All animals have identical urine-concentrating abilities"
+          ],
+          "answer": "Desert-adapted mammals"
+        },
+        {
+          "question": "Which of the following animals normally possesses a lobulated kidney?",
+          "choices": [
+            "Cattle",
+            "Horse",
+            "Sheep",
+            "Goat"
+          ],
+          "answer": "Cattle"
+        },
+        {
+          "question": "Which domestic farm animal has a smooth, externally unlobulated kidney?",
+          "choices": [
+            "Horse",
+            "Cattle",
+            "Adult bovine",
+            "None of the above"
+          ],
+          "answer": "Horse"
+        },
+        {
+          "question": "In cattle, the kidneys are externally lobulated. What is the significance of this characteristic?",
+          "choices": [
+            "It reflects the distinct external lobulation of the bovine kidney",
+            "It indicates the absence of renal tissue",
+            "It indicates that cattle lack renal medullary tissue",
+            "It means that cattle do not produce concentrated urine"
+          ],
+          "answer": "It reflects the distinct external lobulation of the bovine kidney"
+        },
+        {
+          "question": "Which of the following is the major nitrogenous waste product excreted by pigs?",
+          "choices": [
+            "Urea",
+            "Uric acid",
+            "Ammonia",
+            "Bilirubin"
+          ],
+          "answer": "Urea"
+        },
+        {
+          "question": "What is the term for the presence of excessive glucose in the urine?",
+          "choices": [
+            "Glycosuria",
+            "Hematuria",
+            "Proteinuria",
+            "Ketonuria"
+          ],
+          "answer": "Glycosuria"
+        },
+        {
+          "question": "The presence of blood in the urine is medically termed:",
+          "choices": [
+            "Hematuria",
+            "Glycosuria",
+            "Polyuria",
+            "Anuria"
+          ],
+          "answer": "Hematuria"
+        },
+        {
+          "question": "What is the term for excessive production and excretion of urine?",
+          "choices": [
+            "Polyuria",
+            "Oliguria",
+            "Anuria",
+            "Dysuria"
+          ],
+          "answer": "Polyuria"
+        },
+        {
+          "question": "What is the term used to describe abnormally low urine production?",
+          "choices": [
+            "Oliguria",
+            "Polyuria",
+            "Hematuria",
+            "Glycosuria"
+          ],
+          "answer": "Oliguria"
+        },
+        {
+          "question": "Complete or nearly complete absence of urine production is referred to as:",
+          "choices": [
+            "Anuria",
+            "Polyuria",
+            "Dysuria",
+            "Nocturia"
+          ],
+          "answer": "Anuria"
+        },
+        {
+          "question": "Which condition refers to the presence of excessive protein in the urine?",
+          "choices": [
+            "Proteinuria",
+            "Glycosuria",
+            "Hematuria",
+            "Ketonuria"
+          ],
+          "answer": "Proteinuria"
+        },
+        {
+          "question": "What is the primary effect of dehydration on urine concentration in healthy farm animals?",
+          "choices": [
+            "Urine becomes more concentrated",
+            "Urine becomes more dilute",
+            "Urine production always increases",
+            "Urine production completely stops immediately"
+          ],
+          "answer": "Urine becomes more concentrated"
+        },
+        {
+          "question": "Which mechanism helps maintain glomerular filtration rate when blood pressure changes moderately?",
+          "choices": [
+            "Renal autoregulation",
+            "Pulmonary ventilation",
+            "Intestinal peristalsis",
+            "Hepatic circulation"
+          ],
+          "answer": "Renal autoregulation"
+        },
+        {
+          "question": "What is the normal direction of tubular reabsorption?",
+          "choices": [
+            "From the renal tubular fluid into the blood",
+            "From the blood into the renal tubular fluid",
+            "From the urinary bladder into the kidney",
+            "From the ureter into the glomerulus"
+          ],
+          "answer": "From the renal tubular fluid into the blood"
+        },
+        {
+          "question": "What is tubular secretion?",
+          "choices": [
+            "Movement of substances from the blood into the renal tubular fluid",
+            "Movement of substances from the tubules into the blood",
+            "Filtration of blood into Bowman's capsule",
+            "Storage of urine in the bladder"
+          ],
+          "answer": "Movement of substances from the blood into the renal tubular fluid"
+        },
+        {
+          "question": "Which electrolyte is particularly important in maintaining membrane potential and is extensively regulated through renal excretion?",
+          "choices": [
+            "Potassium",
+            "Iron",
+            "Iodine",
+            "Fluoride"
+          ],
+          "answer": "Potassium"
+        },
+        {
+          "question": "Which kidney-produced enzyme initiates the renin-angiotensin-aldosterone system in response to reduced renal perfusion?",
+          "choices": [
+            "Renin",
+            "Pepsin",
+            "Trypsin",
+            "Amylase"
+          ],
+          "answer": "Renin"
+        },
+        {
+          "question": "What is the primary action of angiotensin II in the regulation of blood pressure?",
+          "choices": [
+            "Vasoconstriction",
+            "Vasodilation",
+            "Inhibition of thirst",
+            "Decreased aldosterone secretion"
+          ],
+          "answer": "Vasoconstriction"
+        },
+        {
+          "question": "Which kidney-produced hormone stimulates red blood cell production in the bone marrow?",
+          "choices": [
+            "Erythropoietin",
+            "Insulin",
+            "Prolactin",
+            "Calcitonin"
+          ],
+          "answer": "Erythropoietin"
+        },
+        {
+          "question": "Which of the following is an important metabolic function of the kidneys aside from urine formation?",
+          "choices": [
+            "Activation of vitamin D into its biologically active form",
+            "Production of bile salts",
+            "Synthesis of digestive amylase",
+            "Production of pancreatic insulin"
+          ],
+          "answer": "Activation of vitamin D into its biologically active form"
+        }
+      ]
+    },
+    {
+      "title": "Part 7. The Reproductive System",
+      "description": "This examination covers the anatomy and physiology of the reproductive system of farm animals, including male and female reproductive organs, gamete production, hormonal regulation, estrous cycle, ovulation, fertilization, gestation, parturition, and lactation.",
+      "questions": [
+        {
+          "question": "What is the primary function of the reproductive system in farm animals?",
+          "choices": [
+            "Production of offspring and continuation of the species",
+            "Digestion and absorption of nutrients",
+            "Regulation of body temperature",
+            "Elimination of metabolic waste"
+          ],
+          "answer": "Production of offspring and continuation of the species"
+        },
+        {
+          "question": "Which male reproductive organ produces sperm cells?",
+          "choices": [
+            "Testes",
+            "Epididymis",
+            "Prostate gland",
+            "Vas deferens"
+          ],
+          "answer": "Testes"
+        },
+        {
+          "question": "What is the primary function of the epididymis?",
+          "choices": [
+            "Sperm maturation, storage, and transport",
+            "Production of testosterone",
+            "Production of seminal plasma",
+            "Formation of urine"
+          ],
+          "answer": "Sperm maturation, storage, and transport"
+        },
+        {
+          "question": "Which hormone is primarily responsible for the development and maintenance of male secondary sexual characteristics?",
+          "choices": [
+            "Testosterone",
+            "Estrogen",
+            "Progesterone",
+            "Prolactin"
+          ],
+          "answer": "Testosterone"
+        },
+        {
+          "question": "Which cells in the testes produce testosterone?",
+          "choices": [
+            "Leydig cells",
+            "Sertoli cells",
+            "Spermatogonia",
+            "Germinal epithelial cells"
+          ],
+          "answer": "Leydig cells"
+        },
+        {
+          "question": "Which cells provide nourishment and support to developing sperm cells within the seminiferous tubules?",
+          "choices": [
+            "Sertoli cells",
+            "Leydig cells",
+            "Luteal cells",
+            "Theca cells"
+          ],
+          "answer": "Sertoli cells"
+        },
+        {
+          "question": "Where does spermatogenesis occur?",
+          "choices": [
+            "Seminiferous tubules",
+            "Epididymis",
+            "Vas deferens",
+            "Prostate gland"
+          ],
+          "answer": "Seminiferous tubules"
+        },
+        {
+          "question": "What is the term for the production of sperm cells?",
+          "choices": [
+            "Spermatogenesis",
+            "Oogenesis",
+            "Ovulation",
+            "Fertilization"
+          ],
+          "answer": "Spermatogenesis"
+        },
+        {
+          "question": "Which structure transports sperm from the epididymis toward the urethra?",
+          "choices": [
+            "Vas deferens",
+            "Ureter",
+            "Seminiferous tubule",
+            "Renal pelvis"
+          ],
+          "answer": "Vas deferens"
+        },
+        {
+          "question": "What is the primary function of the seminal vesicles in male farm animals?",
+          "choices": [
+            "Secretion of seminal fluid that provides nutrients and contributes to semen volume",
+            "Production of sperm cells",
+            "Storage of urine",
+            "Secretion of testosterone"
+          ],
+          "answer": "Secretion of seminal fluid that provides nutrients and contributes to semen volume"
+        },
+        {
+          "question": "Which male reproductive gland produces a secretion that contributes to semen formation and helps support sperm function?",
+          "choices": [
+            "Prostate gland",
+            "Thyroid gland",
+            "Adrenal gland",
+            "Pituitary gland"
+          ],
+          "answer": "Prostate gland"
+        },
+        {
+          "question": "What is the primary function of the bulbourethral glands?",
+          "choices": [
+            "Secretion of mucus that lubricates and helps prepare the urethra for ejaculation",
+            "Production of testosterone",
+            "Storage of mature sperm",
+            "Production of ova"
+          ],
+          "answer": "Secretion of mucus that lubricates and helps prepare the urethra for ejaculation"
+        },
+        {
+          "question": "Which organ serves as the copulatory organ of male farm animals?",
+          "choices": [
+            "Penis",
+            "Scrotum",
+            "Epididymis",
+            "Prostate gland"
+          ],
+          "answer": "Penis"
+        },
+        {
+          "question": "What is the primary function of the scrotum?",
+          "choices": [
+            "Maintaining the testes at a temperature suitable for sperm production",
+            "Producing seminal fluid",
+            "Storing urine",
+            "Producing testosterone"
+          ],
+          "answer": "Maintaining the testes at a temperature suitable for sperm production"
+        },
+        {
+          "question": "Why is the temperature of the testes generally lower than the internal body temperature?",
+          "choices": [
+            "Normal spermatogenesis requires a temperature below core body temperature",
+            "Testosterone cannot be produced at body temperature",
+            "Sperm cells develop only at freezing temperatures",
+            "The testes do not have blood circulation"
+          ],
+          "answer": "Normal spermatogenesis requires a temperature below core body temperature"
+        },
+        {
+          "question": "Which female reproductive organ produces ova and secretes estrogen and progesterone?",
+          "choices": [
+            "Ovary",
+            "Uterus",
+            "Vagina",
+            "Cervix"
+          ],
+          "answer": "Ovary"
+        },
+        {
+          "question": "What is the female reproductive cell called?",
+          "choices": [
+            "Ovum",
+            "Spermatozoon",
+            "Zygote",
+            "Embryo"
+          ],
+          "answer": "Ovum"
+        },
+        {
+          "question": "What is the process of formation and development of female reproductive cells called?",
+          "choices": [
+            "Oogenesis",
+            "Spermatogenesis",
+            "Spermiogenesis",
+            "Fertilization"
+          ],
+          "answer": "Oogenesis"
+        },
+        {
+          "question": "Which hormone stimulates the growth and development of ovarian follicles?",
+          "choices": [
+            "Follicle-stimulating hormone (FSH)",
+            "Oxytocin",
+            "Prolactin",
+            "Testosterone"
+          ],
+          "answer": "Follicle-stimulating hormone (FSH)"
+        },
+        {
+          "question": "Which hormone is primarily responsible for triggering ovulation?",
+          "choices": [
+            "Luteinizing hormone (LH)",
+            "Follicle-stimulating hormone (FSH)",
+            "Progesterone",
+            "Prolactin"
+          ],
+          "answer": "Luteinizing hormone (LH)"
+        },
+        {
+          "question": "Which hormone is mainly secreted by developing ovarian follicles?",
+          "choices": [
+            "Estrogen",
+            "Progesterone",
+            "Testosterone",
+            "Oxytocin"
+          ],
+          "answer": "Estrogen"
+        },
+        {
+          "question": "Which hormone is primarily secreted by the corpus luteum?",
+          "choices": [
+            "Progesterone",
+            "Estrogen",
+            "Testosterone",
+            "FSH"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "What is the primary function of progesterone during pregnancy?",
+          "choices": [
+            "Maintaining the uterine environment and supporting pregnancy",
+            "Triggering milk letdown",
+            "Initiating sperm production",
+            "Stimulating ovulation directly"
+          ],
+          "answer": "Maintaining the uterine environment and supporting pregnancy"
+        },
+        {
+          "question": "What is the term for the release of a mature ovum from the ovarian follicle?",
+          "choices": [
+            "Ovulation",
+            "Fertilization",
+            "Implantation",
+            "Parturition"
+          ],
+          "answer": "Ovulation"
+        },
+        {
+          "question": "Which structure develops from the ruptured ovarian follicle after ovulation?",
+          "choices": [
+            "Corpus luteum",
+            "Graafian follicle",
+            "Zona pellucida",
+            "Endometrium"
+          ],
+          "answer": "Corpus luteum"
+        },
+        {
+          "question": "Where does fertilization normally occur in most domestic farm mammals?",
+          "choices": [
+            "Ampulla of the oviduct",
+            "Uterine body",
+            "Cervix",
+            "Vagina"
+          ],
+          "answer": "Ampulla of the oviduct"
+        },
+        {
+          "question": "What is the primary function of the oviduct?",
+          "choices": [
+            "Transporting the ovum and serving as the usual site of fertilization",
+            "Producing progesterone during pregnancy",
+            "Storing urine",
+            "Supporting fetal development throughout pregnancy"
+          ],
+          "answer": "Transporting the ovum and serving as the usual site of fertilization"
+        },
+        {
+          "question": "Which part of the female reproductive tract is the primary site of fetal development?",
+          "choices": [
+            "Uterus",
+            "Ovary",
+            "Vagina",
+            "Oviduct"
+          ],
+          "answer": "Uterus"
+        },
+        {
+          "question": "What is the innermost lining of the uterus called?",
+          "choices": [
+            "Endometrium",
+            "Myometrium",
+            "Perimetrium",
+            "Mesometrium"
+          ],
+          "answer": "Endometrium"
+        },
+        {
+          "question": "Which uterine layer is responsible for muscular contractions during parturition?",
+          "choices": [
+            "Myometrium",
+            "Endometrium",
+            "Perimetrium",
+            "Epimetrium"
+          ],
+          "answer": "Myometrium"
+        },
+        {
+          "question": "What is the primary function of the cervix in female farm animals?",
+          "choices": [
+            "Acting as a protective barrier between the uterus and vagina and dilating during parturition",
+            "Producing ova",
+            "Producing progesterone",
+            "Serving as the primary site of fertilization"
+          ],
+          "answer": "Acting as a protective barrier between the uterus and vagina and dilating during parturition"
+        },
+        {
+          "question": "Which female reproductive organ receives the penis during natural mating and serves as the birth canal?",
+          "choices": [
+            "Vagina",
+            "Ovary",
+            "Oviduct",
+            "Uterine horn"
+          ],
+          "answer": "Vagina"
+        },
+        {
+          "question": "What is the term for the period when a female animal is sexually receptive to mating?",
+          "choices": [
+            "Estrus",
+            "Diestrus",
+            "Anestrus",
+            "Metestrus"
+          ],
+          "answer": "Estrus"
+        },
+        {
+          "question": "Which stage of the estrous cycle is characterized by the presence of a functional corpus luteum and elevated progesterone?",
+          "choices": [
+            "Diestrus",
+            "Proestrus",
+            "Estrus",
+            "Metestrus"
+          ],
+          "answer": "Diestrus"
+        },
+        {
+          "question": "During which stage of the estrous cycle does the ovarian follicle develop and estrogen secretion increase?",
+          "choices": [
+            "Proestrus",
+            "Diestrus",
+            "Metestrus",
+            "Anestrus"
+          ],
+          "answer": "Proestrus"
+        },
+        {
+          "question": "Which stage of the estrous cycle is characterized by sexual receptivity and acceptance of the male?",
+          "choices": [
+            "Estrus",
+            "Proestrus",
+            "Diestrus",
+            "Anestrus"
+          ],
+          "answer": "Estrus"
+        },
+        {
+          "question": "What is the average duration of the estrous cycle in cattle?",
+          "choices": [
+            "21 days",
+            "7 days",
+            "14 days",
+            "30 days"
+          ],
+          "answer": "21 days"
+        },
+        {
+          "question": "What is the average duration of the estrous cycle in pigs?",
+          "choices": [
+            "21 days",
+            "10 days",
+            "14 days",
+            "30 days"
+          ],
+          "answer": "21 days"
+        },
+        {
+          "question": "What is the average duration of the estrous cycle in ewes?",
+          "choices": [
+            "17 days",
+            "21 days",
+            "28 days",
+            "35 days"
+          ],
+          "answer": "17 days"
+        },
+        {
+          "question": "What is the average duration of the estrous cycle in mares?",
+          "choices": [
+            "21 days",
+            "14 days",
+            "17 days",
+            "30 days"
+          ],
+          "answer": "21 days"
+        },
+        {
+          "question": "Which farm animal is classified as a seasonally polyestrous, long-day breeder?",
+          "choices": [
+            "Mare",
+            "Ewe",
+            "Doe",
+            "Sow"
+          ],
+          "answer": "Mare"
+        },
+        {
+          "question": "Which farm animals are generally classified as seasonally polyestrous, short-day breeders?",
+          "choices": [
+            "Sheep and goats",
+            "Horses and donkeys",
+            "Cattle and buffaloes",
+            "Pigs and chickens"
+          ],
+          "answer": "Sheep and goats"
+        },
+        {
+          "question": "What is the term for the period from fertilization until birth in female farm animals?",
+          "choices": [
+            "Gestation",
+            "Lactation",
+            "Estrus",
+            "Ovulation"
+          ],
+          "answer": "Gestation"
+        },
+        {
+          "question": "What is the average gestation period of cattle?",
+          "choices": [
+            "Approximately 283 days",
+            "114 days",
+            "150 days",
+            "340 days"
+          ],
+          "answer": "Approximately 283 days"
+        },
+        {
+          "question": "What is the average gestation period of pigs?",
+          "choices": [
+            "Approximately 114 days",
+            "150 days",
+            "283 days",
+            "340 days"
+          ],
+          "answer": "Approximately 114 days"
+        },
+        {
+          "question": "What is the average gestation period of goats?",
+          "choices": [
+            "Approximately 150 days",
+            "114 days",
+            "283 days",
+            "340 days"
+          ],
+          "answer": "Approximately 150 days"
+        },
+        {
+          "question": "What is the average gestation period of horses?",
+          "choices": [
+            "Approximately 340 days",
+            "114 days",
+            "150 days",
+            "283 days"
+          ],
+          "answer": "Approximately 340 days"
+        },
+        {
+          "question": "Which hormone is responsible for uterine contractions during parturition and milk ejection during lactation?",
+          "choices": [
+            "Oxytocin",
+            "Prolactin",
+            "Estrogen",
+            "FSH"
+          ],
+          "answer": "Oxytocin"
+        },
+        {
+          "question": "Which hormone stimulates the development and maintenance of milk-producing cells in the mammary glands?",
+          "choices": [
+            "Prolactin",
+            "Oxytocin",
+            "Testosterone",
+            "LH"
+          ],
+          "answer": "Prolactin"
+        },
+        {
+          "question": "What is the term for the process of giving birth in farm animals?",
+          "choices": [
+            "Parturition",
+            "Fertilization",
+            "Lactation",
+            "Implantation"
+          ],
+          "answer": "Parturition"
+        }
+      ]
+    },
+    {
+      "title": "Part 8. Animal Body Temperature Regulation and Physiological Processes",
+      "description": "This examination covers body temperature regulation, thermoregulation, physiological processes of internal organs, homeostasis, heat stress, environmental adaptation, and the physiological responses of farm animals to environmental challenges.",
+      "questions": [
+        {
+          "question": "What is the term for the ability of an animal to maintain a relatively constant internal body temperature despite changes in environmental temperature?",
+          "choices": [
+            "Thermoregulation",
+            "Thermogenesis",
+            "Respiration",
+            "Osmoregulation"
+          ],
+          "answer": "Thermoregulation"
+        },
+        {
+          "question": "Which part of the brain serves as the primary thermoregulatory center in farm animals?",
+          "choices": [
+            "Hypothalamus",
+            "Cerebellum",
+            "Medulla oblongata",
+            "Cerebral cortex"
+          ],
+          "answer": "Hypothalamus"
+        },
+        {
+          "question": "What is the normal approximate rectal temperature range of healthy adult cattle?",
+          "choices": [
+            "38.0–39.3°C",
+            "35.0–36.0°C",
+            "40.5–42.0°C",
+            "42.5–43.5°C"
+          ],
+          "answer": "38.0–39.3°C"
+        },
+        {
+          "question": "Which physiological process involves the production of heat through metabolic activities?",
+          "choices": [
+            "Thermogenesis",
+            "Thermolysis",
+            "Evaporation",
+            "Conduction"
+          ],
+          "answer": "Thermogenesis"
+        },
+        {
+          "question": "Which mechanism of heat loss occurs when heat is transferred from an animal's body to a cooler surrounding surface without direct contact?",
+          "choices": [
+            "Radiation",
+            "Conduction",
+            "Convection",
+            "Evaporation"
+          ],
+          "answer": "Radiation"
+        },
+        {
+          "question": "Heat transfer between an animal's body and a cooler object through direct physical contact is called:",
+          "choices": [
+            "Conduction",
+            "Radiation",
+            "Evaporation",
+            "Convection"
+          ],
+          "answer": "Conduction"
+        },
+        {
+          "question": "Which mechanism of heat loss occurs when moving air carries heat away from the animal's body?",
+          "choices": [
+            "Convection",
+            "Conduction",
+            "Radiation",
+            "Metabolism"
+          ],
+          "answer": "Convection"
+        },
+        {
+          "question": "Which mechanism of heat loss involves the conversion of water into vapor from the skin or respiratory tract?",
+          "choices": [
+            "Evaporation",
+            "Radiation",
+            "Conduction",
+            "Convection"
+          ],
+          "answer": "Evaporation"
+        },
+        {
+          "question": "Which physiological response helps cattle dissipate excess body heat under hot environmental conditions?",
+          "choices": [
+            "Increased respiratory rate",
+            "Decreased respiratory rate",
+            "Increased shivering",
+            "Reduced peripheral blood flow"
+          ],
+          "answer": "Increased respiratory rate"
+        },
+        {
+          "question": "What is panting?",
+          "choices": [
+            "Rapid, shallow breathing that increases evaporative heat loss",
+            "Slow breathing associated with sleep",
+            "Involuntary muscle contraction for heat production",
+            "Decreased respiratory activity during digestion"
+          ],
+          "answer": "Rapid, shallow breathing that increases evaporative heat loss"
+        },
+        {
+          "question": "Which animal is particularly known for sweating as an important mechanism of heat dissipation?",
+          "choices": [
+            "Horse",
+            "Pig",
+            "Chicken",
+            "Rabbit"
+          ],
+          "answer": "Horse"
+        },
+        {
+          "question": "Why are pigs particularly susceptible to heat stress?",
+          "choices": [
+            "They have relatively few functional sweat glands",
+            "They have exceptionally high sweat production",
+            "They lack a respiratory system",
+            "They cannot increase their water consumption"
+          ],
+          "answer": "They have relatively few functional sweat glands"
+        },
+        {
+          "question": "Which of the following is a common behavioral response of livestock exposed to excessive environmental heat?",
+          "choices": [
+            "Seeking shade and reducing physical activity",
+            "Increasing feed intake",
+            "Gathering in direct sunlight",
+            "Increasing unnecessary movement"
+          ],
+          "answer": "Seeking shade and reducing physical activity"
+        },
+        {
+          "question": "What is the term for the condition in which an animal's body temperature rises above its normal physiological range due to excessive heat accumulation?",
+          "choices": [
+            "Hyperthermia",
+            "Hypothermia",
+            "Homeostasis",
+            "Hypoglycemia"
+          ],
+          "answer": "Hyperthermia"
+        },
+        {
+          "question": "What condition occurs when an animal's body temperature falls below its normal physiological range?",
+          "choices": [
+            "Hypothermia",
+            "Hyperthermia",
+            "Hyperglycemia",
+            "Acidosis"
+          ],
+          "answer": "Hypothermia"
+        },
+        {
+          "question": "Which environmental factor, combined with high temperature, significantly increases the risk of heat stress in farm animals?",
+          "choices": [
+            "High relative humidity",
+            "Low atmospheric pressure",
+            "Low soil fertility",
+            "Reduced mineral content of feed"
+          ],
+          "answer": "High relative humidity"
+        },
+        {
+          "question": "What is the primary physiological consequence of severe dehydration in farm animals?",
+          "choices": [
+            "Reduced blood volume and impaired circulation",
+            "Increased blood volume",
+            "Increased body water reserves",
+            "Complete prevention of electrolyte loss"
+          ],
+          "answer": "Reduced blood volume and impaired circulation"
+        },
+        {
+          "question": "Which of the following is an important indicator of heat stress in dairy cattle?",
+          "choices": [
+            "Increased respiratory rate",
+            "Decreased body temperature",
+            "Complete absence of sweating",
+            "Increased rumination under severe heat stress"
+          ],
+          "answer": "Increased respiratory rate"
+        },
+        {
+          "question": "What is the term for the temperature range within which an animal can maintain normal body temperature without significantly increasing metabolic heat production or heat loss?",
+          "choices": [
+            "Thermoneutral zone",
+            "Critical temperature",
+            "Thermal inversion",
+            "Freezing point"
+          ],
+          "answer": "Thermoneutral zone"
+        },
+        {
+          "question": "What is the lower critical temperature?",
+          "choices": [
+            "The environmental temperature below which an animal must increase heat production to maintain body temperature",
+            "The highest temperature an animal can tolerate",
+            "The temperature at which all metabolic activities stop",
+            "The temperature at which sweating begins"
+          ],
+          "answer": "The environmental temperature below which an animal must increase heat production to maintain body temperature"
+        },
+        {
+          "question": "Which process produces heat through involuntary rhythmic contractions of skeletal muscles?",
+          "choices": [
+            "Shivering thermogenesis",
+            "Evaporative cooling",
+            "Vasodilation",
+            "Radiation"
+          ],
+          "answer": "Shivering thermogenesis"
+        },
+        {
+          "question": "What happens to peripheral blood vessels when an animal is exposed to excessive heat?",
+          "choices": [
+            "Vasodilation occurs",
+            "Vasoconstriction occurs",
+            "Blood circulation completely stops",
+            "Blood pressure always increases"
+          ],
+          "answer": "Vasodilation occurs"
+        },
+        {
+          "question": "What is the physiological purpose of vasoconstriction during cold exposure?",
+          "choices": [
+            "To reduce heat loss from the body surface",
+            "To increase heat loss through the skin",
+            "To increase sweating",
+            "To promote evaporative cooling"
+          ],
+          "answer": "To reduce heat loss from the body surface"
+        },
+        {
+          "question": "Which of the following animals generally has limited sweating ability and relies heavily on respiratory evaporation for heat dissipation?",
+          "choices": [
+            "Pig",
+            "Horse",
+            "Human",
+            "Donkey"
+          ],
+          "answer": "Pig"
+        },
+        {
+          "question": "Which management practice is most appropriate for reducing heat stress in livestock under Philippine tropical conditions?",
+          "choices": [
+            "Providing adequate shade, clean drinking water, and proper ventilation",
+            "Restricting access to drinking water",
+            "Increasing animal density",
+            "Keeping animals in poorly ventilated housing"
+          ],
+          "answer": "Providing adequate shade, clean drinking water, and proper ventilation"
+        },
+        {
+          "question": "What is homeostasis?",
+          "choices": [
+            "Maintenance of a relatively stable internal physiological environment",
+            "Complete absence of metabolic activity",
+            "Production of reproductive cells",
+            "Elimination of all environmental influences"
+          ],
+          "answer": "Maintenance of a relatively stable internal physiological environment"
+        },
+        {
+          "question": "Which organ is primarily responsible for detoxification of harmful substances and metabolism of nutrients?",
+          "choices": [
+            "Liver",
+            "Spleen",
+            "Urinary bladder",
+            "Thyroid gland"
+          ],
+          "answer": "Liver"
+        },
+        {
+          "question": "Which organ produces bile, which helps in the emulsification of dietary fats?",
+          "choices": [
+            "Liver",
+            "Pancreas",
+            "Kidney",
+            "Gallbladder"
+          ],
+          "answer": "Liver"
+        },
+        {
+          "question": "What is the primary function of the pancreas in digestion?",
+          "choices": [
+            "Secretion of digestive enzymes and bicarbonate into the small intestine",
+            "Production of bile",
+            "Storage of urine",
+            "Absorption of oxygen"
+          ],
+          "answer": "Secretion of digestive enzymes and bicarbonate into the small intestine"
+        },
+        {
+          "question": "Which organ is primarily responsible for absorbing most digested nutrients in monogastric farm animals?",
+          "choices": [
+            "Small intestine",
+            "Large intestine",
+            "Esophagus",
+            "Stomach"
+          ],
+          "answer": "Small intestine"
+        },
+        {
+          "question": "What is the major function of the large intestine?",
+          "choices": [
+            "Absorption of water and electrolytes and formation of feces",
+            "Production of bile",
+            "Absorption of oxygen",
+            "Production of insulin"
+          ],
+          "answer": "Absorption of water and electrolytes and formation of feces"
+        },
+        {
+          "question": "Which organ is primarily responsible for the exchange of oxygen and carbon dioxide in the respiratory system?",
+          "choices": [
+            "Lungs",
+            "Liver",
+            "Kidneys",
+            "Pancreas"
+          ],
+          "answer": "Lungs"
+        },
+        {
+          "question": "What is the main function of hemoglobin in the blood?",
+          "choices": [
+            "Transport of oxygen",
+            "Digestion of proteins",
+            "Production of antibodies",
+            "Regulation of bile secretion"
+          ],
+          "answer": "Transport of oxygen"
+        },
+        {
+          "question": "Which blood component is primarily responsible for blood clotting?",
+          "choices": [
+            "Platelets",
+            "Erythrocytes",
+            "Leukocytes",
+            "Plasma albumin"
+          ],
+          "answer": "Platelets"
+        },
+        {
+          "question": "Which blood cells play a major role in protecting farm animals against infectious diseases?",
+          "choices": [
+            "Leukocytes",
+            "Erythrocytes",
+            "Platelets",
+            "Reticulocytes"
+          ],
+          "answer": "Leukocytes"
+        },
+        {
+          "question": "Which organ filters blood, removes old red blood cells, and participates in immune functions?",
+          "choices": [
+            "Spleen",
+            "Pancreas",
+            "Gallbladder",
+            "Urinary bladder"
+          ],
+          "answer": "Spleen"
+        },
+        {
+          "question": "What is the primary function of the thyroid hormones T3 and T4?",
+          "choices": [
+            "Regulation of metabolic rate",
+            "Regulation of blood clotting",
+            "Production of sperm cells",
+            "Stimulation of milk ejection"
+          ],
+          "answer": "Regulation of metabolic rate"
+        },
+        {
+          "question": "Which hormone lowers blood glucose concentration by promoting cellular glucose uptake?",
+          "choices": [
+            "Insulin",
+            "Glucagon",
+            "Cortisol",
+            "Adrenaline"
+          ],
+          "answer": "Insulin"
+        },
+        {
+          "question": "Which hormone increases blood glucose concentration by stimulating glycogen breakdown in the liver?",
+          "choices": [
+            "Glucagon",
+            "Insulin",
+            "Oxytocin",
+            "Melatonin"
+          ],
+          "answer": "Glucagon"
+        },
+        {
+          "question": "Which organ is primarily responsible for filtering blood and regulating fluid and electrolyte balance?",
+          "choices": [
+            "Kidney",
+            "Liver",
+            "Spleen",
+            "Pancreas"
+          ],
+          "answer": "Kidney"
+        },
+        {
+          "question": "What is the physiological term for the process of converting food into energy through cellular chemical reactions?",
+          "choices": [
+            "Metabolism",
+            "Fertilization",
+            "Filtration",
+            "Hemostasis"
+          ],
+          "answer": "Metabolism"
+        },
+        {
+          "question": "Which metabolic process involves the breakdown of complex molecules into simpler substances with the release of energy?",
+          "choices": [
+            "Catabolism",
+            "Anabolism",
+            "Photosynthesis",
+            "Osmosis"
+          ],
+          "answer": "Catabolism"
+        },
+        {
+          "question": "Which metabolic process involves the synthesis of complex molecules from simpler substances and generally requires energy?",
+          "choices": [
+            "Anabolism",
+            "Catabolism",
+            "Fermentation",
+            "Glycolysis"
+          ],
+          "answer": "Anabolism"
+        },
+        {
+          "question": "What is acclimatization in farm animals?",
+          "choices": [
+            "Physiological adjustment to changes in environmental conditions",
+            "Immediate elimination of environmental stress",
+            "Complete cessation of metabolic processes",
+            "Permanent loss of reproductive ability"
+          ],
+          "answer": "Physiological adjustment to changes in environmental conditions"
+        },
+        {
+          "question": "Which of the following is a common physiological response of animals exposed to cold environmental conditions?",
+          "choices": [
+            "Increased metabolic heat production",
+            "Increased peripheral vasodilation",
+            "Reduced heat production",
+            "Increased evaporative heat loss"
+          ],
+          "answer": "Increased metabolic heat production"
+        },
+        {
+          "question": "What is the term for the adverse physiological response of animals exposed to environmental conditions that exceed their adaptive capacity?",
+          "choices": [
+            "Environmental stress",
+            "Homeostasis",
+            "Anabolism",
+            "Acclimatization"
+          ],
+          "answer": "Environmental stress"
+        },
+        {
+          "question": "Which physiological response is commonly observed in farm animals experiencing prolonged heat stress?",
+          "choices": [
+            "Reduced feed intake",
+            "Increased feed intake",
+            "Increased voluntary activity",
+            "Increased body weight gain in all cases"
+          ],
+          "answer": "Reduced feed intake"
+        },
+        {
+          "question": "Why is adequate ventilation important in livestock housing?",
+          "choices": [
+            "It removes excess heat, moisture, and harmful gases while supplying fresh air",
+            "It prevents all microorganisms from entering the building",
+            "It eliminates the need for drinking water",
+            "It increases humidity inside the housing"
+          ],
+          "answer": "It removes excess heat, moisture, and harmful gases while supplying fresh air"
+        },
+        {
+          "question": "Which gas can accumulate in poorly ventilated animal housing and cause respiratory irritation?",
+          "choices": [
+            "Ammonia",
+            "Oxygen",
+            "Nitrogen",
+            "Helium"
+          ],
+          "answer": "Ammonia"
+        },
+        {
+          "question": "Which management approach best promotes animal welfare and productivity under tropical environmental conditions?",
+          "choices": [
+            "Proper housing, adequate nutrition, clean water, ventilation, and heat-stress management",
+            "High stocking density and restricted water access",
+            "Continuous exposure to direct sunlight",
+            "Poor sanitation and inadequate ventilation"
+          ],
+          "answer": "Proper housing, adequate nutrition, clean water, ventilation, and heat-stress management"
+        }
+      ]
+    }
+  ]
+}
