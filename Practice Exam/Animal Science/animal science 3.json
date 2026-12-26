@@ -1,0 +1,5033 @@
+{
+  "id": "animal-science-3",
+  "title": "Animal Science PRC Board Exam Reviewer",
+  "tag": "Animal Nutrition",
+  "description": "This examination covers the fundamental principles and practical applications of Animal Nutrition, focusing on the formulation, preparation, and evaluation of balanced and economical rations for livestock and poultry. It includes the identification and selection of suitable feed ingredients, understanding the nutrient requirements of different animal species and production stages, and applying various feed formulation techniques, particularly the Pearson Square method and least-cost formulation. It also emphasizes feed mixing procedures, ingredient proportions, dry matter calculations, crude protein computation, feed conversion ratio, and ration cost analysis. Special attention is given to commonly available Philippine feed resources such as yellow corn, rice bran, soybean meal, copra meal, fish meal, cassava, molasses, Napier grass, and other locally available feed ingredients. The examination aims to assess the examinees' knowledge and ability to formulate nutritionally balanced, safe, practical, and cost-effective rations that promote efficient growth, reproduction, health, and productivity of farm animals.",
+  "sections": [
+    {
+      "title": "Part 1. Terminologies, Concepts, and Principles",
+      "questions": [
+        {
+          "question": "What is the primary objective of animal nutrition?",
+          "choices": [
+            "To provide nutrients necessary for maintenance, growth, reproduction, and production",
+            "To increase the animal's body weight regardless of its health",
+            "To prevent animals from consuming water",
+            "To eliminate the need for proper animal management"
+          ],
+          "answer": "To provide nutrients necessary for maintenance, growth, reproduction, and production"
+        },
+        {
+          "question": "Which of the following is considered the most essential nutrient required by all farm animals?",
+          "choices": [
+            "Water",
+            "Crude fiber",
+            "Crude fat",
+            "Crude protein"
+          ],
+          "answer": "Water"
+        },
+        {
+          "question": "Which branch of animal science deals with the study of nutrients and their utilization by animals?",
+          "choices": [
+            "Animal nutrition",
+            "Animal breeding",
+            "Animal genetics",
+            "Animal physiology"
+          ],
+          "answer": "Animal nutrition"
+        },
+        {
+          "question": "What is the term used to describe the amount of feed consumed by an animal over a given period?",
+          "choices": [
+            "Feed intake",
+            "Feed conversion",
+            "Feed digestibility",
+            "Feed efficiency"
+          ],
+          "answer": "Feed intake"
+        },
+        {
+          "question": "Which of the following is the primary function of carbohydrates in animal nutrition?",
+          "choices": [
+            "To provide energy",
+            "To regulate blood clotting",
+            "To form antibodies exclusively",
+            "To transport oxygen in the blood"
+          ],
+          "answer": "To provide energy"
+        },
+        {
+          "question": "What is the term used to describe the portion of feed that is absorbed and utilized by an animal?",
+          "choices": [
+            "Digestible nutrients",
+            "Indigestible nutrients",
+            "Feed refusal",
+            "Crude fiber"
+          ],
+          "answer": "Digestible nutrients"
+        },
+        {
+          "question": "Which nutrient is primarily responsible for tissue building, muscle development, and repair of body tissues?",
+          "choices": [
+            "Protein",
+            "Carbohydrates",
+            "Water",
+            "Minerals"
+          ],
+          "answer": "Protein"
+        },
+        {
+          "question": "What is the main function of fats in the diet of farm animals?",
+          "choices": [
+            "To provide concentrated energy",
+            "To supply structural fiber",
+            "To serve as the primary source of nitrogen",
+            "To replace all mineral requirements"
+          ],
+          "answer": "To provide concentrated energy"
+        },
+        {
+          "question": "Which of the following best defines a balanced ration?",
+          "choices": [
+            "A ration that supplies all required nutrients in appropriate amounts and proportions",
+            "A ration containing only energy-rich ingredients",
+            "A ration composed exclusively of green forage",
+            "A ration that provides the maximum possible amount of protein"
+          ],
+          "answer": "A ration that supplies all required nutrients in appropriate amounts and proportions"
+        },
+        {
+          "question": "What is the term for the daily amount of feed offered to an animal?",
+          "choices": [
+            "Ration",
+            "Nutrient",
+            "Premix",
+            "Digestibility"
+          ],
+          "answer": "Ration"
+        },
+        {
+          "question": "Which of the following refers to the amount of feed an animal must consume to meet its nutritional needs for one day?",
+          "choices": [
+            "Daily ration",
+            "Feed conversion ratio",
+            "Metabolizable energy",
+            "Crude protein percentage"
+          ],
+          "answer": "Daily ration"
+        },
+        {
+          "question": "What is the primary purpose of maintenance feeding?",
+          "choices": [
+            "To sustain normal body functions without significant gain or loss of body weight",
+            "To maximize milk production",
+            "To achieve rapid fattening",
+            "To promote maximum egg production"
+          ],
+          "answer": "To sustain normal body functions without significant gain or loss of body weight"
+        },
+        {
+          "question": "Which of the following represents a maintenance requirement of farm animals?",
+          "choices": [
+            "Energy needed for respiration, circulation, and basic metabolic activities",
+            "Energy needed exclusively for pregnancy",
+            "Energy needed exclusively for milk production",
+            "Energy needed exclusively for body weight gain"
+          ],
+          "answer": "Energy needed for respiration, circulation, and basic metabolic activities"
+        },
+        {
+          "question": "What is the term for the energy required by an animal to maintain normal body functions while resting in a thermoneutral environment?",
+          "choices": [
+            "Basal metabolic energy",
+            "Production energy",
+            "Gross energy",
+            "Net energy of gain"
+          ],
+          "answer": "Basal metabolic energy"
+        },
+        {
+          "question": "Which nutrient is particularly important for the development and maintenance of bones and teeth?",
+          "choices": [
+            "Calcium and phosphorus",
+            "Sodium and chlorine",
+            "Iron and copper",
+            "Iodine and selenium"
+          ],
+          "answer": "Calcium and phosphorus"
+        },
+        {
+          "question": "Which of the following is the primary role of vitamins in animal nutrition?",
+          "choices": [
+            "Regulation of metabolic processes",
+            "Directly supplying the greatest proportion of dietary energy",
+            "Replacing dietary protein",
+            "Providing structural fiber for digestion"
+          ],
+          "answer": "Regulation of metabolic processes"
+        },
+        {
+          "question": "What is the term used to describe the process by which feed is broken down into simpler substances that can be absorbed?",
+          "choices": [
+            "Digestion",
+            "Respiration",
+            "Excretion",
+            "Fermentation"
+          ],
+          "answer": "Digestion"
+        },
+        {
+          "question": "Which type of animal has a stomach divided into four compartments?",
+          "choices": [
+            "Ruminant",
+            "Swine",
+            "Poultry",
+            "Horse"
+          ],
+          "answer": "Ruminant"
+        },
+        {
+          "question": "Which of the following is NOT a major compartment of the ruminant stomach?",
+          "choices": [
+            "Cecum",
+            "Rumen",
+            "Reticulum",
+            "Omasum"
+          ],
+          "answer": "Cecum"
+        },
+        {
+          "question": "What is the largest compartment of the stomach of a mature ruminant?",
+          "choices": [
+            "Rumen",
+            "Reticulum",
+            "Omasum",
+            "Abomasum"
+          ],
+          "answer": "Rumen"
+        },
+        {
+          "question": "What is the principal function of the rumen in cattle?",
+          "choices": [
+            "Microbial fermentation of feed",
+            "Production of bile",
+            "Absorption of oxygen",
+            "Secretion of pancreatic enzymes"
+          ],
+          "answer": "Microbial fermentation of feed"
+        },
+        {
+          "question": "Which microorganisms play the most important role in the digestion of cellulose in ruminants?",
+          "choices": [
+            "Cellulolytic microorganisms",
+            "Pathogenic bacteria",
+            "Viruses",
+            "Protozoan parasites"
+          ],
+          "answer": "Cellulolytic microorganisms"
+        },
+        {
+          "question": "What is the major end product of carbohydrate fermentation in the rumen?",
+          "choices": [
+            "Volatile fatty acids",
+            "Amino acids only",
+            "Glucose only",
+            "Fat-soluble vitamins"
+          ],
+          "answer": "Volatile fatty acids"
+        },
+        {
+          "question": "Which volatile fatty acid is generally the primary source of energy for ruminants?",
+          "choices": [
+            "Acetate",
+            "Lactate",
+            "Formate",
+            "Citrate"
+          ],
+          "answer": "Acetate"
+        },
+        {
+          "question": "Which volatile fatty acid is the major precursor of glucose production in ruminants?",
+          "choices": [
+            "Propionate",
+            "Acetate",
+            "Butyrate",
+            "Valerate"
+          ],
+          "answer": "Propionate"
+        },
+        {
+          "question": "Which rumen fermentation product is particularly important as a precursor for milk fat synthesis?",
+          "choices": [
+            "Acetate",
+            "Propionate",
+            "Lactate",
+            "Glucose"
+          ],
+          "answer": "Acetate"
+        },
+        {
+          "question": "What is the main function of the reticulum in ruminants?",
+          "choices": [
+            "To participate in feed sorting and regurgitation during rumination",
+            "To produce pancreatic juice",
+            "To absorb most dietary glucose",
+            "To synthesize bile"
+          ],
+          "answer": "To participate in feed sorting and regurgitation during rumination"
+        },
+        {
+          "question": "Which compartment of the ruminant stomach is commonly referred to as the true stomach?",
+          "choices": [
+            "Abomasum",
+            "Rumen",
+            "Reticulum",
+            "Omasum"
+          ],
+          "answer": "Abomasum"
+        },
+        {
+          "question": "What is the primary function of the omasum?",
+          "choices": [
+            "Absorption of water and some minerals",
+            "Production of insulin",
+            "Fermentation of starch as its only function",
+            "Synthesis of digestive bile"
+          ],
+          "answer": "Absorption of water and some minerals"
+        },
+        {
+          "question": "What is rumination?",
+          "choices": [
+            "Regurgitation, remastication, reinsalivation, and reswallowing of feed",
+            "Rapid swallowing of feed without chewing",
+            "Digestion of feed exclusively in the small intestine",
+            "Elimination of undigested feed through the mouth"
+          ],
+          "answer": "Regurgitation, remastication, reinsalivation, and reswallowing of feed"
+        },
+        {
+          "question": "Which of the following farm animals is classified as a monogastric animal?",
+          "choices": [
+            "Swine",
+            "Cattle",
+            "Carabao",
+            "Goat"
+          ],
+          "answer": "Swine"
+        },
+        {
+          "question": "Which digestive organ is the primary site of enzymatic digestion and nutrient absorption in monogastric animals?",
+          "choices": [
+            "Small intestine",
+            "Esophagus",
+            "Large intestine",
+            "Rectum"
+          ],
+          "answer": "Small intestine"
+        },
+        {
+          "question": "Which enzyme is responsible for the digestion of starch into smaller carbohydrate molecules?",
+          "choices": [
+            "Amylase",
+            "Lipase",
+            "Pepsin",
+            "Trypsin"
+          ],
+          "answer": "Amylase"
+        },
+        {
+          "question": "Which enzyme primarily breaks down dietary proteins in the stomach?",
+          "choices": [
+            "Pepsin",
+            "Amylase",
+            "Lipase",
+            "Maltase"
+          ],
+          "answer": "Pepsin"
+        },
+        {
+          "question": "Which enzyme is responsible for the digestion of dietary fats?",
+          "choices": [
+            "Lipase",
+            "Pepsin",
+            "Amylase",
+            "Cellulase"
+          ],
+          "answer": "Lipase"
+        },
+        {
+          "question": "Why can poultry utilize dietary fiber less efficiently than ruminants?",
+          "choices": [
+            "Poultry lack the extensive microbial fermentation system found in the rumen",
+            "Poultry do not possess a digestive tract",
+            "Poultry cannot digest carbohydrates",
+            "Poultry have four stomach compartments"
+          ],
+          "answer": "Poultry lack the extensive microbial fermentation system found in the rumen"
+        },
+        {
+          "question": "What is the primary function of the crop in poultry?",
+          "choices": [
+            "Temporary storage and moistening of feed",
+            "Production of bile",
+            "Absorption of most amino acids",
+            "Filtration of blood"
+          ],
+          "answer": "Temporary storage and moistening of feed"
+        },
+        {
+          "question": "Which organ in poultry functions as a muscular grinding chamber?",
+          "choices": [
+            "Gizzard",
+            "Crop",
+            "Proventriculus",
+            "Cloaca"
+          ],
+          "answer": "Gizzard"
+        },
+        {
+          "question": "What is the main function of the proventriculus in poultry?",
+          "choices": [
+            "Secretion of hydrochloric acid and digestive enzymes",
+            "Mechanical grinding of feed",
+            "Storage of urine",
+            "Absorption of calcium exclusively"
+          ],
+          "answer": "Secretion of hydrochloric acid and digestive enzymes"
+        },
+        {
+          "question": "Which of the following best describes feed digestibility?",
+          "choices": [
+            "The proportion of consumed feed or a nutrient that is digested and potentially absorbed",
+            "The total amount of feed purchased",
+            "The percentage of feed refused by an animal",
+            "The amount of water contained in a feed ingredient"
+          ],
+          "answer": "The proportion of consumed feed or a nutrient that is digested and potentially absorbed"
+        },
+        {
+          "question": "What is apparent digestibility calculated from?",
+          "choices": [
+            "Nutrient intake minus fecal nutrient output, divided by nutrient intake",
+            "Fecal nutrient output divided by water intake",
+            "Feed intake multiplied by body weight",
+            "Urinary nutrient output divided by total feed intake"
+          ],
+          "answer": "Nutrient intake minus fecal nutrient output, divided by nutrient intake"
+        },
+        {
+          "question": "Which factor generally improves the digestibility of roughage in ruminants?",
+          "choices": [
+            "Proper forage harvesting and preservation at an appropriate maturity stage",
+            "Allowing forage to become excessively mature and lignified",
+            "Increasing soil contamination of forage",
+            "Prolonging exposure of forage to rain"
+          ],
+          "answer": "Proper forage harvesting and preservation at an appropriate maturity stage"
+        },
+        {
+          "question": "What is the term for the amount of feed required to produce one unit of body weight gain?",
+          "choices": [
+            "Feed conversion ratio",
+            "Dry matter intake",
+            "Dressing percentage",
+            "Digestible protein"
+          ],
+          "answer": "Feed conversion ratio"
+        },
+        {
+          "question": "Which feed conversion ratio indicates better feed efficiency in growing pigs, assuming comparable production conditions?",
+          "choices": [
+            "2.5:1",
+            "4.0:1",
+            "5.5:1",
+            "7.0:1"
+          ],
+          "answer": "2.5:1"
+        },
+        {
+          "question": "What does dry matter intake refer to?",
+          "choices": [
+            "The amount of feed consumed after excluding its moisture content",
+            "The amount of water consumed daily",
+            "The total weight of fresh feed offered",
+            "The amount of feed lost during storage"
+          ],
+          "answer": "The amount of feed consumed after excluding its moisture content"
+        },
+        {
+          "question": "Why is dry matter basis commonly used in comparing feed ingredients?",
+          "choices": [
+            "It eliminates differences caused by varying moisture contents",
+            "It measures only the protein content of feeds",
+            "It determines the market price of feeds",
+            "It eliminates the need for laboratory analysis"
+          ],
+          "answer": "It eliminates differences caused by varying moisture contents"
+        },
+        {
+          "question": "Which nutrient is required in the greatest quantity by most farm animals?",
+          "choices": [
+            "Water",
+            "Vitamin A",
+            "Iron",
+            "Iodine"
+          ],
+          "answer": "Water"
+        },
+        {
+          "question": "What is the principal function of water in the animal body?",
+          "choices": [
+            "Regulation of body temperature and transportation of nutrients and waste products",
+            "Direct formation of antibodies only",
+            "Exclusive production of body fat",
+            "Replacement of all dietary minerals"
+          ],
+          "answer": "Regulation of body temperature and transportation of nutrients and waste products"
+        },
+        {
+          "question": "Which factor is most likely to increase the water requirement of farm animals?",
+          "choices": [
+            "High environmental temperature",
+            "Low environmental temperature under otherwise similar conditions",
+            "Reduced physical activity",
+            "Decreased dietary salt intake"
+          ],
+          "answer": "High environmental temperature"
+        },
+        {
+          "question": "Which of the following is a major consequence of inadequate water intake in livestock?",
+          "choices": [
+            "Reduced feed intake and impaired production",
+            "Increased feed digestibility in all circumstances",
+            "Improved reproductive performance",
+            "Increased milk production"
+          ],
+          "answer": "Reduced feed intake and impaired production"
+        },
+        {
+          "question": "Which nutrient is the main source of amino acids required for protein synthesis?",
+          "choices": [
+            "Dietary protein",
+            "Dietary fat",
+            "Dietary starch",
+            "Dietary cellulose"
+          ],
+          "answer": "Dietary protein"
+        },
+        {
+          "question": "What are essential amino acids?",
+          "choices": [
+            "Amino acids that cannot be synthesized in sufficient amounts by the animal and must be supplied through the diet",
+            "Amino acids that are never used in protein synthesis",
+            "Amino acids found only in animal fats",
+            "Amino acids that can always be synthesized in unlimited amounts"
+          ],
+          "answer": "Amino acids that cannot be synthesized in sufficient amounts by the animal and must be supplied through the diet"
+        },
+        {
+          "question": "Which of the following is an essential amino acid for pigs and poultry?",
+          "choices": [
+            "Lysine",
+            "Alanine",
+            "Glycine",
+            "Glutamic acid"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "Which amino acid is commonly the first limiting amino acid in corn-based diets for pigs?",
+          "choices": [
+            "Lysine",
+            "Glycine",
+            "Alanine",
+            "Glutamic acid"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "Which amino acid is commonly limiting in corn-soybean meal diets for poultry?",
+          "choices": [
+            "Methionine",
+            "Aspartic acid",
+            "Alanine",
+            "Glutamic acid"
+          ],
+          "answer": "Methionine"
+        },
+        {
+          "question": "What is meant by a limiting amino acid?",
+          "choices": [
+            "The essential amino acid present in the least adequate proportion relative to the animal's requirement",
+            "The amino acid present in the greatest quantity in a feed",
+            "An amino acid that prevents digestion of all dietary proteins",
+            "An amino acid that is not needed for growth"
+          ],
+          "answer": "The essential amino acid present in the least adequate proportion relative to the animal's requirement"
+        },
+        {
+          "question": "Which of the following is a major function of dietary fat?",
+          "choices": [
+            "Providing essential fatty acids and facilitating absorption of fat-soluble vitamins",
+            "Providing structural cellulose",
+            "Producing rumen microorganisms directly",
+            "Replacing all dietary amino acids"
+          ],
+          "answer": "Providing essential fatty acids and facilitating absorption of fat-soluble vitamins"
+        },
+        {
+          "question": "Which vitamins are classified as fat-soluble vitamins?",
+          "choices": [
+            "Vitamins A, D, E, and K",
+            "Vitamins B1, B2, B6, and B12",
+            "Vitamins B and C only",
+            "Vitamins C, B1, and K only"
+          ],
+          "answer": "Vitamins A, D, E, and K"
+        },
+        {
+          "question": "Which vitamin is essential for normal vision and maintenance of epithelial tissues?",
+          "choices": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin E",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin A"
+        },
+        {
+          "question": "Which vitamin is primarily associated with calcium absorption and bone development?",
+          "choices": [
+            "Vitamin D",
+            "Vitamin A",
+            "Vitamin E",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin D"
+        },
+        {
+          "question": "Deficiency of which vitamin is associated with nutritional muscular dystrophy in young animals?",
+          "choices": [
+            "Vitamin E",
+            "Vitamin A",
+            "Vitamin K",
+            "Vitamin C"
+          ],
+          "answer": "Vitamin E"
+        },
+        {
+          "question": "Which vitamin is essential for normal blood clotting?",
+          "choices": [
+            "Vitamin K",
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin E"
+          ],
+          "answer": "Vitamin K"
+        },
+        {
+          "question": "Which vitamin is commonly known as thiamine?",
+          "choices": [
+            "Vitamin B1",
+            "Vitamin B2",
+            "Vitamin B6",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin B1"
+        },
+        {
+          "question": "Which vitamin is required for normal red blood cell formation and neurological function?",
+          "choices": [
+            "Vitamin B12",
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin B12"
+        },
+        {
+          "question": "Which mineral is a major component of hemoglobin?",
+          "choices": [
+            "Iron",
+            "Calcium",
+            "Sodium",
+            "Iodine"
+          ],
+          "answer": "Iron"
+        },
+        {
+          "question": "Which mineral is required for the synthesis of thyroid hormones?",
+          "choices": [
+            "Iodine",
+            "Iron",
+            "Zinc",
+            "Copper"
+          ],
+          "answer": "Iodine"
+        },
+        {
+          "question": "Which mineral is particularly important for skeletal development and eggshell formation in poultry?",
+          "choices": [
+            "Calcium",
+            "Sodium",
+            "Iron",
+            "Iodine"
+          ],
+          "answer": "Calcium"
+        },
+        {
+          "question": "Which two minerals must be supplied in adequate proportions for proper bone development?",
+          "choices": [
+            "Calcium and phosphorus",
+            "Sodium and potassium",
+            "Iron and copper",
+            "Zinc and iodine"
+          ],
+          "answer": "Calcium and phosphorus"
+        },
+        {
+          "question": "Which mineral deficiency is commonly associated with white muscle disease in young ruminants?",
+          "choices": [
+            "Selenium",
+            "Iodine",
+            "Sodium",
+            "Iron"
+          ],
+          "answer": "Selenium"
+        },
+        {
+          "question": "Which mineral is an important component of vitamin B12?",
+          "choices": [
+            "Cobalt",
+            "Calcium",
+            "Sodium",
+            "Phosphorus"
+          ],
+          "answer": "Cobalt"
+        },
+        {
+          "question": "Which mineral is essential for the proper functioning of numerous enzymes and reproductive processes?",
+          "choices": [
+            "Zinc",
+            "Chlorine",
+            "Sodium",
+            "Calcium"
+          ],
+          "answer": "Zinc"
+        },
+        {
+          "question": "Which mineral is important in maintaining osmotic pressure and fluid balance in animals?",
+          "choices": [
+            "Sodium",
+            "Iodine",
+            "Iron",
+            "Selenium"
+          ],
+          "answer": "Sodium"
+        },
+        {
+          "question": "Which of the following is the main purpose of providing salt in livestock rations?",
+          "choices": [
+            "To supply sodium and chloride",
+            "To supply crude protein",
+            "To supply essential fatty acids",
+            "To increase dietary fiber"
+          ],
+          "answer": "To supply sodium and chloride"
+        },
+        {
+          "question": "What is the term for the energy contained in feed before losses through digestion and metabolism?",
+          "choices": [
+            "Gross energy",
+            "Net energy",
+            "Metabolizable energy",
+            "Maintenance energy"
+          ],
+          "answer": "Gross energy"
+        },
+        {
+          "question": "Which energy fraction remains after subtracting fecal energy from gross energy?",
+          "choices": [
+            "Digestible energy",
+            "Net energy",
+            "Metabolizable energy",
+            "Heat increment"
+          ],
+          "answer": "Digestible energy"
+        },
+        {
+          "question": "How is metabolizable energy generally determined?",
+          "choices": [
+            "Digestible energy minus energy lost in urine and combustible gases",
+            "Gross energy minus heat increment only",
+            "Net energy plus fecal energy",
+            "Digestible energy plus urinary energy losses"
+          ],
+          "answer": "Digestible energy minus energy lost in urine and combustible gases"
+        },
+        {
+          "question": "Which energy system accounts for the energy remaining after losses associated with digestion and metabolism, including heat increment?",
+          "choices": [
+            "Net energy",
+            "Gross energy",
+            "Digestible energy",
+            "Feed energy"
+          ],
+          "answer": "Net energy"
+        },
+        {
+          "question": "Which type of energy is available for maintenance and productive functions after accounting for heat increment?",
+          "choices": [
+            "Net energy",
+            "Gross energy",
+            "Fecal energy",
+            "Urinary energy"
+          ],
+          "answer": "Net energy"
+        },
+        {
+          "question": "What is the heat increment of feeding?",
+          "choices": [
+            "The increase in heat production associated with consuming, digesting, absorbing, and metabolizing feed",
+            "The energy lost exclusively through feces",
+            "The heat produced only during exercise",
+            "The total energy contained in fresh forage"
+          ],
+          "answer": "The increase in heat production associated with consuming, digesting, absorbing, and metabolizing feed"
+        },
+        {
+          "question": "Which of the following is generally the most efficient source of energy for livestock on a weight-for-weight basis?",
+          "choices": [
+            "Fat",
+            "Crude fiber",
+            "Water",
+            "Ash"
+          ],
+          "answer": "Fat"
+        },
+        {
+          "question": "What is the primary purpose of a flushing program in breeding animals?",
+          "choices": [
+            "To improve body condition and support reproductive performance through increased nutritional intake",
+            "To reduce body weight before mating",
+            "To eliminate the need for mineral supplementation",
+            "To prevent animals from consuming protein"
+          ],
+          "answer": "To improve body condition and support reproductive performance through increased nutritional intake"
+        },
+        {
+          "question": "In swine production, during which period is nutrient density particularly important for rapid growth and lean tissue development?",
+          "choices": [
+            "Growing-finishing period",
+            "Post-weaning starvation period",
+            "Nonproductive period only",
+            "Transportation period"
+          ],
+          "answer": "Growing-finishing period"
+        },
+        {
+          "question": "Why do pregnant animals require additional nutrients beyond maintenance requirements?",
+          "choices": [
+            "To support fetal development and changes in maternal tissues",
+            "To stop normal metabolic activities",
+            "To prevent digestion of dietary protein",
+            "To eliminate the need for water"
+          ],
+          "answer": "To support fetal development and changes in maternal tissues"
+        },
+        {
+          "question": "Why are nutrient requirements generally higher during lactation?",
+          "choices": [
+            "Because nutrients are needed for milk synthesis",
+            "Because the animal stops metabolizing energy",
+            "Because milk production requires no dietary nutrients",
+            "Because maintenance requirements disappear"
+          ],
+          "answer": "Because nutrients are needed for milk synthesis"
+        },
+        {
+          "question": "Which class of livestock generally requires a diet with a higher protein concentration during early growth?",
+          "choices": [
+            "Young, rapidly growing animals",
+            "Mature animals at maintenance",
+            "Old animals with no productive activity",
+            "Mature animals receiving no feed"
+          ],
+          "answer": "Young, rapidly growing animals"
+        },
+        {
+          "question": "What is colostrum?",
+          "choices": [
+            "The first milk produced after parturition, rich in immunoglobulins and nutrients",
+            "Milk produced during the middle of lactation",
+            "Milk obtained exclusively from nonpregnant animals",
+            "A fermented concentrate feed"
+          ],
+          "answer": "The first milk produced after parturition, rich in immunoglobulins and nutrients"
+        },
+        {
+          "question": "What is the primary nutritional importance of colostrum to newborn farm animals?",
+          "choices": [
+            "It provides maternal antibodies and supports early immunity",
+            "It prevents the absorption of all nutrients",
+            "It replaces the need for oxygen",
+            "It permanently eliminates the need for vaccination"
+          ],
+          "answer": "It provides maternal antibodies and supports early immunity"
+        },
+        {
+          "question": "Which factor has a major influence on the nutrient requirements of an animal?",
+          "choices": [
+            "Age, body weight, physiological state, and production level",
+            "Coat color alone",
+            "Ear shape alone",
+            "Breed name without considering other factors"
+          ],
+          "answer": "Age, body weight, physiological state, and production level"
+        },
+        {
+          "question": "Why do high-producing dairy cows require greater nutrient intake than dry cows?",
+          "choices": [
+            "Milk synthesis requires substantial energy, protein, minerals, and water",
+            "Dry cows do not require nutrients",
+            "Lactating cows cannot digest forage",
+            "Milk production reduces the need for energy"
+          ],
+          "answer": "Milk synthesis requires substantial energy, protein, minerals, and water"
+        },
+        {
+          "question": "What is the main nutritional objective during the dry period of dairy cows?",
+          "choices": [
+            "To maintain appropriate body condition and prepare the cow for the next lactation",
+            "To maximize milk production during the nonlactating period",
+            "To eliminate all concentrate feeds",
+            "To cause excessive body fat accumulation"
+          ],
+          "answer": "To maintain appropriate body condition and prepare the cow for the next lactation"
+        },
+        {
+          "question": "What is the term used to describe the ability of an animal to convert feed nutrients into useful products such as meat, milk, and eggs?",
+          "choices": [
+            "Nutrient utilization",
+            "Feed contamination",
+            "Feed palatability",
+            "Feed preservation"
+          ],
+          "answer": "Nutrient utilization"
+        },
+        {
+          "question": "What is palatability in animal nutrition?",
+          "choices": [
+            "The acceptability of feed to an animal based on its taste, smell, texture, and other characteristics",
+            "The percentage of crude protein in a ration",
+            "The amount of energy lost in feces",
+            "The capacity of feed to prevent all diseases"
+          ],
+          "answer": "The acceptability of feed to an animal based on its taste, smell, texture, and other characteristics"
+        },
+        {
+          "question": "Which of the following is the most appropriate feeding practice for newly weaned piglets?",
+          "choices": [
+            "Providing highly digestible, palatable, and nutrient-dense starter feed",
+            "Providing only mature rice straw",
+            "Withholding water for several days",
+            "Feeding exclusively high-fiber roughage"
+          ],
+          "answer": "Providing highly digestible, palatable, and nutrient-dense starter feed"
+        },
+        {
+          "question": "What is the major purpose of creep feeding in livestock production?",
+          "choices": [
+            "To provide supplemental feed to young animals while they are still nursing",
+            "To prevent young animals from nursing",
+            "To replace the mother's milk immediately after birth",
+            "To reduce the nutrient intake of growing animals"
+          ],
+          "answer": "To provide supplemental feed to young animals while they are still nursing"
+        },
+        {
+          "question": "Which feeding management practice is commonly used to improve feed efficiency and control nutrient intake in broiler production?",
+          "choices": [
+            "Providing nutritionally balanced feeds appropriate to each growth phase",
+            "Feeding only one low-protein ration throughout production",
+            "Withholding water during the growing period",
+            "Increasing dietary fiber without considering energy requirements"
+          ],
+          "answer": "Providing nutritionally balanced feeds appropriate to each growth phase"
+        },
+        {
+          "question": "What is the primary purpose of phase feeding in livestock production?",
+          "choices": [
+            "To adjust dietary nutrient levels according to changing requirements during different growth stages",
+            "To provide the same ration regardless of age and body weight",
+            "To eliminate the need for feed formulation",
+            "To increase feed wastage"
+          ],
+          "answer": "To adjust dietary nutrient levels according to changing requirements during different growth stages"
+        },
+        {
+          "question": "Which of the following best describes a nutrient deficiency?",
+          "choices": [
+            "A condition resulting from an inadequate supply of a required nutrient",
+            "A condition caused by excessive water intake only",
+            "A condition resulting from adequate nutrient intake",
+            "A condition in which all nutrients are supplied in excess"
+          ],
+          "answer": "A condition resulting from an inadequate supply of a required nutrient"
+        },
+        {
+          "question": "What is nutrient toxicity?",
+          "choices": [
+            "A harmful condition resulting from excessive intake of a nutrient",
+            "A condition resulting exclusively from insufficient feed intake",
+            "A normal physiological response to balanced feeding",
+            "A condition caused only by the absence of drinking water"
+          ],
+          "answer": "A harmful condition resulting from excessive intake of a nutrient"
+        },
+        {
+          "question": "Why should feed changes in ruminants be introduced gradually?",
+          "choices": [
+            "To allow rumen microorganisms to adapt and reduce the risk of digestive disturbances",
+            "To immediately eliminate rumen microorganisms",
+            "To prevent the digestion of cellulose",
+            "To stop rumination permanently"
+          ],
+          "answer": "To allow rumen microorganisms to adapt and reduce the risk of digestive disturbances"
+        },
+        {
+          "question": "Which of the following is the best overall principle in formulating livestock diets?",
+          "choices": [
+            "Meet the animal's nutrient requirements using balanced, safe, economical, and locally available feed ingredients",
+            "Maximize the inclusion of the most expensive feed ingredient",
+            "Formulate diets based solely on crude protein content",
+            "Use the same ration for all species and production stages"
+          ],
+          "answer": "Meet the animal's nutrient requirements using balanced, safe, economical, and locally available feed ingredients"
+        }
+      ]
+    },
+    {
+      "title": "Part 2. Gross Chemical Composition",
+      "questions": [
+        {
+          "question": "Which of the following is considered the basic unit of chemical elements that make up feed materials?",
+          "choices": [
+            "Atom",
+            "Molecule",
+            "Compound",
+            "Nutrient"
+          ],
+          "answer": "Atom"
+        },
+        {
+          "question": "Which elements are commonly designated as the major organic elements in animal feed?",
+          "choices": [
+            "Carbon, hydrogen, oxygen, and nitrogen",
+            "Calcium, phosphorus, sodium, and chlorine",
+            "Iron, copper, zinc, and iodine",
+            "Sodium, potassium, magnesium, and sulfur"
+          ],
+          "answer": "Carbon, hydrogen, oxygen, and nitrogen"
+        },
+        {
+          "question": "Which element is the primary component of carbohydrates and fats?",
+          "choices": [
+            "Carbon",
+            "Nitrogen",
+            "Calcium",
+            "Phosphorus"
+          ],
+          "answer": "Carbon"
+        },
+        {
+          "question": "Which element is particularly important in determining the protein content of feed?",
+          "choices": [
+            "Nitrogen",
+            "Sodium",
+            "Chlorine",
+            "Calcium"
+          ],
+          "answer": "Nitrogen"
+        },
+        {
+          "question": "What is the primary chemical difference between proteins and carbohydrates?",
+          "choices": [
+            "Proteins contain nitrogen, whereas carbohydrates generally do not",
+            "Carbohydrates contain nitrogen, whereas proteins do not",
+            "Proteins contain no carbon",
+            "Carbohydrates contain phosphorus as their major element"
+          ],
+          "answer": "Proteins contain nitrogen, whereas carbohydrates generally do not"
+        },
+        {
+          "question": "Which of the following elements is commonly present in proteins but absent from most carbohydrates and fats?",
+          "choices": [
+            "Nitrogen",
+            "Carbon",
+            "Hydrogen",
+            "Oxygen"
+          ],
+          "answer": "Nitrogen"
+        },
+        {
+          "question": "Which element is a characteristic component of certain sulfur-containing amino acids?",
+          "choices": [
+            "Sulfur",
+            "Sodium",
+            "Calcium",
+            "Chlorine"
+          ],
+          "answer": "Sulfur"
+        },
+        {
+          "question": "Which mineral element is a major component of bone and teeth?",
+          "choices": [
+            "Calcium",
+            "Iron",
+            "Iodine",
+            "Copper"
+          ],
+          "answer": "Calcium"
+        },
+        {
+          "question": "Which element is a major component of the mineral portion of bones and teeth and is also involved in energy metabolism?",
+          "choices": [
+            "Phosphorus",
+            "Sodium",
+            "Chlorine",
+            "Iodine"
+          ],
+          "answer": "Phosphorus"
+        },
+        {
+          "question": "Which of the following is the principal mineral component of common table salt used in livestock feeding?",
+          "choices": [
+            "Sodium chloride",
+            "Calcium carbonate",
+            "Magnesium sulfate",
+            "Potassium phosphate"
+          ],
+          "answer": "Sodium chloride"
+        },
+        {
+          "question": "What is the primary purpose of proximate analysis in animal nutrition?",
+          "choices": [
+            "To determine the major chemical components of feed",
+            "To identify every individual amino acid in feed",
+            "To determine the genetic composition of feed crops",
+            "To measure only the vitamin content of feeds"
+          ],
+          "answer": "To determine the major chemical components of feed"
+        },
+        {
+          "question": "Which scientist is historically associated with the development of the Weende system of proximate analysis?",
+          "choices": [
+            "Henneberg and Stohmann",
+            "Louis Pasteur",
+            "Gregor Mendel",
+            "Robert Koch"
+          ],
+          "answer": "Henneberg and Stohmann"
+        },
+        {
+          "question": "How many major fractions are traditionally determined in the Weende proximate analysis?",
+          "choices": [
+            "Six",
+            "Three",
+            "Four",
+            "Eight"
+          ],
+          "answer": "Six"
+        },
+        {
+          "question": "Which of the following is NOT one of the six fractions of proximate analysis?",
+          "choices": [
+            "Vitamins",
+            "Crude protein",
+            "Ether extract",
+            "Crude fiber"
+          ],
+          "answer": "Vitamins"
+        },
+        {
+          "question": "Which of the following represents the six fractions of proximate analysis?",
+          "choices": [
+            "Moisture, crude protein, crude fat, crude fiber, ash, and nitrogen-free extract",
+            "Water, vitamins, enzymes, hormones, minerals, and amino acids",
+            "Protein, glucose, vitamins, fatty acids, enzymes, and minerals",
+            "Moisture, calcium, phosphorus, vitamins, energy, and amino acids"
+          ],
+          "answer": "Moisture, crude protein, crude fat, crude fiber, ash, and nitrogen-free extract"
+        },
+        {
+          "question": "Which fraction of proximate analysis represents the water content of a feed sample?",
+          "choices": [
+            "Moisture",
+            "Ash",
+            "Crude protein",
+            "Ether extract"
+          ],
+          "answer": "Moisture"
+        },
+        {
+          "question": "What is the usual laboratory principle used in determining moisture content of feed?",
+          "choices": [
+            "Drying the sample to a constant weight",
+            "Burning the sample completely",
+            "Extracting the sample with ether",
+            "Treating the sample with concentrated acid only"
+          ],
+          "answer": "Drying the sample to a constant weight"
+        },
+        {
+          "question": "What happens to the moisture content of a feed sample when it is properly oven-dried?",
+          "choices": [
+            "It decreases",
+            "It increases",
+            "It remains permanently unchanged",
+            "It is converted into crude protein"
+          ],
+          "answer": "It decreases"
+        },
+        {
+          "question": "A feed sample weighs 100 grams before drying and 88 grams after drying. What is its moisture content?",
+          "choices": [
+            "12%",
+            "8%",
+            "10%",
+            "18%"
+          ],
+          "answer": "12%"
+        },
+        {
+          "question": "A feed sample contains 15% moisture. What is its dry matter content?",
+          "choices": [
+            "85%",
+            "15%",
+            "75%",
+            "95%"
+          ],
+          "answer": "85%"
+        },
+        {
+          "question": "A fresh forage sample weighs 500 grams and contains 80% moisture. How many grams of dry matter does it contain?",
+          "choices": [
+            "100 grams",
+            "200 grams",
+            "300 grams",
+            "400 grams"
+          ],
+          "answer": "100 grams"
+        },
+        {
+          "question": "A feed sample contains 90% dry matter. What is its moisture content?",
+          "choices": [
+            "10%",
+            "90%",
+            "20%",
+            "80%"
+          ],
+          "answer": "10%"
+        },
+        {
+          "question": "Which of the following feeds generally has the highest moisture content?",
+          "choices": [
+            "Fresh pasture grass",
+            "Dry corn grain",
+            "Rice bran",
+            "Dried soybean meal"
+          ],
+          "answer": "Fresh pasture grass"
+        },
+        {
+          "question": "Which of the following is the most important reason for drying feeds during storage?",
+          "choices": [
+            "To reduce microbial growth and prevent spoilage",
+            "To increase the moisture content",
+            "To increase the crude fiber content",
+            "To convert minerals into proteins"
+          ],
+          "answer": "To reduce microbial growth and prevent spoilage"
+        },
+        {
+          "question": "Which feed component is determined by measuring the nitrogen content and multiplying by a conversion factor?",
+          "choices": [
+            "Crude protein",
+            "Crude fiber",
+            "Ether extract",
+            "Ash"
+          ],
+          "answer": "Crude protein"
+        },
+        {
+          "question": "What is the conventional nitrogen-to-protein conversion factor commonly used in proximate analysis?",
+          "choices": [
+            "6.25",
+            "5.25",
+            "4.25",
+            "7.25"
+          ],
+          "answer": "6.25"
+        },
+        {
+          "question": "Why is nitrogen multiplied by 6.25 when estimating crude protein?",
+          "choices": [
+            "Because proteins contain approximately 16% nitrogen on average",
+            "Because proteins contain approximately 6.25% nitrogen",
+            "Because all feeds contain exactly 6.25% protein",
+            "Because nitrogen is absent from proteins"
+          ],
+          "answer": "Because proteins contain approximately 16% nitrogen on average"
+        },
+        {
+          "question": "A feed sample contains 2.4% nitrogen. What is its estimated crude protein content using the conventional conversion factor?",
+          "choices": [
+            "15%",
+            "12%",
+            "18%",
+            "24%"
+          ],
+          "answer": "15%"
+        },
+        {
+          "question": "A feed ingredient contains 4% nitrogen. What is its crude protein content?",
+          "choices": [
+            "25%",
+            "20%",
+            "30%",
+            "40%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "A feed sample has 16% crude protein. What is its approximate nitrogen content?",
+          "choices": [
+            "2.56%",
+            "1.60%",
+            "3.20%",
+            "4.00%"
+          ],
+          "answer": "2.56%"
+        },
+        {
+          "question": "Which laboratory method is traditionally used to determine total nitrogen in feed samples?",
+          "choices": [
+            "Kjeldahl method",
+            "Soxhlet method",
+            "Weende fiber extraction",
+            "Bomb calorimetry"
+          ],
+          "answer": "Kjeldahl method"
+        },
+        {
+          "question": "Which method is commonly used to determine crude protein by measuring nitrogen through combustion?",
+          "choices": [
+            "Dumas method",
+            "Soxhlet method",
+            "Van Soest method",
+            "Ether extraction method"
+          ],
+          "answer": "Dumas method"
+        },
+        {
+          "question": "What does the term crude protein indicate?",
+          "choices": [
+            "An estimate of protein based on total nitrogen content",
+            "The exact amount of true protein only",
+            "The amount of digestible protein only",
+            "The total amount of essential amino acids"
+          ],
+          "answer": "An estimate of protein based on total nitrogen content"
+        },
+        {
+          "question": "Why is crude protein not always equal to true protein?",
+          "choices": [
+            "It includes nitrogen from non-protein nitrogen compounds",
+            "It excludes all nitrogen-containing substances",
+            "It measures only essential amino acids",
+            "It includes only nitrogen from carbohydrates"
+          ],
+          "answer": "It includes nitrogen from non-protein nitrogen compounds"
+        },
+        {
+          "question": "Which of the following is an example of non-protein nitrogen used in ruminant nutrition?",
+          "choices": [
+            "Urea",
+            "Lysine",
+            "Methionine",
+            "Albumin"
+          ],
+          "answer": "Urea"
+        },
+        {
+          "question": "Which animal group can efficiently utilize dietary urea as a nitrogen source through microbial activity?",
+          "choices": [
+            "Ruminants",
+            "Poultry",
+            "Swine",
+            "Dogs"
+          ],
+          "answer": "Ruminants"
+        },
+        {
+          "question": "Which feed ingredient is generally recognized as a protein-rich plant-based supplement?",
+          "choices": [
+            "Soybean meal",
+            "Rice hulls",
+            "Molasses",
+            "Dried cassava chips"
+          ],
+          "answer": "Soybean meal"
+        },
+        {
+          "question": "Which of the following is a major function of crude protein in feed?",
+          "choices": [
+            "Supplying nitrogen and amino acids for tissue growth and production",
+            "Supplying only mineral ash",
+            "Providing structural cellulose",
+            "Supplying only dietary moisture"
+          ],
+          "answer": "Supplying nitrogen and amino acids for tissue growth and production"
+        },
+        {
+          "question": "What is the primary purpose of determining crude fat in proximate analysis?",
+          "choices": [
+            "To estimate the lipid fraction of a feed",
+            "To measure the total nitrogen content",
+            "To determine the mineral residue",
+            "To measure the moisture content"
+          ],
+          "answer": "To estimate the lipid fraction of a feed"
+        },
+        {
+          "question": "Which proximate analysis fraction is commonly determined through solvent extraction using petroleum ether or diethyl ether?",
+          "choices": [
+            "Ether extract",
+            "Crude protein",
+            "Crude fiber",
+            "Ash"
+          ],
+          "answer": "Ether extract"
+        },
+        {
+          "question": "What does ether extract primarily represent?",
+          "choices": [
+            "Crude fat and other ether-soluble substances",
+            "Total mineral matter",
+            "Total nitrogen-containing compounds",
+            "Total water-soluble carbohydrates"
+          ],
+          "answer": "Crude fat and other ether-soluble substances"
+        },
+        {
+          "question": "Which of the following is a characteristic of fats and oils?",
+          "choices": [
+            "They are generally insoluble in water",
+            "They are completely soluble in water",
+            "They contain no carbon",
+            "They are classified as minerals"
+          ],
+          "answer": "They are generally insoluble in water"
+        },
+        {
+          "question": "Which feed ingredient is generally known for its high ether extract content?",
+          "choices": [
+            "Vegetable oil",
+            "Rice hulls",
+            "Limestone",
+            "Salt"
+          ],
+          "answer": "Vegetable oil"
+        },
+        {
+          "question": "What is the approximate gross energy value of one gram of fat?",
+          "choices": [
+            "9.4 kilocalories",
+            "4.1 kilocalories",
+            "2.4 kilocalories",
+            "1.0 kilocalorie"
+          ],
+          "answer": "9.4 kilocalories"
+        },
+        {
+          "question": "Which of the following is a major advantage of adding fat to poultry diets?",
+          "choices": [
+            "It increases dietary energy density",
+            "It increases crude fiber concentration",
+            "It eliminates the need for amino acids",
+            "It reduces the energy content of the ration"
+          ],
+          "answer": "It increases dietary energy density"
+        },
+        {
+          "question": "What is the main purpose of determining crude fiber in feed analysis?",
+          "choices": [
+            "To estimate part of the structural carbohydrate fraction",
+            "To determine the total mineral content",
+            "To determine the total fat content",
+            "To measure the amount of nitrogen-free extract directly"
+          ],
+          "answer": "To estimate part of the structural carbohydrate fraction"
+        },
+        {
+          "question": "Which laboratory procedure is traditionally associated with crude fiber determination?",
+          "choices": [
+            "Sequential acid and alkali digestion",
+            "Ether extraction",
+            "Oven drying only",
+            "Nitrogen combustion analysis"
+          ],
+          "answer": "Sequential acid and alkali digestion"
+        },
+        {
+          "question": "Which of the following substances is a major component of plant cell walls?",
+          "choices": [
+            "Cellulose",
+            "Glycogen",
+            "Cholesterol",
+            "Albumin"
+          ],
+          "answer": "Cellulose"
+        },
+        {
+          "question": "Which structural carbohydrate is particularly associated with plant cell walls and contributes to feed fiber?",
+          "choices": [
+            "Hemicellulose",
+            "Glycogen",
+            "Lactose",
+            "Sucrose"
+          ],
+          "answer": "Hemicellulose"
+        },
+        {
+          "question": "Which plant cell wall component is generally associated with reduced digestibility of mature forage?",
+          "choices": [
+            "Lignin",
+            "Starch",
+            "Glucose",
+            "Sucrose"
+          ],
+          "answer": "Lignin"
+        },
+        {
+          "question": "What is the principal limitation of crude fiber analysis?",
+          "choices": [
+            "It does not recover all dietary fiber components",
+            "It measures all minerals accurately",
+            "It determines the exact amino acid profile",
+            "It measures total dietary fat"
+          ],
+          "answer": "It does not recover all dietary fiber components"
+        },
+        {
+          "question": "Which feed component is generally underestimated by the traditional crude fiber method?",
+          "choices": [
+            "Total dietary fiber",
+            "Total moisture",
+            "Total crude protein",
+            "Total ether extract"
+          ],
+          "answer": "Total dietary fiber"
+        },
+        {
+          "question": "Which of the following is an example of a high-fiber feed ingredient commonly used in ruminant diets?",
+          "choices": [
+            "Rice straw",
+            "Soybean oil",
+            "Corn starch",
+            "Refined sugar"
+          ],
+          "answer": "Rice straw"
+        },
+        {
+          "question": "Which feed ingredient is expected to have a relatively high crude fiber concentration?",
+          "choices": [
+            "Rice hulls",
+            "Vegetable oil",
+            "Refined sugar",
+            "Soybean oil"
+          ],
+          "answer": "Rice hulls"
+        },
+        {
+          "question": "What does the ash fraction of proximate analysis represent?",
+          "choices": [
+            "The inorganic mineral residue remaining after combustion",
+            "The total amount of crude protein",
+            "The total amount of fat",
+            "The total amount of moisture"
+          ],
+          "answer": "The inorganic mineral residue remaining after combustion"
+        },
+        {
+          "question": "Which laboratory procedure is commonly used to determine ash content?",
+          "choices": [
+            "Incineration in a muffle furnace",
+            "Solvent extraction",
+            "Kjeldahl digestion",
+            "Enzymatic starch digestion"
+          ],
+          "answer": "Incineration in a muffle furnace"
+        },
+        {
+          "question": "What is the typical temperature range used for conventional feed ash determination in a muffle furnace?",
+          "choices": [
+            "Approximately 500–600°C",
+            "Approximately 100–150°C",
+            "Approximately 200–250°C",
+            "Approximately 900–1,000°C"
+          ],
+          "answer": "Approximately 500–600°C"
+        },
+        {
+          "question": "Which of the following is primarily included in the ash fraction?",
+          "choices": [
+            "Calcium, phosphorus, potassium, and other inorganic minerals",
+            "Glucose, fructose, and starch",
+            "Amino acids and peptides",
+            "Fatty acids and triglycerides"
+          ],
+          "answer": "Calcium, phosphorus, potassium, and other inorganic minerals"
+        },
+        {
+          "question": "A feed sample weighs 100 grams before ashing and leaves 8 grams of mineral residue. What is its ash content?",
+          "choices": [
+            "8%",
+            "5%",
+            "10%",
+            "12%"
+          ],
+          "answer": "8%"
+        },
+        {
+          "question": "Which of the following feed ingredients is expected to have a high ash content?",
+          "choices": [
+            "Limestone",
+            "Corn grain",
+            "Vegetable oil",
+            "Cassava chips"
+          ],
+          "answer": "Limestone"
+        },
+        {
+          "question": "What does nitrogen-free extract (NFE) represent in proximate analysis?",
+          "choices": [
+            "The calculated fraction containing readily available carbohydrates and related soluble substances",
+            "The total mineral content of feed",
+            "The total nitrogen content of feed",
+            "The total amount of crude fat"
+          ],
+          "answer": "The calculated fraction containing readily available carbohydrates and related soluble substances"
+        },
+        {
+          "question": "How is nitrogen-free extract generally determined?",
+          "choices": [
+            "By difference after subtracting moisture, crude protein, ether extract, crude fiber, and ash from 100%",
+            "By direct ether extraction",
+            "By multiplying nitrogen content by 6.25",
+            "By burning the feed sample in a furnace"
+          ],
+          "answer": "By difference after subtracting moisture, crude protein, ether extract, crude fiber, and ash from 100%"
+        },
+        {
+          "question": "A feed contains 10% moisture, 20% crude protein, 5% ether extract, 8% crude fiber, and 7% ash. What is its NFE content?",
+          "choices": [
+            "50%",
+            "40%",
+            "45%",
+            "60%"
+          ],
+          "answer": "50%"
+        },
+        {
+          "question": "A feed sample contains 12% moisture, 16% crude protein, 4% ether extract, 10% crude fiber, and 8% ash. Calculate its NFE.",
+          "choices": [
+            "50%",
+            "40%",
+            "45%",
+            "60%"
+          ],
+          "answer": "50%"
+        },
+        {
+          "question": "Which nutrient fraction is commonly considered a major source of readily available carbohydrates in cereal grains?",
+          "choices": [
+            "Nitrogen-free extract",
+            "Ash",
+            "Crude fiber",
+            "Moisture"
+          ],
+          "answer": "Nitrogen-free extract"
+        },
+        {
+          "question": "Which of the following is generally a major component of the NFE fraction in corn grain?",
+          "choices": [
+            "Starch",
+            "Lignin",
+            "Calcium carbonate",
+            "Crude fat"
+          ],
+          "answer": "Starch"
+        },
+        {
+          "question": "Which feed ingredient is particularly rich in starch?",
+          "choices": [
+            "Corn grain",
+            "Rice straw",
+            "Rice hulls",
+            "Limestone"
+          ],
+          "answer": "Corn grain"
+        },
+        {
+          "question": "Which of the following is a disadvantage of determining NFE by difference?",
+          "choices": [
+            "Errors in the other proximate fractions accumulate in the calculated value",
+            "It directly identifies every carbohydrate",
+            "It measures only digestible starch",
+            "It eliminates laboratory errors completely"
+          ],
+          "answer": "Errors in the other proximate fractions accumulate in the calculated value"
+        },
+        {
+          "question": "Which carbohydrate is the principal storage carbohydrate in most cereal grains?",
+          "choices": [
+            "Starch",
+            "Cellulose",
+            "Lignin",
+            "Chitin"
+          ],
+          "answer": "Starch"
+        },
+        {
+          "question": "Which carbohydrate is the principal storage form of energy in plants?",
+          "choices": [
+            "Starch",
+            "Glycogen",
+            "Chitin",
+            "Keratin"
+          ],
+          "answer": "Starch"
+        },
+        {
+          "question": "Which carbohydrate is the main storage form of glucose in animal tissues?",
+          "choices": [
+            "Glycogen",
+            "Cellulose",
+            "Starch",
+            "Lignin"
+          ],
+          "answer": "Glycogen"
+        },
+        {
+          "question": "Which of the following is the major structural carbohydrate in plant cell walls?",
+          "choices": [
+            "Cellulose",
+            "Starch",
+            "Glycogen",
+            "Lactose"
+          ],
+          "answer": "Cellulose"
+        },
+        {
+          "question": "What is the main structural carbohydrate in the exoskeleton of insects?",
+          "choices": [
+            "Chitin",
+            "Cellulose",
+            "Starch",
+            "Glycogen"
+          ],
+          "answer": "Chitin"
+        },
+        {
+          "question": "Which of the following is a disaccharide commonly found in milk?",
+          "choices": [
+            "Lactose",
+            "Glucose",
+            "Fructose",
+            "Galactose"
+          ],
+          "answer": "Lactose"
+        },
+        {
+          "question": "Which of the following is a monosaccharide?",
+          "choices": [
+            "Glucose",
+            "Sucrose",
+            "Lactose",
+            "Maltose"
+          ],
+          "answer": "Glucose"
+        },
+        {
+          "question": "Which of the following is a disaccharide composed of glucose and fructose?",
+          "choices": [
+            "Sucrose",
+            "Maltose",
+            "Lactose",
+            "Cellulose"
+          ],
+          "answer": "Sucrose"
+        },
+        {
+          "question": "Which disaccharide is composed of two glucose molecules?",
+          "choices": [
+            "Maltose",
+            "Lactose",
+            "Sucrose",
+            "Galactose"
+          ],
+          "answer": "Maltose"
+        },
+        {
+          "question": "Which carbohydrate is commonly found in molasses and is highly soluble in water?",
+          "choices": [
+            "Sucrose",
+            "Cellulose",
+            "Lignin",
+            "Hemicellulose"
+          ],
+          "answer": "Sucrose"
+        },
+        {
+          "question": "Which of the following is the main carbohydrate in rice bran and cereal grains that provides readily available energy?",
+          "choices": [
+            "Starch",
+            "Chitin",
+            "Lignin",
+            "Keratin"
+          ],
+          "answer": "Starch"
+        },
+        {
+          "question": "Which feed constituent is primarily responsible for the high energy value of vegetable oil?",
+          "choices": [
+            "Lipids",
+            "Minerals",
+            "Crude fiber",
+            "Moisture"
+          ],
+          "answer": "Lipids"
+        },
+        {
+          "question": "Which of the following is the primary chemical component of most plant dry matter?",
+          "choices": [
+            "Organic compounds",
+            "Water",
+            "Sodium chloride",
+            "Calcium carbonate"
+          ],
+          "answer": "Organic compounds"
+        },
+        {
+          "question": "Which plant component is responsible for photosynthesis and contains magnesium at its center?",
+          "choices": [
+            "Chlorophyll",
+            "Cellulose",
+            "Lignin",
+            "Starch"
+          ],
+          "answer": "Chlorophyll"
+        },
+        {
+          "question": "Which element is found at the center of the chlorophyll molecule?",
+          "choices": [
+            "Magnesium",
+            "Calcium",
+            "Iron",
+            "Sodium"
+          ],
+          "answer": "Magnesium"
+        },
+        {
+          "question": "Which plant tissue component generally increases as forage plants mature?",
+          "choices": [
+            "Lignin",
+            "Soluble sugars",
+            "Moisture",
+            "Digestible protein"
+          ],
+          "answer": "Lignin"
+        },
+        {
+          "question": "Why does the digestibility of many tropical grasses decrease as they become overmature?",
+          "choices": [
+            "Increased lignification of plant cell walls",
+            "Increased soluble sugar concentration in all cases",
+            "Complete disappearance of cellulose",
+            "Increased water content of the plant"
+          ],
+          "answer": "Increased lignification of plant cell walls"
+        },
+        {
+          "question": "Which of the following is a major protein storage tissue in legume seeds?",
+          "choices": [
+            "Cotyledons",
+            "Epidermis",
+            "Xylem vessels",
+            "Root hairs"
+          ],
+          "answer": "Cotyledons"
+        },
+        {
+          "question": "Which plant family commonly includes forage legumes used as protein sources in livestock feeding?",
+          "choices": [
+            "Fabaceae",
+            "Poaceae",
+            "Asteraceae",
+            "Solanaceae"
+          ],
+          "answer": "Fabaceae"
+        },
+        {
+          "question": "Which of the following is an example of a tropical forage legume used in Philippine livestock production?",
+          "choices": [
+            "Indigofera",
+            "Rice",
+            "Corn",
+            "Napier grass"
+          ],
+          "answer": "Indigofera"
+        },
+        {
+          "question": "Which of the following is the main protein reserve in many oilseed meals?",
+          "choices": [
+            "Storage proteins",
+            "Cellulose",
+            "Lignin",
+            "Starch only"
+          ],
+          "answer": "Storage proteins"
+        },
+        {
+          "question": "Which of the following animal tissues generally contains a high proportion of water?",
+          "choices": [
+            "Fresh muscle tissue",
+            "Dried bone meal",
+            "Rendered animal fat",
+            "Dried blood meal"
+          ],
+          "answer": "Fresh muscle tissue"
+        },
+        {
+          "question": "Which of the following is the major inorganic component of bone tissue?",
+          "choices": [
+            "Hydroxyapatite",
+            "Glycogen",
+            "Triglyceride",
+            "Cellulose"
+          ],
+          "answer": "Hydroxyapatite"
+        },
+        {
+          "question": "What is the approximate chemical formula of hydroxyapatite, the principal mineral component of bone?",
+          "choices": [
+            "Ca10(PO4)6(OH)2",
+            "NaCl",
+            "CaCO3",
+            "MgSO4"
+          ],
+          "answer": "Ca10(PO4)6(OH)2"
+        },
+        {
+          "question": "Which of the following is the major organic protein component of connective tissue?",
+          "choices": [
+            "Collagen",
+            "Keratin",
+            "Myosin",
+            "Albumin"
+          ],
+          "answer": "Collagen"
+        },
+        {
+          "question": "Which protein is primarily responsible for muscle contraction?",
+          "choices": [
+            "Actin and myosin",
+            "Collagen and elastin",
+            "Albumin and globulin",
+            "Keratin and fibrin"
+          ],
+          "answer": "Actin and myosin"
+        },
+        {
+          "question": "Which protein is the principal component of hair, wool, feathers, and hooves?",
+          "choices": [
+            "Keratin",
+            "Collagen",
+            "Casein",
+            "Myosin"
+          ],
+          "answer": "Keratin"
+        },
+        {
+          "question": "Which of the following is a major storage protein in milk?",
+          "choices": [
+            "Casein",
+            "Keratin",
+            "Collagen",
+            "Hemoglobin"
+          ],
+          "answer": "Casein"
+        },
+        {
+          "question": "Which of the following is a major protein found in blood plasma?",
+          "choices": [
+            "Albumin",
+            "Cellulose",
+            "Glycogen",
+            "Keratin"
+          ],
+          "answer": "Albumin"
+        },
+        {
+          "question": "Which of the following is the principal storage carbohydrate in the liver and muscles of animals?",
+          "choices": [
+            "Glycogen",
+            "Starch",
+            "Cellulose",
+            "Sucrose"
+          ],
+          "answer": "Glycogen"
+        },
+        {
+          "question": "Which animal tissue generally contains the highest concentration of lipids?",
+          "choices": [
+            "Adipose tissue",
+            "Bone tissue",
+            "Cartilage",
+            "Tendon"
+          ],
+          "answer": "Adipose tissue"
+        },
+        {
+          "question": "Why is proximate analysis important in livestock and poultry feed formulation?",
+          "choices": [
+            "It provides basic information on feed composition for evaluating ingredients and formulating rations",
+            "It determines the exact biological value of every feed ingredient",
+            "It identifies all vitamins and amino acids without additional tests",
+            "It replaces all digestibility and feeding trials"
+          ],
+          "answer": "It provides basic information on feed composition for evaluating ingredients and formulating rations"
+        }
+      ]
+    },
+    {
+      "title": "Part 3. Feed Classification and Utilization",
+      "questions": [
+        {
+          "question": "Which of the following is the primary classification of nutrients based on their chemical nature?",
+          "choices": [
+            "Organic and inorganic nutrients",
+            "Essential and nonessential nutrients only",
+            "Digestible and indigestible nutrients only",
+            "Structural and nonstructural nutrients only"
+          ],
+          "answer": "Organic and inorganic nutrients"
+        },
+        {
+          "question": "Which nutrient is the primary source of energy in most livestock diets?",
+          "choices": [
+            "Carbohydrates",
+            "Vitamins",
+            "Minerals",
+            "Water"
+          ],
+          "answer": "Carbohydrates"
+        },
+        {
+          "question": "Which of the following is classified as a monosaccharide?",
+          "choices": [
+            "Glucose",
+            "Sucrose",
+            "Maltose",
+            "Lactose"
+          ],
+          "answer": "Glucose"
+        },
+        {
+          "question": "Which carbohydrate is the major storage form of energy in plants?",
+          "choices": [
+            "Starch",
+            "Glycogen",
+            "Cellulose",
+            "Chitin"
+          ],
+          "answer": "Starch"
+        },
+        {
+          "question": "Which carbohydrate is the major storage form of glucose in animals?",
+          "choices": [
+            "Glycogen",
+            "Starch",
+            "Cellulose",
+            "Hemicellulose"
+          ],
+          "answer": "Glycogen"
+        },
+        {
+          "question": "Which of the following is a structural carbohydrate found in plant cell walls?",
+          "choices": [
+            "Cellulose",
+            "Glucose",
+            "Sucrose",
+            "Maltose"
+          ],
+          "answer": "Cellulose"
+        },
+        {
+          "question": "Which enzyme is responsible for the hydrolysis of starch into simpler carbohydrates?",
+          "choices": [
+            "Amylase",
+            "Lipase",
+            "Pepsin",
+            "Trypsin"
+          ],
+          "answer": "Amylase"
+        },
+        {
+          "question": "Which of the following carbohydrates cannot be efficiently digested by endogenous enzymes in monogastric animals?",
+          "choices": [
+            "Cellulose",
+            "Glucose",
+            "Maltose",
+            "Sucrose"
+          ],
+          "answer": "Cellulose"
+        },
+        {
+          "question": "What is the principal function of dietary carbohydrates in animal nutrition?",
+          "choices": [
+            "To provide energy for maintenance and production",
+            "To supply all essential amino acids",
+            "To form mineral deposits in bones",
+            "To act as the primary source of antibodies"
+          ],
+          "answer": "To provide energy for maintenance and production"
+        },
+        {
+          "question": "Which volatile fatty acid is the principal precursor of glucose synthesis in ruminants?",
+          "choices": [
+            "Propionate",
+            "Acetate",
+            "Butyrate",
+            "Valerate"
+          ],
+          "answer": "Propionate"
+        },
+        {
+          "question": "Which volatile fatty acid is generally the major precursor for milk fat synthesis in dairy cattle?",
+          "choices": [
+            "Acetate",
+            "Propionate",
+            "Lactate",
+            "Glucose"
+          ],
+          "answer": "Acetate"
+        },
+        {
+          "question": "Which volatile fatty acid is extensively metabolized by the rumen epithelium to form ketone bodies?",
+          "choices": [
+            "Butyrate",
+            "Propionate",
+            "Acetate",
+            "Succinate"
+          ],
+          "answer": "Butyrate"
+        },
+        {
+          "question": "What is the primary end product of cellulose fermentation in the rumen?",
+          "choices": [
+            "Volatile fatty acids",
+            "Glucose only",
+            "Amino acids only",
+            "Fat-soluble vitamins only"
+          ],
+          "answer": "Volatile fatty acids"
+        },
+        {
+          "question": "Which of the following is the main function of rumen microorganisms in carbohydrate digestion?",
+          "choices": [
+            "Fermentation of structural carbohydrates into volatile fatty acids",
+            "Direct production of hydrochloric acid",
+            "Complete elimination of dietary protein",
+            "Conversion of minerals into vitamins"
+          ],
+          "answer": "Fermentation of structural carbohydrates into volatile fatty acids"
+        },
+        {
+          "question": "Which carbohydrate is commonly known as milk sugar?",
+          "choices": [
+            "Lactose",
+            "Maltose",
+            "Sucrose",
+            "Fructose"
+          ],
+          "answer": "Lactose"
+        },
+        {
+          "question": "Which nutrient is composed of amino acids linked together by peptide bonds?",
+          "choices": [
+            "Protein",
+            "Fat",
+            "Carbohydrate",
+            "Mineral"
+          ],
+          "answer": "Protein"
+        },
+        {
+          "question": "What is the basic structural unit of proteins?",
+          "choices": [
+            "Amino acid",
+            "Fatty acid",
+            "Monosaccharide",
+            "Nucleotide"
+          ],
+          "answer": "Amino acid"
+        },
+        {
+          "question": "Which of the following is an essential amino acid for pigs and poultry?",
+          "choices": [
+            "Lysine",
+            "Alanine",
+            "Glutamic acid",
+            "Aspartic acid"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "Which amino acid is commonly the first limiting amino acid in corn-based swine diets?",
+          "choices": [
+            "Lysine",
+            "Glycine",
+            "Alanine",
+            "Glutamic acid"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "Which amino acid is commonly limiting in corn-soybean meal diets for poultry?",
+          "choices": [
+            "Methionine",
+            "Aspartic acid",
+            "Glutamic acid",
+            "Alanine"
+          ],
+          "answer": "Methionine"
+        },
+        {
+          "question": "Which amino acid contains sulfur in its molecular structure?",
+          "choices": [
+            "Methionine",
+            "Lysine",
+            "Leucine",
+            "Valine"
+          ],
+          "answer": "Methionine"
+        },
+        {
+          "question": "Which amino acid is classified as a branched-chain amino acid?",
+          "choices": [
+            "Leucine",
+            "Methionine",
+            "Lysine",
+            "Tryptophan"
+          ],
+          "answer": "Leucine"
+        },
+        {
+          "question": "What is the primary function of amino acids in the animal body?",
+          "choices": [
+            "Synthesis and maintenance of body proteins",
+            "Formation of dietary fiber",
+            "Production of mineral ash",
+            "Storage of water in the rumen"
+          ],
+          "answer": "Synthesis and maintenance of body proteins"
+        },
+        {
+          "question": "What is meant by a limiting amino acid?",
+          "choices": [
+            "An essential amino acid that is deficient relative to the animal's requirement",
+            "An amino acid that cannot be absorbed",
+            "An amino acid that prevents protein digestion",
+            "An amino acid that is present in unlimited quantities"
+          ],
+          "answer": "An essential amino acid that is deficient relative to the animal's requirement"
+        },
+        {
+          "question": "Which concept describes the efficient use of dietary amino acids when their proportions closely match the animal's requirements?",
+          "choices": [
+            "Ideal protein concept",
+            "Gross energy concept",
+            "Crude fiber concept",
+            "Mineral balance concept"
+          ],
+          "answer": "Ideal protein concept"
+        },
+        {
+          "question": "What is the biological value of a protein?",
+          "choices": [
+            "The proportion of absorbed protein nitrogen retained by the body",
+            "The total weight of protein consumed",
+            "The amount of crude fiber in a protein source",
+            "The percentage of fat in a protein source"
+          ],
+          "answer": "The proportion of absorbed protein nitrogen retained by the body"
+        },
+        {
+          "question": "Which of the following is generally considered a high-quality protein supplement for livestock?",
+          "choices": [
+            "Soybean meal",
+            "Rice hulls",
+            "Corn cobs",
+            "Rice straw"
+          ],
+          "answer": "Soybean meal"
+        },
+        {
+          "question": "What is the primary function of rumen microorganisms in protein nutrition?",
+          "choices": [
+            "To synthesize microbial protein using available nitrogen and energy",
+            "To prevent all dietary protein degradation",
+            "To convert all proteins directly into body fat",
+            "To eliminate the need for dietary energy"
+          ],
+          "answer": "To synthesize microbial protein using available nitrogen and energy"
+        },
+        {
+          "question": "Which compound is commonly used as a non-protein nitrogen source in ruminant diets?",
+          "choices": [
+            "Urea",
+            "Lysine",
+            "Casein",
+            "Albumin"
+          ],
+          "answer": "Urea"
+        },
+        {
+          "question": "Which animal group can utilize non-protein nitrogen most effectively through microbial fermentation?",
+          "choices": [
+            "Ruminants",
+            "Poultry",
+            "Swine",
+            "Dogs"
+          ],
+          "answer": "Ruminants"
+        },
+        {
+          "question": "What is the primary purpose of providing sufficient fermentable energy when urea is included in ruminant diets?",
+          "choices": [
+            "To support microbial utilization of ammonia for microbial protein synthesis",
+            "To increase urinary nitrogen excretion",
+            "To prevent rumen fermentation",
+            "To eliminate the need for minerals"
+          ],
+          "answer": "To support microbial utilization of ammonia for microbial protein synthesis"
+        },
+        {
+          "question": "Which of the following is a major end product of excessive rumen ammonia absorption and hepatic metabolism?",
+          "choices": [
+            "Urea",
+            "Glycogen",
+            "Cellulose",
+            "Lactose"
+          ],
+          "answer": "Urea"
+        },
+        {
+          "question": "Which nutrient is most directly responsible for supplying essential fatty acids?",
+          "choices": [
+            "Fat",
+            "Crude fiber",
+            "Ash",
+            "Water"
+          ],
+          "answer": "Fat"
+        },
+        {
+          "question": "Which of the following is a major characteristic of lipids?",
+          "choices": [
+            "They are insoluble in water and soluble in organic solvents",
+            "They are completely soluble in water",
+            "They contain no carbon",
+            "They are classified as inorganic minerals"
+          ],
+          "answer": "They are insoluble in water and soluble in organic solvents"
+        },
+        {
+          "question": "What is the basic structural component of most dietary fats?",
+          "choices": [
+            "Triglyceride",
+            "Amino acid",
+            "Monosaccharide",
+            "Nucleotide"
+          ],
+          "answer": "Triglyceride"
+        },
+        {
+          "question": "A triglyceride is composed of which of the following?",
+          "choices": [
+            "One glycerol molecule and three fatty acids",
+            "Three glycerol molecules and one fatty acid",
+            "One amino acid and three glucose molecules",
+            "One glycerol molecule and three amino acids"
+          ],
+          "answer": "One glycerol molecule and three fatty acids"
+        },
+        {
+          "question": "Which fatty acid is classified as an essential fatty acid for many monogastric animals?",
+          "choices": [
+            "Linoleic acid",
+            "Palmitic acid",
+            "Stearic acid",
+            "Butyric acid"
+          ],
+          "answer": "Linoleic acid"
+        },
+        {
+          "question": "Which of the following is a saturated fatty acid?",
+          "choices": [
+            "Palmitic acid",
+            "Linoleic acid",
+            "Linolenic acid",
+            "Arachidonic acid"
+          ],
+          "answer": "Palmitic acid"
+        },
+        {
+          "question": "Which of the following is an unsaturated fatty acid?",
+          "choices": [
+            "Linoleic acid",
+            "Stearic acid",
+            "Palmitic acid",
+            "Myristic acid"
+          ],
+          "answer": "Linoleic acid"
+        },
+        {
+          "question": "What is the approximate gross energy value of one gram of fat?",
+          "choices": [
+            "9.4 kilocalories",
+            "4.1 kilocalories",
+            "2.4 kilocalories",
+            "1.0 kilocalorie"
+          ],
+          "answer": "9.4 kilocalories"
+        },
+        {
+          "question": "Which is the major nutritional advantage of adding fat to poultry rations?",
+          "choices": [
+            "Increasing dietary energy density",
+            "Increasing dietary crude fiber",
+            "Eliminating the requirement for protein",
+            "Replacing all essential minerals"
+          ],
+          "answer": "Increasing dietary energy density"
+        },
+        {
+          "question": "Which vitamins are classified as fat-soluble?",
+          "choices": [
+            "Vitamins A, D, E, and K",
+            "Vitamins B1, B2, B6, and B12",
+            "Vitamins B and C",
+            "Vitamins C, B1, and B2"
+          ],
+          "answer": "Vitamins A, D, E, and K"
+        },
+        {
+          "question": "Which vitamin is essential for normal vision and epithelial tissue maintenance?",
+          "choices": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin E",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin A"
+        },
+        {
+          "question": "Deficiency of vitamin A in poultry may result in which condition?",
+          "choices": [
+            "Impaired vision and epithelial abnormalities",
+            "Rickets",
+            "Blood clotting disorders",
+            "Nutritional muscular dystrophy"
+          ],
+          "answer": "Impaired vision and epithelial abnormalities"
+        },
+        {
+          "question": "Which vitamin is responsible for regulating calcium and phosphorus metabolism?",
+          "choices": [
+            "Vitamin D",
+            "Vitamin A",
+            "Vitamin E",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin D"
+        },
+        {
+          "question": "Deficiency of vitamin D in growing poultry commonly results in which condition?",
+          "choices": [
+            "Rickets",
+            "Night blindness",
+            "Hemorrhage",
+            "Scurvy"
+          ],
+          "answer": "Rickets"
+        },
+        {
+          "question": "Which vitamin functions as an important antioxidant protecting cell membranes?",
+          "choices": [
+            "Vitamin E",
+            "Vitamin K",
+            "Vitamin D",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin E"
+        },
+        {
+          "question": "Deficiency of vitamin E and selenium in young livestock is commonly associated with which condition?",
+          "choices": [
+            "White muscle disease",
+            "Rickets",
+            "Goiter",
+            "Night blindness"
+          ],
+          "answer": "White muscle disease"
+        },
+        {
+          "question": "Which vitamin is essential for the synthesis of blood-clotting factors?",
+          "choices": [
+            "Vitamin K",
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin E"
+          ],
+          "answer": "Vitamin K"
+        },
+        {
+          "question": "Which vitamin is also known as thiamine?",
+          "choices": [
+            "Vitamin B1",
+            "Vitamin B2",
+            "Vitamin B6",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin B1"
+        },
+        {
+          "question": "Which vitamin is also known as riboflavin?",
+          "choices": [
+            "Vitamin B2",
+            "Vitamin B1",
+            "Vitamin B6",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin B2"
+        },
+        {
+          "question": "Which vitamin is important in amino acid metabolism and is also known as pyridoxine?",
+          "choices": [
+            "Vitamin B6",
+            "Vitamin B1",
+            "Vitamin B2",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin B6"
+        },
+        {
+          "question": "Which vitamin is essential for normal red blood cell formation and neurological function?",
+          "choices": [
+            "Vitamin B12",
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin B12"
+        },
+        {
+          "question": "Which vitamin is also known as niacin?",
+          "choices": [
+            "Vitamin B3",
+            "Vitamin B1",
+            "Vitamin B2",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin B3"
+        },
+        {
+          "question": "Which vitamin deficiency is associated with pellagra?",
+          "choices": [
+            "Niacin",
+            "Thiamine",
+            "Riboflavin",
+            "Vitamin K"
+          ],
+          "answer": "Niacin"
+        },
+        {
+          "question": "Which vitamin is generally synthesized by rumen microorganisms in sufficient amounts under suitable conditions?",
+          "choices": [
+            "Vitamin B12",
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin E"
+          ],
+          "answer": "Vitamin B12"
+        },
+        {
+          "question": "Which mineral is required for the formation and maintenance of bones and teeth?",
+          "choices": [
+            "Calcium",
+            "Iron",
+            "Iodine",
+            "Copper"
+          ],
+          "answer": "Calcium"
+        },
+        {
+          "question": "Which mineral is a major component of adenosine triphosphate and nucleic acids?",
+          "choices": [
+            "Phosphorus",
+            "Sodium",
+            "Chlorine",
+            "Iodine"
+          ],
+          "answer": "Phosphorus"
+        },
+        {
+          "question": "Which mineral is required for hemoglobin synthesis and oxygen transport?",
+          "choices": [
+            "Iron",
+            "Calcium",
+            "Sodium",
+            "Iodine"
+          ],
+          "answer": "Iron"
+        },
+        {
+          "question": "Which mineral is essential for the synthesis of thyroid hormones?",
+          "choices": [
+            "Iodine",
+            "Iron",
+            "Zinc",
+            "Copper"
+          ],
+          "answer": "Iodine"
+        },
+        {
+          "question": "Deficiency of iodine in livestock may result in which condition?",
+          "choices": [
+            "Goiter",
+            "Rickets",
+            "White muscle disease",
+            "Night blindness"
+          ],
+          "answer": "Goiter"
+        },
+        {
+          "question": "Which mineral is an essential component of vitamin B12?",
+          "choices": [
+            "Cobalt",
+            "Calcium",
+            "Sodium",
+            "Potassium"
+          ],
+          "answer": "Cobalt"
+        },
+        {
+          "question": "Which mineral deficiency is associated with enzootic ataxia and impaired copper-dependent enzyme activity?",
+          "choices": [
+            "Copper",
+            "Sodium",
+            "Calcium",
+            "Chlorine"
+          ],
+          "answer": "Copper"
+        },
+        {
+          "question": "Which mineral is important for normal hoof development, skin integrity, and enzyme function?",
+          "choices": [
+            "Zinc",
+            "Sodium",
+            "Chlorine",
+            "Iodine"
+          ],
+          "answer": "Zinc"
+        },
+        {
+          "question": "Which mineral is closely associated with the prevention of white muscle disease?",
+          "choices": [
+            "Selenium",
+            "Sodium",
+            "Calcium",
+            "Iodine"
+          ],
+          "answer": "Selenium"
+        },
+        {
+          "question": "Which mineral is the principal intracellular cation?",
+          "choices": [
+            "Potassium",
+            "Sodium",
+            "Calcium",
+            "Chloride"
+          ],
+          "answer": "Potassium"
+        },
+        {
+          "question": "Which mineral is the principal extracellular cation?",
+          "choices": [
+            "Sodium",
+            "Potassium",
+            "Iron",
+            "Zinc"
+          ],
+          "answer": "Sodium"
+        },
+        {
+          "question": "Which mineral is the major extracellular anion involved in acid-base balance?",
+          "choices": [
+            "Chloride",
+            "Iron",
+            "Calcium",
+            "Copper"
+          ],
+          "answer": "Chloride"
+        },
+        {
+          "question": "Which mineral is especially important for proper muscle contraction and nerve transmission?",
+          "choices": [
+            "Calcium",
+            "Iodine",
+            "Iron",
+            "Cobalt"
+          ],
+          "answer": "Calcium"
+        },
+        {
+          "question": "Which mineral is a component of many enzymes involved in energy metabolism and protein synthesis?",
+          "choices": [
+            "Magnesium",
+            "Sodium",
+            "Chlorine",
+            "Iodine"
+          ],
+          "answer": "Magnesium"
+        },
+        {
+          "question": "Which mineral imbalance in cattle is associated with grass tetany?",
+          "choices": [
+            "Magnesium deficiency",
+            "Calcium excess",
+            "Iron deficiency",
+            "Iodine excess"
+          ],
+          "answer": "Magnesium deficiency"
+        },
+        {
+          "question": "Which mineral is commonly supplemented in livestock diets through the use of iodized salt?",
+          "choices": [
+            "Iodine",
+            "Calcium",
+            "Phosphorus",
+            "Selenium"
+          ],
+          "answer": "Iodine"
+        },
+        {
+          "question": "Which mineral is particularly important for eggshell formation in laying hens?",
+          "choices": [
+            "Calcium",
+            "Iron",
+            "Sodium",
+            "Iodine"
+          ],
+          "answer": "Calcium"
+        },
+        {
+          "question": "Which nutrient serves as the primary solvent and transport medium for nutrients in the animal body?",
+          "choices": [
+            "Water",
+            "Crude fiber",
+            "Crude fat",
+            "Ash"
+          ],
+          "answer": "Water"
+        },
+        {
+          "question": "What is the major role of water in thermoregulation?",
+          "choices": [
+            "It absorbs and dissipates heat through processes such as evaporation",
+            "It prevents all heat loss",
+            "It directly produces body protein",
+            "It replaces dietary energy"
+          ],
+          "answer": "It absorbs and dissipates heat through processes such as evaporation"
+        },
+        {
+          "question": "Which factor generally increases water consumption in farm animals?",
+          "choices": [
+            "High environmental temperature",
+            "Reduced environmental temperature",
+            "Reduced feed intake",
+            "Decreased dietary salt intake"
+          ],
+          "answer": "High environmental temperature"
+        },
+        {
+          "question": "Which of the following is a major source of water for livestock?",
+          "choices": [
+            "Drinking water",
+            "Dietary ash",
+            "Crude fiber",
+            "Ether extract"
+          ],
+          "answer": "Drinking water"
+        },
+        {
+          "question": "What is the principal site of nutrient absorption in monogastric animals?",
+          "choices": [
+            "Small intestine",
+            "Esophagus",
+            "Rumen",
+            "Rectum"
+          ],
+          "answer": "Small intestine"
+        },
+        {
+          "question": "Which intestinal structure increases the absorptive surface area of the small intestine?",
+          "choices": [
+            "Villi",
+            "Alveoli",
+            "Nephrons",
+            "Bronchioles"
+          ],
+          "answer": "Villi"
+        },
+        {
+          "question": "Which structures on the surface of intestinal epithelial cells further increase absorptive surface area?",
+          "choices": [
+            "Microvilli",
+            "Cilia of the trachea",
+            "Glomeruli",
+            "Alveoli"
+          ],
+          "answer": "Microvilli"
+        },
+        {
+          "question": "Which organ produces bile, which aids in the emulsification of dietary fats?",
+          "choices": [
+            "Liver",
+            "Pancreas",
+            "Spleen",
+            "Kidney"
+          ],
+          "answer": "Liver"
+        },
+        {
+          "question": "Where is bile stored and concentrated in most farm animals?",
+          "choices": [
+            "Gallbladder",
+            "Abomasum",
+            "Rumen",
+            "Cecum"
+          ],
+          "answer": "Gallbladder"
+        },
+        {
+          "question": "Which organ secretes digestive enzymes and bicarbonate into the small intestine?",
+          "choices": [
+            "Pancreas",
+            "Spleen",
+            "Kidney",
+            "Thyroid gland"
+          ],
+          "answer": "Pancreas"
+        },
+        {
+          "question": "Which enzyme breaks down proteins into smaller peptides in the stomach?",
+          "choices": [
+            "Pepsin",
+            "Amylase",
+            "Lipase",
+            "Maltase"
+          ],
+          "answer": "Pepsin"
+        },
+        {
+          "question": "Which enzyme is primarily responsible for fat digestion in the small intestine?",
+          "choices": [
+            "Pancreatic lipase",
+            "Pepsin",
+            "Salivary amylase",
+            "Maltase"
+          ],
+          "answer": "Pancreatic lipase"
+        },
+        {
+          "question": "Which process converts absorbed glucose into usable cellular energy?",
+          "choices": [
+            "Cellular respiration",
+            "Photosynthesis",
+            "Transpiration",
+            "Nitrogen fixation"
+          ],
+          "answer": "Cellular respiration"
+        },
+        {
+          "question": "Which cellular organelle is the principal site of aerobic energy production?",
+          "choices": [
+            "Mitochondrion",
+            "Ribosome",
+            "Lysosome",
+            "Golgi apparatus"
+          ],
+          "answer": "Mitochondrion"
+        },
+        {
+          "question": "What is the primary energy currency of the cell?",
+          "choices": [
+            "Adenosine triphosphate",
+            "Deoxyribonucleic acid",
+            "Ribonucleic acid",
+            "Glycogen"
+          ],
+          "answer": "Adenosine triphosphate"
+        },
+        {
+          "question": "Which metabolic process breaks down glucose to produce pyruvate?",
+          "choices": [
+            "Glycolysis",
+            "Glycogenesis",
+            "Lipogenesis",
+            "Gluconeogenesis"
+          ],
+          "answer": "Glycolysis"
+        },
+        {
+          "question": "What is gluconeogenesis?",
+          "choices": [
+            "The synthesis of glucose from non-carbohydrate precursors",
+            "The breakdown of glucose into pyruvate",
+            "The synthesis of glycogen from glucose",
+            "The breakdown of fatty acids into glycerol"
+          ],
+          "answer": "The synthesis of glucose from non-carbohydrate precursors"
+        },
+        {
+          "question": "Which metabolic process converts excess glucose into glycogen for storage?",
+          "choices": [
+            "Glycogenesis",
+            "Glycogenolysis",
+            "Glycolysis",
+            "Lipolysis"
+          ],
+          "answer": "Glycogenesis"
+        },
+        {
+          "question": "What is glycogenolysis?",
+          "choices": [
+            "The breakdown of glycogen into glucose or glucose-1-phosphate",
+            "The synthesis of glycogen from glucose",
+            "The synthesis of fatty acids",
+            "The conversion of amino acids into proteins"
+          ],
+          "answer": "The breakdown of glycogen into glucose or glucose-1-phosphate"
+        },
+        {
+          "question": "Which metabolic process involves the breakdown of stored triglycerides into fatty acids and glycerol?",
+          "choices": [
+            "Lipolysis",
+            "Lipogenesis",
+            "Glycogenesis",
+            "Glycolysis"
+          ],
+          "answer": "Lipolysis"
+        },
+        {
+          "question": "Which process involves the synthesis of fatty acids and triglycerides from metabolic precursors?",
+          "choices": [
+            "Lipogenesis",
+            "Lipolysis",
+            "Glycogenolysis",
+            "Proteolysis"
+          ],
+          "answer": "Lipogenesis"
+        },
+        {
+          "question": "Which pathway is the major route for complete oxidation of acetyl-CoA during aerobic metabolism?",
+          "choices": [
+            "Citric acid cycle",
+            "Glycolysis",
+            "Glycogenesis",
+            "Urea cycle"
+          ],
+          "answer": "Citric acid cycle"
+        },
+        {
+          "question": "What is the primary function of the urea cycle in mammals?",
+          "choices": [
+            "Conversion of toxic ammonia into urea for excretion",
+            "Conversion of glucose into glycogen",
+            "Synthesis of essential fatty acids",
+            "Production of bile salts"
+          ],
+          "answer": "Conversion of toxic ammonia into urea for excretion"
+        },
+        {
+          "question": "Which energy value represents the energy remaining after subtracting fecal, urinary, and gaseous energy losses from gross energy?",
+          "choices": [
+            "Metabolizable energy",
+            "Gross energy",
+            "Digestible energy",
+            "Net energy"
+          ],
+          "answer": "Metabolizable energy"
+        },
+        {
+          "question": "Which energy fraction represents the energy available for maintenance and productive functions after accounting for heat increment?",
+          "choices": [
+            "Net energy",
+            "Gross energy",
+            "Digestible energy",
+            "Fecal energy"
+          ],
+          "answer": "Net energy"
+        },
+        {
+          "question": "What is the heat increment of feeding?",
+          "choices": [
+            "The increase in heat production associated with feed digestion, absorption, and metabolism",
+            "The energy lost exclusively through feces",
+            "The energy stored in body fat",
+            "The total gross energy of feed"
+          ],
+          "answer": "The increase in heat production associated with feed digestion, absorption, and metabolism"
+        },
+        {
+          "question": "Which of the following best describes efficient nutrient utilization in farm animals?",
+          "choices": [
+            "Converting consumed and absorbed nutrients into maintenance, growth, reproduction, and animal products with minimal waste",
+            "Consuming the greatest possible amount of feed regardless of nutrient requirements",
+            "Maximizing nutrient excretion through urine and feces",
+            "Supplying only one nutrient to meet all physiological needs"
+          ],
+          "answer": "Converting consumed and absorbed nutrients into maintenance, growth, reproduction, and animal products with minimal waste"
+        }
+      ]
+    },
+    {
+      "title": "Part 4. Feed Classification and Examples",
+      "questions": [
+        {
+          "question": "Which of the following best describes energy feeds?",
+          "choices": [
+            "Feed ingredients primarily used to supply energy and generally containing less than 20% crude protein on a dry matter basis",
+            "Feed ingredients containing more than 50% crude protein",
+            "Feed ingredients consisting exclusively of minerals",
+            "Feed ingredients used exclusively as vitamin supplements"
+          ],
+          "answer": "Feed ingredients primarily used to supply energy and generally containing less than 20% crude protein on a dry matter basis"
+        },
+        {
+          "question": "Which of the following is the most commonly used energy feed ingredient in Philippine livestock and poultry production?",
+          "choices": [
+            "Yellow corn",
+            "Rice hulls",
+            "Limestone",
+            "Fish meal"
+          ],
+          "answer": "Yellow corn"
+        },
+        {
+          "question": "What is the primary nutritional component of yellow corn used in livestock feeding?",
+          "choices": [
+            "Starch",
+            "Crude fiber",
+            "Calcium",
+            "Ash"
+          ],
+          "answer": "Starch"
+        },
+        {
+          "question": "Which of the following feed ingredients is classified as an energy concentrate?",
+          "choices": [
+            "Cassava chips",
+            "Soybean meal",
+            "Fish meal",
+            "Copra meal"
+          ],
+          "answer": "Cassava chips"
+        },
+        {
+          "question": "Which cereal grain is commonly used as the principal energy source in commercial poultry feeds?",
+          "choices": [
+            "Corn",
+            "Rice straw",
+            "Ipil-ipil leaves",
+            "Rice hulls"
+          ],
+          "answer": "Corn"
+        },
+        {
+          "question": "Which component of corn provides most of its energy?",
+          "choices": [
+            "Starch",
+            "Lignin",
+            "Calcium",
+            "Silica"
+          ],
+          "answer": "Starch"
+        },
+        {
+          "question": "Which part of the rice milling process produces rice bran?",
+          "choices": [
+            "Removal of the outer bran layers during milling and polishing of rice",
+            "Fermentation of rice straw",
+            "Extraction of oil from corn",
+            "Grinding of cassava roots"
+          ],
+          "answer": "Removal of the outer bran layers during milling and polishing of rice"
+        },
+        {
+          "question": "What is the principal nutritional advantage of rice bran in livestock feeding?",
+          "choices": [
+            "It supplies energy, moderate protein, fat, and phosphorus",
+            "It supplies only crude fiber",
+            "It contains no usable energy",
+            "It is composed entirely of calcium"
+          ],
+          "answer": "It supplies energy, moderate protein, fat, and phosphorus"
+        },
+        {
+          "question": "Which nutrient is relatively abundant in rice bran compared with polished rice?",
+          "choices": [
+            "Crude fat",
+            "Moisture",
+            "Chloride",
+            "Vitamin D"
+          ],
+          "answer": "Crude fat"
+        },
+        {
+          "question": "What is a major concern when storing rice bran for an extended period?",
+          "choices": [
+            "Rancidity caused by lipid breakdown",
+            "Complete disappearance of minerals",
+            "Conversion of all protein into starch",
+            "Formation of additional vitamins"
+          ],
+          "answer": "Rancidity caused by lipid breakdown"
+        },
+        {
+          "question": "Which enzyme is associated with the rapid development of rancidity in improperly stored rice bran?",
+          "choices": [
+            "Lipase",
+            "Amylase",
+            "Pepsin",
+            "Cellulase"
+          ],
+          "answer": "Lipase"
+        },
+        {
+          "question": "Which feed ingredient is commonly used as an inexpensive energy source in ruminant diets and is derived from sugarcane processing?",
+          "choices": [
+            "Molasses",
+            "Fish meal",
+            "Limestone",
+            "Soybean meal"
+          ],
+          "answer": "Molasses"
+        },
+        {
+          "question": "What is the major carbohydrate in sugarcane molasses?",
+          "choices": [
+            "Sucrose and other soluble sugars",
+            "Cellulose",
+            "Lignin",
+            "Chitin"
+          ],
+          "answer": "Sucrose and other soluble sugars"
+        },
+        {
+          "question": "What is a major advantage of adding molasses to livestock feeds?",
+          "choices": [
+            "It improves palatability and supplies readily available energy",
+            "It increases the lignin content of the ration",
+            "It completely replaces dietary protein",
+            "It eliminates the need for drinking water"
+          ],
+          "answer": "It improves palatability and supplies readily available energy"
+        },
+        {
+          "question": "Which of the following is a major limitation of molasses as a feed ingredient?",
+          "choices": [
+            "Its low protein content",
+            "Its extremely high crude fiber content",
+            "Its complete absence of soluble carbohydrates",
+            "Its high concentration of essential amino acids"
+          ],
+          "answer": "Its low protein content"
+        },
+        {
+          "question": "Which root crop is commonly processed into chips or meal as an energy feed for livestock?",
+          "choices": [
+            "Cassava",
+            "Ipil-ipil",
+            "Indigofera",
+            "Napier grass"
+          ],
+          "answer": "Cassava"
+        },
+        {
+          "question": "Which substance in improperly processed bitter cassava may release toxic hydrogen cyanide?",
+          "choices": [
+            "Cyanogenic glycosides",
+            "Tannins",
+            "Phytates",
+            "Saponins"
+          ],
+          "answer": "Cyanogenic glycosides"
+        },
+        {
+          "question": "What is the proper feeding practice when using cassava as an energy ingredient?",
+          "choices": [
+            "Proper processing and drying to reduce cyanogenic compounds",
+            "Feeding freshly harvested bitter cassava in unlimited quantities",
+            "Mixing cassava with limestone only",
+            "Feeding cassava exclusively to all livestock"
+          ],
+          "answer": "Proper processing and drying to reduce cyanogenic compounds"
+        },
+        {
+          "question": "Which of the following is classified as a protein supplement of plant origin?",
+          "choices": [
+            "Soybean meal",
+            "Yellow corn",
+            "Cassava chips",
+            "Molasses"
+          ],
+          "answer": "Soybean meal"
+        },
+        {
+          "question": "Why is soybean meal widely used in commercial livestock and poultry feeds?",
+          "choices": [
+            "It has a high crude protein content and a favorable amino acid profile",
+            "It contains extremely high lignin",
+            "It is composed entirely of carbohydrates",
+            "It contains no essential amino acids"
+          ],
+          "answer": "It has a high crude protein content and a favorable amino acid profile"
+        },
+        {
+          "question": "Which amino acid is particularly abundant in soybean meal compared with many cereal grains?",
+          "choices": [
+            "Lysine",
+            "Methionine",
+            "Tryptophan",
+            "Glycine"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "Which amino acid is relatively limiting in soybean meal-based poultry diets?",
+          "choices": [
+            "Methionine",
+            "Lysine",
+            "Glutamic acid",
+            "Aspartic acid"
+          ],
+          "answer": "Methionine"
+        },
+        {
+          "question": "Which feed ingredient is a by-product of coconut oil extraction?",
+          "choices": [
+            "Copra meal",
+            "Rice bran",
+            "Fish meal",
+            "Corn gluten meal"
+          ],
+          "answer": "Copra meal"
+        },
+        {
+          "question": "What is the principal nutritional characteristic of copra meal?",
+          "choices": [
+            "It provides moderate protein and residual oil",
+            "It contains no protein or energy",
+            "It is composed entirely of minerals",
+            "It is primarily a vitamin supplement"
+          ],
+          "answer": "It provides moderate protein and residual oil"
+        },
+        {
+          "question": "Which amino acid is generally limiting in copra meal?",
+          "choices": [
+            "Lysine",
+            "Methionine",
+            "Glutamic acid",
+            "Alanine"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "Which factor should be considered when using copra meal in poultry rations?",
+          "choices": [
+            "Its relatively high fiber content and amino acid limitations",
+            "Its complete absence of protein",
+            "Its extremely high calcium concentration",
+            "Its inability to supply any energy"
+          ],
+          "answer": "Its relatively high fiber content and amino acid limitations"
+        },
+        {
+          "question": "Which of the following is an animal-origin protein supplement?",
+          "choices": [
+            "Fish meal",
+            "Corn meal",
+            "Cassava meal",
+            "Rice bran"
+          ],
+          "answer": "Fish meal"
+        },
+        {
+          "question": "Why is fish meal considered a high-quality protein supplement?",
+          "choices": [
+            "It contains highly digestible protein and essential amino acids",
+            "It contains only structural carbohydrates",
+            "It has no mineral content",
+            "It is composed exclusively of crude fiber"
+          ],
+          "answer": "It contains highly digestible protein and essential amino acids"
+        },
+        {
+          "question": "Which amino acid is commonly abundant in fish meal?",
+          "choices": [
+            "Lysine",
+            "Cellulose",
+            "Starch",
+            "Lignin"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "What is a potential nutritional concern when using fish meal in animal feeds?",
+          "choices": [
+            "Excessive inclusion may cause palatability problems and undesirable effects on product quality",
+            "It completely eliminates dietary protein requirements",
+            "It contains no phosphorus",
+            "It cannot be digested by monogastric animals"
+          ],
+          "answer": "Excessive inclusion may cause palatability problems and undesirable effects on product quality"
+        },
+        {
+          "question": "Which of the following is a by-product of corn processing used as a protein and energy supplement?",
+          "choices": [
+            "Corn gluten meal",
+            "Rice hulls",
+            "Sugarcane bagasse",
+            "Limestone"
+          ],
+          "answer": "Corn gluten meal"
+        },
+        {
+          "question": "What is the major nutritional characteristic of corn gluten meal?",
+          "choices": [
+            "High crude protein content with relatively high methionine but low lysine",
+            "High calcium and no protein",
+            "High lignin and no energy",
+            "Pure cellulose content"
+          ],
+          "answer": "High crude protein content with relatively high methionine but low lysine"
+        },
+        {
+          "question": "Which feed ingredient is obtained from the extraction of oil from sunflower seeds?",
+          "choices": [
+            "Sunflower meal",
+            "Fish meal",
+            "Rice hulls",
+            "Molasses"
+          ],
+          "answer": "Sunflower meal"
+        },
+        {
+          "question": "Which of the following is a protein-rich leguminous forage commonly used in tropical livestock feeding?",
+          "choices": [
+            "Ipil-ipil",
+            "Napier grass",
+            "Rice straw",
+            "Corn cobs"
+          ],
+          "answer": "Ipil-ipil"
+        },
+        {
+          "question": "What is the scientific name of ipil-ipil?",
+          "choices": [
+            "Leucaena leucocephala",
+            "Pennisetum purpureum",
+            "Panicum maximum",
+            "Zea mays"
+          ],
+          "answer": "Leucaena leucocephala"
+        },
+        {
+          "question": "Which substance in ipil-ipil may cause toxicity when consumed in excessive amounts by non-ruminants?",
+          "choices": [
+            "Mimosine",
+            "Cyanide from all mature leaves",
+            "Aflatoxin",
+            "Nitrate only"
+          ],
+          "answer": "Mimosine"
+        },
+        {
+          "question": "What is the principal nutritional advantage of ipil-ipil leaves?",
+          "choices": [
+            "They provide protein, minerals, and carotene",
+            "They provide only structural fiber",
+            "They contain no digestible nutrients",
+            "They provide only dietary fat"
+          ],
+          "answer": "They provide protein, minerals, and carotene"
+        },
+        {
+          "question": "Which of the following forage legumes is commonly used as a high-protein supplement in tropical livestock production?",
+          "choices": [
+            "Indigofera",
+            "Rice straw",
+            "Corn stover",
+            "Sugarcane bagasse"
+          ],
+          "answer": "Indigofera"
+        },
+        {
+          "question": "Which of the following is classified as a roughage?",
+          "choices": [
+            "Napier grass",
+            "Yellow corn",
+            "Soybean meal",
+            "Vegetable oil"
+          ],
+          "answer": "Napier grass"
+        },
+        {
+          "question": "What is the general characteristic of roughages?",
+          "choices": [
+            "They contain relatively high crude fiber and lower energy density than concentrates",
+            "They contain no water",
+            "They are composed entirely of protein",
+            "They contain only vitamins and minerals"
+          ],
+          "answer": "They contain relatively high crude fiber and lower energy density than concentrates"
+        },
+        {
+          "question": "Which of the following is an example of dry roughage?",
+          "choices": [
+            "Rice straw",
+            "Molasses",
+            "Corn grain",
+            "Soybean meal"
+          ],
+          "answer": "Rice straw"
+        },
+        {
+          "question": "Which of the following is classified as green roughage?",
+          "choices": [
+            "Fresh Napier grass",
+            "Dried corn grain",
+            "Fish meal",
+            "Copra meal"
+          ],
+          "answer": "Fresh Napier grass"
+        },
+        {
+          "question": "What is the scientific name commonly associated with Napier grass?",
+          "choices": [
+            "Cenchrus purpureus",
+            "Leucaena leucocephala",
+            "Zea mays",
+            "Oryza sativa"
+          ],
+          "answer": "Cenchrus purpureus"
+        },
+        {
+          "question": "What is the principal use of Napier grass in Philippine livestock production?",
+          "choices": [
+            "As a cut-and-carry forage for cattle, carabaos, and goats",
+            "As a concentrated protein supplement for poultry",
+            "As a mineral premix for pigs",
+            "As an oil supplement for dairy cattle"
+          ],
+          "answer": "As a cut-and-carry forage for cattle, carabaos, and goats"
+        },
+        {
+          "question": "Which factor most significantly affects the digestibility of Napier grass?",
+          "choices": [
+            "Stage of maturity at harvest",
+            "Color of the storage container",
+            "Shape of the chopping equipment",
+            "Time of day the feed is weighed"
+          ],
+          "answer": "Stage of maturity at harvest"
+        },
+        {
+          "question": "What happens to the crude fiber content of many tropical grasses as they mature?",
+          "choices": [
+            "It generally increases",
+            "It consistently decreases to zero",
+            "It remains completely constant",
+            "It is converted entirely into crude protein"
+          ],
+          "answer": "It generally increases"
+        },
+        {
+          "question": "Which of the following is a common tropical forage grass used in pasture systems?",
+          "choices": [
+            "Guinea grass",
+            "Soybean",
+            "Sunflower",
+            "Peanut"
+          ],
+          "answer": "Guinea grass"
+        },
+        {
+          "question": "What is the scientific name of Guinea grass?",
+          "choices": [
+            "Megathyrsus maximus",
+            "Leucaena leucocephala",
+            "Cenchrus purpureus",
+            "Oryza sativa"
+          ],
+          "answer": "Megathyrsus maximus"
+        },
+        {
+          "question": "Which forage crop is commonly used as a leguminous pasture and soil-improving crop in tropical areas?",
+          "choices": [
+            "Stylosanthes",
+            "Rice",
+            "Corn",
+            "Sugarcane"
+          ],
+          "answer": "Stylosanthes"
+        },
+        {
+          "question": "Which of the following is a common forage legume used in tropical pasture development?",
+          "choices": [
+            "Centrosema",
+            "Napier grass",
+            "Guinea grass",
+            "Bermuda grass"
+          ],
+          "answer": "Centrosema"
+        },
+        {
+          "question": "What is the major nutritional advantage of including legumes in pasture mixtures?",
+          "choices": [
+            "They provide relatively high protein and contribute to biological nitrogen fixation",
+            "They eliminate the need for all mineral supplementation",
+            "They increase lignin in all grasses",
+            "They prevent rumen fermentation"
+          ],
+          "answer": "They provide relatively high protein and contribute to biological nitrogen fixation"
+        },
+        {
+          "question": "Which forage crop is particularly useful as a protein-rich browse for goats?",
+          "choices": [
+            "Gliricidia",
+            "Rice straw",
+            "Rice hulls",
+            "Corn cobs"
+          ],
+          "answer": "Gliricidia"
+        },
+        {
+          "question": "What is the scientific name of kakawate or madre de cacao?",
+          "choices": [
+            "Gliricidia sepium",
+            "Leucaena leucocephala",
+            "Cenchrus purpureus",
+            "Megathyrsus maximus"
+          ],
+          "answer": "Gliricidia sepium"
+        },
+        {
+          "question": "Which of the following is a common crop residue used as roughage for ruminants after grain harvest?",
+          "choices": [
+            "Corn stover",
+            "Soybean oil",
+            "Fish meal",
+            "Refined sugar"
+          ],
+          "answer": "Corn stover"
+        },
+        {
+          "question": "What is corn stover?",
+          "choices": [
+            "The leaves, stalks, and other above-ground residues remaining after corn grain harvest",
+            "The ground corn grain alone",
+            "The oil extracted from corn germ",
+            "The protein concentrate from corn processing"
+          ],
+          "answer": "The leaves, stalks, and other above-ground residues remaining after corn grain harvest"
+        },
+        {
+          "question": "Which crop residue is commonly used as a low-quality roughage for cattle and carabaos in the Philippines?",
+          "choices": [
+            "Rice straw",
+            "Soybean meal",
+            "Corn gluten meal",
+            "Fish meal"
+          ],
+          "answer": "Rice straw"
+        },
+        {
+          "question": "What is the principal limitation of rice straw as a livestock feed?",
+          "choices": [
+            "Low crude protein and poor digestibility",
+            "Excessively high crude fat",
+            "Extremely high essential amino acid content",
+            "Excessively high starch concentration"
+          ],
+          "answer": "Low crude protein and poor digestibility"
+        },
+        {
+          "question": "Which treatment can improve the feeding value of low-quality rice straw for ruminants?",
+          "choices": [
+            "Urea treatment",
+            "Addition of excessive sand",
+            "Prolonged exposure to rain",
+            "Mixing with rice hulls only"
+          ],
+          "answer": "Urea treatment"
+        },
+        {
+          "question": "What is the primary effect of urea treatment on rice straw?",
+          "choices": [
+            "It improves nitrogen content and can increase fiber digestibility",
+            "It converts all cellulose into fat",
+            "It eliminates all minerals",
+            "It removes all structural carbohydrates"
+          ],
+          "answer": "It improves nitrogen content and can increase fiber digestibility"
+        },
+        {
+          "question": "Which of the following is a by-product of sugarcane processing that may be used as roughage?",
+          "choices": [
+            "Sugarcane bagasse",
+            "Soybean meal",
+            "Fish meal",
+            "Corn gluten meal"
+          ],
+          "answer": "Sugarcane bagasse"
+        },
+        {
+          "question": "Which feed classification includes ingredients with relatively low crude fiber and high nutrient density?",
+          "choices": [
+            "Concentrates",
+            "Roughages",
+            "Pasture residues",
+            "Crop stalks"
+          ],
+          "answer": "Concentrates"
+        },
+        {
+          "question": "Which of the following is classified as a protein concentrate?",
+          "choices": [
+            "Soybean meal",
+            "Rice straw",
+            "Corn cobs",
+            "Sugarcane bagasse"
+          ],
+          "answer": "Soybean meal"
+        },
+        {
+          "question": "Which of the following is an energy concentrate?",
+          "choices": [
+            "Yellow corn",
+            "Fish meal",
+            "Soybean meal",
+            "Dried ipil-ipil leaves"
+          ],
+          "answer": "Yellow corn"
+        },
+        {
+          "question": "What is the general crude protein criterion traditionally used to distinguish protein supplements from energy feeds?",
+          "choices": [
+            "Approximately 20% crude protein on a dry matter basis",
+            "Exactly 5% crude protein on an as-fed basis",
+            "Approximately 2% crude protein on a dry matter basis",
+            "Exactly 50% moisture content"
+          ],
+          "answer": "Approximately 20% crude protein on a dry matter basis"
+        },
+        {
+          "question": "Which of the following feed ingredients is classified as an energy concentrate despite containing some protein?",
+          "choices": [
+            "Rice bran",
+            "Fish meal",
+            "Blood meal",
+            "Meat and bone meal"
+          ],
+          "answer": "Rice bran"
+        },
+        {
+          "question": "Which of the following is a common source of supplemental calcium in livestock feeds?",
+          "choices": [
+            "Limestone",
+            "Rice hulls",
+            "Cassava chips",
+            "Molasses"
+          ],
+          "answer": "Limestone"
+        },
+        {
+          "question": "Which feed ingredient is commonly used as a source of both calcium and phosphorus?",
+          "choices": [
+            "Dicalcium phosphate",
+            "Corn meal",
+            "Rice straw",
+            "Vegetable oil"
+          ],
+          "answer": "Dicalcium phosphate"
+        },
+        {
+          "question": "Which feed ingredient is commonly used as a source of phosphorus in animal diets?",
+          "choices": [
+            "Monocalcium phosphate",
+            "Molasses",
+            "Cassava chips",
+            "Rice hulls"
+          ],
+          "answer": "Monocalcium phosphate"
+        },
+        {
+          "question": "What is the main purpose of adding a vitamin-mineral premix to livestock feeds?",
+          "choices": [
+            "To supply essential vitamins and minerals that may be inadequate in the basal diet",
+            "To replace all energy ingredients",
+            "To increase the crude fiber content",
+            "To replace drinking water"
+          ],
+          "answer": "To supply essential vitamins and minerals that may be inadequate in the basal diet"
+        },
+        {
+          "question": "Which of the following is an example of a feed additive used to improve feed preservation?",
+          "choices": [
+            "Antioxidant",
+            "Rice straw",
+            "Corn stover",
+            "Limestone"
+          ],
+          "answer": "Antioxidant"
+        },
+        {
+          "question": "What is the main function of an antioxidant in animal feed?",
+          "choices": [
+            "To prevent or delay oxidative deterioration of feed fats",
+            "To increase the moisture content of feed",
+            "To convert protein into crude fiber",
+            "To increase mineral excretion"
+          ],
+          "answer": "To prevent or delay oxidative deterioration of feed fats"
+        },
+        {
+          "question": "Which of the following is commonly used as an antifungal preservative in feed?",
+          "choices": [
+            "Propionic acid",
+            "Calcium carbonate",
+            "Lysine",
+            "Cellulose"
+          ],
+          "answer": "Propionic acid"
+        },
+        {
+          "question": "What is the primary purpose of using a mold inhibitor in stored feeds?",
+          "choices": [
+            "To suppress mold growth and reduce feed spoilage",
+            "To increase the crude fiber content",
+            "To increase the amount of lignin",
+            "To replace dietary protein"
+          ],
+          "answer": "To suppress mold growth and reduce feed spoilage"
+        },
+        {
+          "question": "Which of the following feed additives is used to improve the microbial balance in the gastrointestinal tract?",
+          "choices": [
+            "Probiotic",
+            "Limestone",
+            "Rice hulls",
+            "Vegetable oil"
+          ],
+          "answer": "Probiotic"
+        },
+        {
+          "question": "What are probiotics?",
+          "choices": [
+            "Live microorganisms that provide a beneficial effect when administered in adequate amounts",
+            "Synthetic minerals used exclusively for bone formation",
+            "Enzymes that digest only dietary fat",
+            "Chemical substances used only to preserve dry grains"
+          ],
+          "answer": "Live microorganisms that provide a beneficial effect when administered in adequate amounts"
+        },
+        {
+          "question": "What is the primary function of prebiotics in animal nutrition?",
+          "choices": [
+            "To selectively promote the growth or activity of beneficial microorganisms",
+            "To destroy all gastrointestinal microorganisms",
+            "To provide structural fiber exclusively",
+            "To replace essential amino acids"
+          ],
+          "answer": "To selectively promote the growth or activity of beneficial microorganisms"
+        },
+        {
+          "question": "Which of the following is an example of a feed enzyme used to improve phosphorus utilization?",
+          "choices": [
+            "Phytase",
+            "Lipase",
+            "Pepsin",
+            "Lactase"
+          ],
+          "answer": "Phytase"
+        },
+        {
+          "question": "What is the primary function of phytase in animal feeds?",
+          "choices": [
+            "To release phosphorus from phytate",
+            "To digest dietary triglycerides",
+            "To convert glucose into glycogen",
+            "To increase dietary lignin"
+          ],
+          "answer": "To release phosphorus from phytate"
+        },
+        {
+          "question": "Which enzyme is commonly supplemented in poultry feeds to improve the utilization of non-starch polysaccharides?",
+          "choices": [
+            "Xylanase",
+            "Pepsin",
+            "Trypsin",
+            "Chymosin"
+          ],
+          "answer": "Xylanase"
+        },
+        {
+          "question": "Which feed additive is commonly used to improve pellet binding and reduce dustiness?",
+          "choices": [
+            "Feed binder",
+            "Anthelmintic",
+            "Antibiotic",
+            "Vitamin D"
+          ],
+          "answer": "Feed binder"
+        },
+        {
+          "question": "Which of the following is a major function of a coccidiostat in poultry feeds?",
+          "choices": [
+            "To control coccidiosis caused by Eimeria species",
+            "To increase dietary fat absorption",
+            "To improve the calcium content of eggshells",
+            "To increase crude protein concentration"
+          ],
+          "answer": "To control coccidiosis caused by Eimeria species"
+        },
+        {
+          "question": "Which of the following is a feed additive used to improve the palatability of livestock feeds?",
+          "choices": [
+            "Flavoring agent",
+            "Mold inhibitor",
+            "Phytase",
+            "Limestone"
+          ],
+          "answer": "Flavoring agent"
+        },
+        {
+          "question": "Which feed ingredient is commonly used as a source of sodium and chloride?",
+          "choices": [
+            "Common salt",
+            "Rice bran",
+            "Corn meal",
+            "Soybean meal"
+          ],
+          "answer": "Common salt"
+        },
+        {
+          "question": "Which of the following is a common source of supplemental selenium in livestock diets?",
+          "choices": [
+            "Selenium premix",
+            "Rice straw",
+            "Cassava chips",
+            "Corn cobs"
+          ],
+          "answer": "Selenium premix"
+        },
+        {
+          "question": "Which feed ingredient is a common source of readily available energy for ruminants and may also improve the palatability of poor-quality roughage?",
+          "choices": [
+            "Molasses",
+            "Rice hulls",
+            "Limestone",
+            "Sand"
+          ],
+          "answer": "Molasses"
+        },
+        {
+          "question": "Which of the following ingredients is commonly used in poultry feeds as a source of animal protein and minerals?",
+          "choices": [
+            "Meat and bone meal",
+            "Cassava chips",
+            "Rice hulls",
+            "Sugarcane bagasse"
+          ],
+          "answer": "Meat and bone meal"
+        },
+        {
+          "question": "What is the primary nutritional concern associated with meat and bone meal?",
+          "choices": [
+            "Its nutrient composition and mineral content can vary depending on processing and source",
+            "It contains no protein",
+            "It contains no calcium",
+            "It is composed entirely of starch"
+          ],
+          "answer": "Its nutrient composition and mineral content can vary depending on processing and source"
+        },
+        {
+          "question": "Which of the following is a high-protein animal by-product used in some livestock feed formulations?",
+          "choices": [
+            "Blood meal",
+            "Corn cobs",
+            "Rice straw",
+            "Sugarcane bagasse"
+          ],
+          "answer": "Blood meal"
+        },
+        {
+          "question": "What is a major nutritional characteristic of blood meal?",
+          "choices": [
+            "Very high crude protein content but relatively poor palatability and an imbalanced amino acid profile",
+            "Very high starch and no protein",
+            "Very high crude fiber and no minerals",
+            "Very low nitrogen and high moisture"
+          ],
+          "answer": "Very high crude protein content but relatively poor palatability and an imbalanced amino acid profile"
+        },
+        {
+          "question": "Which feed ingredient is commonly obtained as a by-product of brewing and may be used as a protein and fiber supplement for ruminants?",
+          "choices": [
+            "Brewer's dried grains",
+            "Limestone",
+            "Cassava chips",
+            "Vegetable oil"
+          ],
+          "answer": "Brewer's dried grains"
+        },
+        {
+          "question": "Which of the following feed ingredients is commonly associated with a relatively high fat content?",
+          "choices": [
+            "Full-fat soybean",
+            "Rice straw",
+            "Rice hulls",
+            "Limestone"
+          ],
+          "answer": "Full-fat soybean"
+        },
+        {
+          "question": "Which feed ingredient is a useful source of energy and protein but may require processing to improve its feeding value because of antinutritional factors?",
+          "choices": [
+            "Raw soybean",
+            "Refined sugar",
+            "Limestone",
+            "Common salt"
+          ],
+          "answer": "Raw soybean"
+        },
+        {
+          "question": "Which antinutritional factor in raw soybeans can inhibit protein digestion?",
+          "choices": [
+            "Trypsin inhibitor",
+            "Lignin",
+            "Cellulose",
+            "Calcium carbonate"
+          ],
+          "answer": "Trypsin inhibitor"
+        },
+        {
+          "question": "What is the main purpose of heat processing soybean meal?",
+          "choices": [
+            "To inactivate heat-labile antinutritional factors such as trypsin inhibitors",
+            "To increase its lignin concentration",
+            "To remove all essential amino acids",
+            "To convert its protein into crude fiber"
+          ],
+          "answer": "To inactivate heat-labile antinutritional factors such as trypsin inhibitors"
+        },
+        {
+          "question": "Which forage preservation method involves controlled fermentation of chopped green forage under anaerobic conditions?",
+          "choices": [
+            "Ensiling",
+            "Sun drying",
+            "Grinding",
+            "Pelleting"
+          ],
+          "answer": "Ensiling"
+        },
+        {
+          "question": "What is the primary purpose of making silage?",
+          "choices": [
+            "To preserve green forage through anaerobic fermentation",
+            "To increase the moisture content indefinitely",
+            "To convert all forage protein into fat",
+            "To eliminate all nutrients from forage"
+          ],
+          "answer": "To preserve green forage through anaerobic fermentation"
+        },
+        {
+          "question": "Which organic acid is primarily responsible for good-quality silage preservation?",
+          "choices": [
+            "Lactic acid",
+            "Hydrochloric acid",
+            "Sulfuric acid",
+            "Nitric acid"
+          ],
+          "answer": "Lactic acid"
+        },
+        {
+          "question": "Which of the following is commonly used as a material for hay production?",
+          "choices": [
+            "Properly dried forage grass or legume",
+            "Fresh wet rice bran",
+            "Raw cassava roots",
+            "Wet fish meal"
+          ],
+          "answer": "Properly dried forage grass or legume"
+        },
+        {
+          "question": "What is the main difference between hay and silage?",
+          "choices": [
+            "Hay is preserved by drying, whereas silage is preserved through anaerobic fermentation",
+            "Hay is preserved by fermentation, whereas silage is preserved by complete drying",
+            "Both are preserved exclusively through freezing",
+            "Both are concentrated protein supplements"
+          ],
+          "answer": "Hay is preserved by drying, whereas silage is preserved through anaerobic fermentation"
+        },
+        {
+          "question": "Which of the following is the best strategy for selecting feed ingredients for Philippine livestock and poultry production?",
+          "choices": [
+            "Choose safe, nutritionally suitable, locally available, and economical ingredients based on animal requirements",
+            "Select ingredients solely according to their market price",
+            "Use only imported feed ingredients regardless of cost",
+            "Formulate all diets using roughages exclusively"
+          ],
+          "answer": "Choose safe, nutritionally suitable, locally available, and economical ingredients based on animal requirements"
+        }
+      ]
+    },
+    {
+      "title": "Part 5. Feed Formulation and Rations",
+      "questions": [
+        {
+          "question": "What is the primary objective of feed formulation?",
+          "choices": [
+            "To provide a balanced and economical ration that meets the animal's nutrient requirements",
+            "To maximize the quantity of feed regardless of nutrient content",
+            "To use only the cheapest available ingredients",
+            "To provide the same ration to all classes of livestock"
+          ],
+          "answer": "To provide a balanced and economical ration that meets the animal's nutrient requirements"
+        },
+        {
+          "question": "What is a balanced ration?",
+          "choices": [
+            "A combination of feed ingredients that supplies all required nutrients in proper amounts and proportions",
+            "A ration containing only carbohydrates",
+            "A ration containing the highest possible crude protein",
+            "A ration composed exclusively of green forage"
+          ],
+          "answer": "A combination of feed ingredients that supplies all required nutrients in proper amounts and proportions"
+        },
+        {
+          "question": "Which of the following should be considered first when formulating a livestock ration?",
+          "choices": [
+            "Nutrient requirements of the animal",
+            "Color of the feed ingredients",
+            "Size of the feed storage container",
+            "Market demand for the animal's meat"
+          ],
+          "answer": "Nutrient requirements of the animal"
+        },
+        {
+          "question": "Which factor determines the nutrient requirements of farm animals?",
+          "choices": [
+            "Species, age, body weight, physiological condition, and production level",
+            "Coat color and ear shape",
+            "Farm location alone",
+            "Type of housing material alone"
+          ],
+          "answer": "Species, age, body weight, physiological condition, and production level"
+        },
+        {
+          "question": "Which of the following is the most appropriate feeding program for newly weaned piglets?",
+          "choices": [
+            "A highly digestible, palatable, nutrient-dense starter ration",
+            "A ration consisting exclusively of rice straw",
+            "A ration containing only mature corn grain",
+            "A ration with very high crude fiber and low protein"
+          ],
+          "answer": "A highly digestible, palatable, nutrient-dense starter ration"
+        },
+        {
+          "question": "What is the primary purpose of phase feeding in poultry production?",
+          "choices": [
+            "To adjust nutrient concentrations according to the changing requirements of birds at different growth stages",
+            "To provide the same ration throughout the production cycle",
+            "To eliminate the need for feed formulation",
+            "To increase feed wastage"
+          ],
+          "answer": "To adjust nutrient concentrations according to the changing requirements of birds at different growth stages"
+        },
+        {
+          "question": "Which feeding phase generally requires the highest dietary nutrient density in broiler production?",
+          "choices": [
+            "Starter phase",
+            "Finisher phase",
+            "Marketing phase",
+            "Postharvest phase"
+          ],
+          "answer": "Starter phase"
+        },
+        {
+          "question": "Why is dietary calcium particularly important in layer rations?",
+          "choices": [
+            "It is required for eggshell formation and skeletal maintenance",
+            "It is the primary source of dietary energy",
+            "It replaces all essential amino acids",
+            "It increases the crude fiber content"
+          ],
+          "answer": "It is required for eggshell formation and skeletal maintenance"
+        },
+        {
+          "question": "Which nutrient is especially important in the ration of a lactating dairy cow because of milk synthesis?",
+          "choices": [
+            "Energy and protein",
+            "Crude fiber only",
+            "Ash only",
+            "Water-soluble vitamins only"
+          ],
+          "answer": "Energy and protein"
+        },
+        {
+          "question": "What is the primary purpose of flushing breeding animals?",
+          "choices": [
+            "To improve nutritional status and support reproductive performance before breeding",
+            "To reduce body weight through feed restriction",
+            "To eliminate the need for mineral supplementation",
+            "To prevent animals from consuming carbohydrates"
+          ],
+          "answer": "To improve nutritional status and support reproductive performance before breeding"
+        },
+        {
+          "question": "Which of the following is the most appropriate basis for comparing the nutrient composition of feed ingredients with different moisture contents?",
+          "choices": [
+            "Dry matter basis",
+            "Fresh weight basis only",
+            "As-fed weight basis only",
+            "Gross weight basis"
+          ],
+          "answer": "Dry matter basis"
+        },
+        {
+          "question": "A feed ingredient contains 90% dry matter. How much dry matter is present in 100 kg of this ingredient?",
+          "choices": [
+            "90 kg",
+            "10 kg",
+            "80 kg",
+            "100 kg"
+          ],
+          "answer": "90 kg"
+        },
+        {
+          "question": "A 100-kg batch of fresh forage contains 75% moisture. How many kilograms of dry matter does it contain?",
+          "choices": [
+            "25 kg",
+            "50 kg",
+            "75 kg",
+            "85 kg"
+          ],
+          "answer": "25 kg"
+        },
+        {
+          "question": "A pig consumes 2.5 kg of feed containing 90% dry matter. How much dry matter does the pig consume?",
+          "choices": [
+            "2.25 kg",
+            "2.00 kg",
+            "2.50 kg",
+            "2.75 kg"
+          ],
+          "answer": "2.25 kg"
+        },
+        {
+          "question": "A ration contains 20% crude protein on a dry matter basis and 90% dry matter. What is its crude protein content on an as-fed basis?",
+          "choices": [
+            "18%",
+            "20%",
+            "22%",
+            "25%"
+          ],
+          "answer": "18%"
+        },
+        {
+          "question": "A feed contains 16% crude protein on an as-fed basis and 90% dry matter. What is its crude protein percentage on a dry matter basis?",
+          "choices": [
+            "17.78%",
+            "14.40%",
+            "16.00%",
+            "18.90%"
+          ],
+          "answer": "17.78%"
+        },
+        {
+          "question": "Which of the following methods is commonly used to formulate a simple ration from two ingredients with different nutrient concentrations?",
+          "choices": [
+            "Pearson Square method",
+            "Chi-square method",
+            "Hardy-Weinberg method",
+            "Least significant difference method"
+          ],
+          "answer": "Pearson Square method"
+        },
+        {
+          "question": "What is the primary purpose of the Pearson Square method?",
+          "choices": [
+            "To calculate the proportions of two feed ingredients needed to achieve a desired nutrient concentration",
+            "To determine the moisture content of feed",
+            "To calculate the feed conversion ratio of poultry",
+            "To determine the digestibility coefficient of a feed"
+          ],
+          "answer": "To calculate the proportions of two feed ingredients needed to achieve a desired nutrient concentration"
+        },
+        {
+          "question": "In the Pearson Square method, which values are placed on the left corners of the square?",
+          "choices": [
+            "Nutrient concentrations of the two feed ingredients",
+            "Total feed consumption and body weight",
+            "Feed prices and market prices",
+            "Moisture content and ash content only"
+          ],
+          "answer": "Nutrient concentrations of the two feed ingredients"
+        },
+        {
+          "question": "In the Pearson Square method, what is placed at the center of the square?",
+          "choices": [
+            "Desired nutrient concentration of the mixture",
+            "Total weight of the animal",
+            "Cost of the finished ration",
+            "Moisture content of the final ration"
+          ],
+          "answer": "Desired nutrient concentration of the mixture"
+        },
+        {
+          "question": "A feed formulator wants to prepare a 16% crude protein mixture using corn containing 9% crude protein and soybean meal containing 44% crude protein. What proportion of corn is required?",
+          "choices": [
+            "80%",
+            "20%",
+            "60%",
+            "44%"
+          ],
+          "answer": "80%"
+        },
+        {
+          "question": "Using the same ingredients in Question 21, what proportion of soybean meal is required to produce a 16% crude protein mixture?",
+          "choices": [
+            "20%",
+            "16%",
+            "44%",
+            "80%"
+          ],
+          "answer": "20%"
+        },
+        {
+          "question": "Using Pearson Square, formulate a 20% crude protein ration from corn containing 10% crude protein and soybean meal containing 40% crude protein. What percentage of corn is required?",
+          "choices": [
+            "66.67%",
+            "33.33%",
+            "50.00%",
+            "75.00%"
+          ],
+          "answer": "66.67%"
+        },
+        {
+          "question": "Using the same ingredients in Question 23, what percentage of soybean meal is needed?",
+          "choices": [
+            "33.33%",
+            "20.00%",
+            "40.00%",
+            "66.67%"
+          ],
+          "answer": "33.33%"
+        },
+        {
+          "question": "A formulator wants a 15% crude protein ration using rice bran containing 12% crude protein and soybean meal containing 44% crude protein. What percentage of rice bran is required?",
+          "choices": [
+            "90.63%",
+            "9.37%",
+            "75.00%",
+            "50.00%"
+          ],
+          "answer": "90.63%"
+        },
+        {
+          "question": "Using the ingredients in Question 25, what percentage of soybean meal is required?",
+          "choices": [
+            "9.37%",
+            "15.00%",
+            "44.00%",
+            "90.63%"
+          ],
+          "answer": "9.37%"
+        },
+        {
+          "question": "A 100-kg mixture is to contain 18% crude protein using corn with 8% crude protein and soybean meal with 48% crude protein. How many kilograms of soybean meal are required?",
+          "choices": [
+            "22.22 kg",
+            "18.00 kg",
+            "48.00 kg",
+            "77.78 kg"
+          ],
+          "answer": "22.22 kg"
+        },
+        {
+          "question": "Using the ingredients in Question 27, how many kilograms of corn are needed?",
+          "choices": [
+            "77.78 kg",
+            "22.22 kg",
+            "18.00 kg",
+            "48.00 kg"
+          ],
+          "answer": "77.78 kg"
+        },
+        {
+          "question": "A formulator needs a 24% crude protein ration using two ingredients: Ingredient A contains 12% crude protein and Ingredient B contains 36% crude protein. What is the required proportion of each ingredient?",
+          "choices": [
+            "50% Ingredient A and 50% Ingredient B",
+            "60% Ingredient A and 40% Ingredient B",
+            "40% Ingredient A and 60% Ingredient B",
+            "70% Ingredient A and 30% Ingredient B"
+          ],
+          "answer": "50% Ingredient A and 50% Ingredient B"
+        },
+        {
+          "question": "A 200-kg ration is to contain 20% crude protein using corn containing 10% crude protein and soybean meal containing 40% crude protein. How many kilograms of soybean meal are required?",
+          "choices": [
+            "66.67 kg",
+            "50.00 kg",
+            "100.00 kg",
+            "133.33 kg"
+          ],
+          "answer": "66.67 kg"
+        },
+        {
+          "question": "A feed ingredient contains 12% crude protein, while another contains 32% crude protein. What proportion of the higher-protein ingredient is needed to produce a 20% crude protein mixture?",
+          "choices": [
+            "40%",
+            "20%",
+            "50%",
+            "60%"
+          ],
+          "answer": "40%"
+        },
+        {
+          "question": "Can the Pearson Square method produce a mixture with 50% crude protein using only ingredients containing 10% and 30% crude protein?",
+          "choices": [
+            "No, because the desired concentration is higher than both ingredients",
+            "Yes, by using equal proportions",
+            "Yes, by using more of the 10% ingredient",
+            "Yes, because Pearson Square has no nutrient limitations"
+          ],
+          "answer": "No, because the desired concentration is higher than both ingredients"
+        },
+        {
+          "question": "What is the basic requirement for using the Pearson Square method with two ingredients?",
+          "choices": [
+            "The desired nutrient concentration must lie between the nutrient concentrations of the two ingredients",
+            "Both ingredients must have identical nutrient concentrations",
+            "Both ingredients must contain zero crude protein",
+            "The desired concentration must always exceed both ingredients"
+          ],
+          "answer": "The desired nutrient concentration must lie between the nutrient concentrations of the two ingredients"
+        },
+        {
+          "question": "What is the principal limitation of the Pearson Square method?",
+          "choices": [
+            "It is primarily designed for balancing one nutrient using two ingredients",
+            "It cannot calculate ingredient proportions",
+            "It can only be used for determining moisture",
+            "It requires laboratory analysis of every animal"
+          ],
+          "answer": "It is primarily designed for balancing one nutrient using two ingredients"
+        },
+        {
+          "question": "Which feed formulation method is most appropriate when several ingredients and multiple nutrient constraints must be considered simultaneously?",
+          "choices": [
+            "Linear programming",
+            "Pearson Square only",
+            "Simple averaging",
+            "Random ingredient selection"
+          ],
+          "answer": "Linear programming"
+        },
+        {
+          "question": "What is the main objective of least-cost feed formulation?",
+          "choices": [
+            "To meet specified nutrient requirements at the lowest possible cost",
+            "To maximize feed cost regardless of nutrient composition",
+            "To use only imported feed ingredients",
+            "To minimize crude protein regardless of animal requirements"
+          ],
+          "answer": "To meet specified nutrient requirements at the lowest possible cost"
+        },
+        {
+          "question": "Which of the following is an important consideration in least-cost ration formulation?",
+          "choices": [
+            "Ingredient prices, nutrient composition, availability, and nutrient constraints",
+            "Ingredient color and packaging design",
+            "Feed container size only",
+            "Distance between farm buildings only"
+          ],
+          "answer": "Ingredient prices, nutrient composition, availability, and nutrient constraints"
+        },
+        {
+          "question": "What does the term nutrient constraint mean in feed formulation?",
+          "choices": [
+            "A minimum or maximum nutrient level that must be satisfied in the ration",
+            "The total number of animals in a farm",
+            "The market price of finished livestock products",
+            "The amount of feed spilled during mixing"
+          ],
+          "answer": "A minimum or maximum nutrient level that must be satisfied in the ration"
+        },
+        {
+          "question": "Why should feed ingredients be analyzed before formulating a commercial ration?",
+          "choices": [
+            "To obtain reliable nutrient composition values for accurate formulation",
+            "To determine their color and physical appearance only",
+            "To eliminate the need for feed storage",
+            "To increase their market value automatically"
+          ],
+          "answer": "To obtain reliable nutrient composition values for accurate formulation"
+        },
+        {
+          "question": "What is the main purpose of using a feed formulation table?",
+          "choices": [
+            "To organize ingredient inclusion rates and nutrient contributions in a ration",
+            "To record only the body weight of animals",
+            "To determine the selling price of livestock",
+            "To calculate the number of farm workers required"
+          ],
+          "answer": "To organize ingredient inclusion rates and nutrient contributions in a ration"
+        },
+        {
+          "question": "A ration contains 60 kg of corn and 40 kg of soybean meal. What is the percentage of corn in the mixture?",
+          "choices": [
+            "60%",
+            "40%",
+            "50%",
+            "70%"
+          ],
+          "answer": "60%"
+        },
+        {
+          "question": "A feed mixture contains 25 kg of soybean meal in a total batch of 100 kg. What is the percentage inclusion of soybean meal?",
+          "choices": [
+            "25%",
+            "20%",
+            "30%",
+            "40%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "A 500-kg feed batch contains 150 kg of rice bran. What is the percentage inclusion of rice bran?",
+          "choices": [
+            "30%",
+            "15%",
+            "25%",
+            "35%"
+          ],
+          "answer": "30%"
+        },
+        {
+          "question": "A poultry ration contains 5% premix in a 100-kg batch. How many kilograms of premix are required?",
+          "choices": [
+            "5 kg",
+            "2 kg",
+            "10 kg",
+            "15 kg"
+          ],
+          "answer": "5 kg"
+        },
+        {
+          "question": "If a feed formulation calls for 2% limestone in a 250-kg batch, how many kilograms of limestone are needed?",
+          "choices": [
+            "5 kg",
+            "2.5 kg",
+            "10 kg",
+            "20 kg"
+          ],
+          "answer": "5 kg"
+        },
+        {
+          "question": "Which of the following is the correct procedure when preparing a livestock ration?",
+          "choices": [
+            "Weigh ingredients accurately, mix them uniformly, and verify the final batch weight",
+            "Estimate all ingredient quantities by visual inspection",
+            "Mix only the largest ingredients and omit supplements",
+            "Add all ingredients without checking their proportions"
+          ],
+          "answer": "Weigh ingredients accurately, mix them uniformly, and verify the final batch weight"
+        },
+        {
+          "question": "Why should micro-ingredients such as vitamin and mineral premixes be mixed through a carrier ingredient before incorporation into a large batch?",
+          "choices": [
+            "To improve uniform distribution throughout the feed",
+            "To increase their moisture content",
+            "To reduce the nutritional value of the ration",
+            "To prevent all nutrients from being absorbed"
+          ],
+          "answer": "To improve uniform distribution throughout the feed"
+        },
+        {
+          "question": "What is the purpose of a feed mixer?",
+          "choices": [
+            "To distribute feed ingredients uniformly throughout the ration",
+            "To separate all nutrients from the feed",
+            "To increase feed moisture indefinitely",
+            "To remove all crude protein"
+          ],
+          "answer": "To distribute feed ingredients uniformly throughout the ration"
+        },
+        {
+          "question": "Which mixing sequence is generally appropriate for small quantities of micro-ingredients?",
+          "choices": [
+            "Premix them with a small quantity of a suitable carrier before adding to the main batch",
+            "Add them directly to one corner of the finished ration",
+            "Mix them only after the animals have consumed the feed",
+            "Dissolve all ingredients in oil regardless of solubility"
+          ],
+          "answer": "Premix them with a small quantity of a suitable carrier before adding to the main batch"
+        },
+        {
+          "question": "What is the consequence of poor feed mixing?",
+          "choices": [
+            "Uneven nutrient distribution and inconsistent nutrient intake",
+            "Improved nutrient uniformity",
+            "Increased accuracy of nutrient supply",
+            "Complete elimination of feed wastage"
+          ],
+          "answer": "Uneven nutrient distribution and inconsistent nutrient intake"
+        },
+        {
+          "question": "Which of the following is a common ingredient used as the major energy source in Philippine broiler feeds?",
+          "choices": [
+            "Yellow corn",
+            "Rice straw",
+            "Limestone",
+            "Fish meal"
+          ],
+          "answer": "Yellow corn"
+        },
+        {
+          "question": "Which ingredient is commonly used as a major plant protein source in commercial swine and poultry rations?",
+          "choices": [
+            "Soybean meal",
+            "Cassava chips",
+            "Molasses",
+            "Rice hulls"
+          ],
+          "answer": "Soybean meal"
+        },
+        {
+          "question": "Which nutrient is particularly important in starter feeds for broiler chicks?",
+          "choices": [
+            "Adequate digestible protein and essential amino acids",
+            "Excessively high crude fiber",
+            "Very low energy concentration",
+            "High lignin concentration"
+          ],
+          "answer": "Adequate digestible protein and essential amino acids"
+        },
+        {
+          "question": "Why are broiler finisher feeds generally different from starter feeds?",
+          "choices": [
+            "Nutrient concentrations are adjusted to meet the requirements of older and heavier birds",
+            "Finisher feeds contain no protein",
+            "Finisher feeds are formulated exclusively from roughages",
+            "Older birds no longer require energy"
+          ],
+          "answer": "Nutrient concentrations are adjusted to meet the requirements of older and heavier birds"
+        },
+        {
+          "question": "What is the primary purpose of using a pre-starter ration in young piglets?",
+          "choices": [
+            "To support early growth and adaptation to solid feed after weaning",
+            "To promote excessive fat deposition",
+            "To replace drinking water",
+            "To increase dietary fiber beyond the animal's digestive capacity"
+          ],
+          "answer": "To support early growth and adaptation to solid feed after weaning"
+        },
+        {
+          "question": "Which nutrient is particularly important in pig starter diets to support lean tissue growth?",
+          "choices": [
+            "Lysine",
+            "Lignin",
+            "Silica",
+            "Cellulose"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "Which amino acid is commonly supplemented in corn-soybean meal diets for growing pigs?",
+          "choices": [
+            "Lysine",
+            "Alanine",
+            "Aspartic acid",
+            "Glutamic acid"
+          ],
+          "answer": "Lysine"
+        },
+        {
+          "question": "What is the main purpose of providing adequate dietary calcium and available phosphorus to growing pigs?",
+          "choices": [
+            "To support normal skeletal development",
+            "To increase dietary moisture",
+            "To replace carbohydrates",
+            "To reduce muscle development"
+          ],
+          "answer": "To support normal skeletal development"
+        },
+        {
+          "question": "Why is dietary fiber important in the ration of gestating sows?",
+          "choices": [
+            "It can promote satiety and support normal digestive function",
+            "It provides all essential amino acids",
+            "It completely replaces energy requirements",
+            "It prevents the need for drinking water"
+          ],
+          "answer": "It can promote satiety and support normal digestive function"
+        },
+        {
+          "question": "Which nutrient requirement is generally increased during lactation in sows?",
+          "choices": [
+            "Energy, amino acids, and water",
+            "Lignin only",
+            "Ash only",
+            "Silica only"
+          ],
+          "answer": "Energy, amino acids, and water"
+        },
+        {
+          "question": "Which of the following is the principal consideration in formulating a ration for lactating dairy cows?",
+          "choices": [
+            "Meeting energy, protein, fiber, mineral, and water requirements for milk production",
+            "Providing only high-energy grain",
+            "Eliminating forage from the ration",
+            "Supplying only crude fiber"
+          ],
+          "answer": "Meeting energy, protein, fiber, mineral, and water requirements for milk production"
+        },
+        {
+          "question": "Why should adequate effective fiber be included in dairy cattle rations?",
+          "choices": [
+            "To stimulate chewing and saliva production and maintain rumen function",
+            "To eliminate rumen microorganisms",
+            "To prevent rumination",
+            "To replace all dietary minerals"
+          ],
+          "answer": "To stimulate chewing and saliva production and maintain rumen function"
+        },
+        {
+          "question": "What is the principal risk of feeding excessive amounts of rapidly fermentable concentrate to cattle without proper adaptation?",
+          "choices": [
+            "Rumen acidosis",
+            "Rickets",
+            "Goiter",
+            "White muscle disease"
+          ],
+          "answer": "Rumen acidosis"
+        },
+        {
+          "question": "What is the recommended general practice when increasing the concentrate level in a ruminant ration?",
+          "choices": [
+            "Introduce the concentrate gradually to allow rumen adaptation",
+            "Increase the concentrate abruptly in one feeding",
+            "Remove all forage immediately",
+            "Withhold drinking water during adaptation"
+          ],
+          "answer": "Introduce the concentrate gradually to allow rumen adaptation"
+        },
+        {
+          "question": "Which forage is commonly used as a basal roughage in Philippine dairy cattle and carabao feeding?",
+          "choices": [
+            "Napier grass",
+            "Fish meal",
+            "Soybean oil",
+            "Corn gluten meal"
+          ],
+          "answer": "Napier grass"
+        },
+        {
+          "question": "Which practice can improve the nutritional quality of a ration based on low-quality rice straw?",
+          "choices": [
+            "Supplementation with appropriate protein and energy sources",
+            "Increasing the rice straw proportion without supplementation",
+            "Adding sand to the ration",
+            "Withholding mineral supplements"
+          ],
+          "answer": "Supplementation with appropriate protein and energy sources"
+        },
+        {
+          "question": "Which feeding system is commonly used in smallholder goat production in the Philippines?",
+          "choices": [
+            "Cut-and-carry feeding using grasses and browse legumes",
+            "Exclusive feeding of fish meal",
+            "Exclusive feeding of polished rice",
+            "Feeding only commercial broiler mash"
+          ],
+          "answer": "Cut-and-carry feeding using grasses and browse legumes"
+        },
+        {
+          "question": "Which nutrient is particularly important for fetal development in pregnant goats?",
+          "choices": [
+            "Adequate energy, protein, minerals, and vitamins",
+            "Excessive lignin",
+            "Silica only",
+            "Crude fiber only"
+          ],
+          "answer": "Adequate energy, protein, minerals, and vitamins"
+        },
+        {
+          "question": "Why is mineral supplementation important in grazing livestock?",
+          "choices": [
+            "Forage mineral content may not adequately meet the animals' requirements",
+            "Grazing animals do not need minerals",
+            "Minerals are used exclusively for feed preservation",
+            "Mineral supplementation eliminates the need for forage"
+          ],
+          "answer": "Forage mineral content may not adequately meet the animals' requirements"
+        },
+        {
+          "question": "Which mineral is particularly important in layer diets for proper eggshell formation?",
+          "choices": [
+            "Calcium",
+            "Iron",
+            "Iodine",
+            "Copper"
+          ],
+          "answer": "Calcium"
+        },
+        {
+          "question": "Which of the following is a common method of providing calcium to laying hens?",
+          "choices": [
+            "Including limestone or oyster shell in the ration",
+            "Adding rice hulls",
+            "Adding cassava chips",
+            "Adding vegetable oil"
+          ],
+          "answer": "Including limestone or oyster shell in the ration"
+        },
+        {
+          "question": "What is the main function of salt in a livestock ration?",
+          "choices": [
+            "To provide sodium and chloride",
+            "To provide essential amino acids",
+            "To provide crude fat",
+            "To provide starch"
+          ],
+          "answer": "To provide sodium and chloride"
+        },
+        {
+          "question": "Why must vitamin and mineral premixes be included at appropriate levels?",
+          "choices": [
+            "To prevent deficiencies and avoid excessive nutrient supplementation",
+            "To increase feed bulk only",
+            "To eliminate the need for energy ingredients",
+            "To replace all protein sources"
+          ],
+          "answer": "To prevent deficiencies and avoid excessive nutrient supplementation"
+        },
+        {
+          "question": "Which of the following best describes feed conversion ratio?",
+          "choices": [
+            "Amount of feed consumed divided by body weight gain",
+            "Body weight gain divided by feed consumed",
+            "Total body weight divided by age",
+            "Feed cost divided by selling price"
+          ],
+          "answer": "Amount of feed consumed divided by body weight gain"
+        },
+        {
+          "question": "A pig consumes 300 kg of feed and gains 100 kg of body weight. What is its feed conversion ratio?",
+          "choices": [
+            "3.0",
+            "2.0",
+            "4.0",
+            "5.0"
+          ],
+          "answer": "3.0"
+        },
+        {
+          "question": "A broiler flock consumes 180 kg of feed and gains 90 kg of body weight. What is the feed conversion ratio?",
+          "choices": [
+            "2.0",
+            "1.5",
+            "2.5",
+            "3.0"
+          ],
+          "answer": "2.0"
+        },
+        {
+          "question": "Which feed conversion ratio indicates better feed efficiency, assuming comparable animals and production conditions?",
+          "choices": [
+            "1.8",
+            "2.5",
+            "3.2",
+            "4.0"
+          ],
+          "answer": "1.8"
+        },
+        {
+          "question": "A pig consumes 4 kg of feed daily and gains 1 kg of body weight daily. What is its daily feed conversion ratio?",
+          "choices": [
+            "4.0",
+            "1.0",
+            "2.0",
+            "5.0"
+          ],
+          "answer": "4.0"
+        },
+        {
+          "question": "What is the primary objective of improving feed conversion efficiency?",
+          "choices": [
+            "To produce more animal product per unit of feed consumed",
+            "To increase feed wastage",
+            "To increase nutrient excretion",
+            "To reduce animal growth"
+          ],
+          "answer": "To produce more animal product per unit of feed consumed"
+        },
+        {
+          "question": "Which of the following is a major cause of poor feed efficiency in livestock?",
+          "choices": [
+            "Poor feed quality, disease, and improper feeding management",
+            "Proper nutrient balance",
+            "Good health management",
+            "Appropriate environmental conditions"
+          ],
+          "answer": "Poor feed quality, disease, and improper feeding management"
+        },
+        {
+          "question": "A feed ingredient costs PHP 20 per kilogram. How much will 50 kg of the ingredient cost?",
+          "choices": [
+            "PHP 1,000",
+            "PHP 500",
+            "PHP 750",
+            "PHP 1,500"
+          ],
+          "answer": "PHP 1,000"
+        },
+        {
+          "question": "A 100-kg ration consists of 60 kg corn costing PHP 18/kg and 40 kg soybean meal costing PHP 35/kg. What is the total cost of the ration?",
+          "choices": [
+            "PHP 2,480",
+            "PHP 2,200",
+            "PHP 2,800",
+            "PHP 3,000"
+          ],
+          "answer": "PHP 2,480"
+        },
+        {
+          "question": "Based on Question 82, what is the cost per kilogram of the complete ration?",
+          "choices": [
+            "PHP 24.80",
+            "PHP 20.00",
+            "PHP 28.00",
+            "PHP 30.00"
+          ],
+          "answer": "PHP 24.80"
+        },
+        {
+          "question": "A 100-kg feed batch costs PHP 2,500 to prepare. What is the cost per kilogram?",
+          "choices": [
+            "PHP 25.00",
+            "PHP 20.00",
+            "PHP 30.00",
+            "PHP 35.00"
+          ],
+          "answer": "PHP 25.00"
+        },
+        {
+          "question": "Which formulation strategy can reduce feed costs without compromising animal performance?",
+          "choices": [
+            "Using locally available ingredients that meet nutrient requirements",
+            "Removing all protein sources",
+            "Using ingredients without considering nutrient composition",
+            "Replacing all concentrates with rice hulls"
+          ],
+          "answer": "Using locally available ingredients that meet nutrient requirements"
+        },
+        {
+          "question": "Why should feed ingredients be purchased and stored properly?",
+          "choices": [
+            "To maintain nutrient quality and prevent contamination and spoilage",
+            "To increase moisture and mold growth",
+            "To encourage insect infestation",
+            "To reduce the nutritional value intentionally"
+          ],
+          "answer": "To maintain nutrient quality and prevent contamination and spoilage"
+        },
+        {
+          "question": "Which condition is most favorable for safe storage of commercial livestock feeds?",
+          "choices": [
+            "A cool, dry, clean, and well-ventilated storage area",
+            "A warm and humid storage area",
+            "An area exposed to rainwater",
+            "A location with frequent flooding"
+          ],
+          "answer": "A cool, dry, clean, and well-ventilated storage area"
+        },
+        {
+          "question": "What is a major concern when formulating feeds using mold-contaminated corn?",
+          "choices": [
+            "Possible mycotoxin contamination, particularly aflatoxins",
+            "Increased availability of all essential amino acids",
+            "Complete elimination of harmful microorganisms",
+            "Increased calcium concentration"
+          ],
+          "answer": "Possible mycotoxin contamination, particularly aflatoxins"
+        },
+        {
+          "question": "Which mycotoxin is commonly associated with Aspergillus flavus contamination of corn?",
+          "choices": [
+            "Aflatoxin",
+            "Ochratoxin",
+            "Zearalenone",
+            "Fumonisin"
+          ],
+          "answer": "Aflatoxin"
+        },
+        {
+          "question": "What is the primary purpose of using a feed analysis laboratory in commercial ration formulation?",
+          "choices": [
+            "To determine the actual nutrient composition of feed ingredients",
+            "To determine the genetic purity of livestock",
+            "To measure the selling price of meat",
+            "To identify the breed of the animal"
+          ],
+          "answer": "To determine the actual nutrient composition of feed ingredients"
+        },
+        {
+          "question": "Which of the following is the correct procedure for converting an as-fed nutrient value into a dry matter basis?",
+          "choices": [
+            "Divide the as-fed nutrient percentage by the dry matter fraction and multiply by 100 if needed",
+            "Multiply the nutrient percentage by the moisture percentage",
+            "Subtract the nutrient percentage from the moisture percentage",
+            "Divide the moisture percentage by the nutrient percentage"
+          ],
+          "answer": "Divide the as-fed nutrient percentage by the dry matter fraction and multiply by 100 if needed"
+        },
+        {
+          "question": "A feed contains 18% crude protein and 90% dry matter on an as-fed basis. What is its crude protein content on a dry matter basis?",
+          "choices": [
+            "20%",
+            "16.2%",
+            "18%",
+            "22%"
+          ],
+          "answer": "20%"
+        },
+        {
+          "question": "A 100-kg feed mixture contains 20 kg of an ingredient with 30% crude protein. How many kilograms of crude protein are supplied by this ingredient?",
+          "choices": [
+            "6 kg",
+            "3 kg",
+            "20 kg",
+            "30 kg"
+          ],
+          "answer": "6 kg"
+        },
+        {
+          "question": "A 200-kg feed batch contains 10% soybean meal. How many kilograms of soybean meal are included?",
+          "choices": [
+            "20 kg",
+            "10 kg",
+            "30 kg",
+            "40 kg"
+          ],
+          "answer": "20 kg"
+        },
+        {
+          "question": "A 100-kg ration contains 15 kg of soybean meal with 44% crude protein. How much crude protein is contributed by soybean meal?",
+          "choices": [
+            "6.6 kg",
+            "4.4 kg",
+            "15 kg",
+            "44 kg"
+          ],
+          "answer": "6.6 kg"
+        },
+        {
+          "question": "A 100-kg ration contains 50 kg of corn with 8% crude protein and 50 kg of soybean meal with 44% crude protein. What is the crude protein content of the final mixture?",
+          "choices": [
+            "26%",
+            "20%",
+            "22%",
+            "30%"
+          ],
+          "answer": "26%"
+        },
+        {
+          "question": "A farmer wants to prepare 500 kg of a ration containing 16% crude protein. What is the total amount of crude protein required in the ration?",
+          "choices": [
+            "80 kg",
+            "40 kg",
+            "60 kg",
+            "100 kg"
+          ],
+          "answer": "80 kg"
+        },
+        {
+          "question": "A 100-kg ration contains 12% moisture. How many kilograms of dry matter does it contain?",
+          "choices": [
+            "88 kg",
+            "12 kg",
+            "78 kg",
+            "100 kg"
+          ],
+          "answer": "88 kg"
+        },
+        {
+          "question": "Which of the following best describes the importance of ration balancing in intensive livestock production?",
+          "choices": [
+            "It improves productivity, supports animal health, and helps minimize unnecessary feed costs",
+            "It increases feed wastage and nutrient deficiencies",
+            "It eliminates the need for proper housing and sanitation",
+            "It ensures that all animals receive identical rations regardless of requirements"
+          ],
+          "answer": "It improves productivity, supports animal health, and helps minimize unnecessary feed costs"
+        },
+        {
+          "question": "What is the most appropriate overall principle when formulating feeds for Philippine livestock and poultry farms?",
+          "choices": [
+            "Formulate species-specific, nutritionally balanced, safe, and economical rations using suitable locally available ingredients",
+            "Use imported ingredients exclusively regardless of cost",
+            "Formulate diets based solely on crude protein",
+            "Feed all livestock using the same ration throughout their lives"
+          ],
+          "answer": "Formulate species-specific, nutritionally balanced, safe, and economical rations using suitable locally available ingredients"
+        }
+      ]
+    }
+  ]
+}

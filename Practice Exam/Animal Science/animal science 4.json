@@ -1,0 +1,2028 @@
+{
+  "id": "animal-science-4",
+  "title": "Animal Science PRC Board Exam Reviewer",
+  "tag": "Slaughtering, Processing, and Marketing",
+  "description": "This examination covers the principles and practices involved in the slaughtering, processing, handling, preservation, and marketing of livestock and their products, with emphasis on important concepts in Animal Science commonly relevant to the Philippine Agriculture Licensure Examination (AgLE). It includes slaughtering procedures, humane slaughtering practices, carcass dressing, meat fabrication, meat cutting, and carcass classification. It also examines the characteristics, chemical composition, nutritional value, and quality evaluation of meat, milk, and eggs, including common tests used to determine their freshness, composition, and suitability for human consumption. Furthermore, the examination focuses on the proper handling and processing of animal products, including meat preservation, milk pasteurization and processing, egg handling and storage, food deterioration, food safety, sanitation, and hygienic practices. Lastly, it covers the marketing of live animals and livestock products, including marketing channels, intermediaries, supply and demand, pricing, marketing margins, producer's share, market strategies, value addition, and the efficiency of livestock marketing systems. The questions are designed to assess fundamental knowledge, practical applications, problem-solving abilities, and understanding of relevant principles and practices in the Philippine livestock and poultry industries.",
+  "sections": [
+    {
+      "title": "Part 1. Meat Fabrication and Classification",
+      "questions": [
+        {
+          "question": "What is the primary purpose of stunning an animal before slaughter?",
+          "choices": [
+            "To render the animal unconscious and minimize pain and distress",
+            "To improve the color of the meat",
+            "To increase the carcass weight",
+            "To accelerate rigor mortis"
+          ],
+          "answer": "To render the animal unconscious and minimize pain and distress"
+        },
+        {
+          "question": "Which of the following is the correct sequence of operations in conventional livestock slaughter?",
+          "choices": [
+            "Stunning, bleeding, dressing, evisceration, splitting, and inspection",
+            "Bleeding, evisceration, stunning, dressing, and inspection",
+            "Dressing, stunning, bleeding, splitting, and evisceration",
+            "Evisceration, bleeding, dressing, stunning, and inspection"
+          ],
+          "answer": "Stunning, bleeding, dressing, evisceration, splitting, and inspection"
+        },
+        {
+          "question": "What is the main purpose of bleeding during slaughter?",
+          "choices": [
+            "To remove as much blood as possible from the carcass",
+            "To increase the fat content of the carcass",
+            "To improve the tenderness of the meat immediately",
+            "To increase the moisture content of the carcass"
+          ],
+          "answer": "To remove as much blood as possible from the carcass"
+        },
+        {
+          "question": "Which blood vessel is commonly severed during the bleeding of slaughtered livestock?",
+          "choices": [
+            "Carotid arteries and jugular veins",
+            "Pulmonary arteries only",
+            "Renal arteries and veins",
+            "Coronary arteries only"
+          ],
+          "answer": "Carotid arteries and jugular veins"
+        },
+        {
+          "question": "What is the primary purpose of scalding in pig slaughter?",
+          "choices": [
+            "To loosen the hair for easier removal",
+            "To remove the internal organs",
+            "To improve the marbling of the meat",
+            "To remove excess fat from the carcass"
+          ],
+          "answer": "To loosen the hair for easier removal"
+        },
+        {
+          "question": "What is the approximate scalding temperature commonly used in conventional pig processing?",
+          "choices": [
+            "60–65°C",
+            "20–25°C",
+            "35–40°C",
+            "90–100°C"
+          ],
+          "answer": "60–65°C"
+        },
+        {
+          "question": "Which operation involves removing the hide from the carcass of cattle?",
+          "choices": [
+            "Skinning",
+            "Scalding",
+            "Singeing",
+            "Splitting"
+          ],
+          "answer": "Skinning"
+        },
+        {
+          "question": "What is the primary objective of evisceration during slaughter?",
+          "choices": [
+            "To remove the internal organs from the carcass",
+            "To remove the animal's hair",
+            "To divide the carcass into retail cuts",
+            "To remove the head and feet only"
+          ],
+          "answer": "To remove the internal organs from the carcass"
+        },
+        {
+          "question": "Why should the gastrointestinal tract be handled carefully during evisceration?",
+          "choices": [
+            "To prevent contamination of the carcass by intestinal contents",
+            "To increase the carcass temperature",
+            "To improve the color of the fat",
+            "To prevent the formation of marbling"
+          ],
+          "answer": "To prevent contamination of the carcass by intestinal contents"
+        },
+        {
+          "question": "Which government agency in the Philippines is primarily responsible for meat inspection and meat establishment regulation?",
+          "choices": [
+            "National Meat Inspection Service (NMIS)",
+            "Bureau of Animal Industry (BAI)",
+            "Philippine Carabao Center (PCC)",
+            "Bureau of Plant Industry (BPI)"
+          ],
+          "answer": "National Meat Inspection Service (NMIS)"
+        },
+        {
+          "question": "What is the primary purpose of ante-mortem inspection?",
+          "choices": [
+            "To determine the health condition and fitness of animals for slaughter before slaughtering",
+            "To determine the retail value of meat",
+            "To classify the carcass according to fat content",
+            "To determine the tenderness of cooked meat"
+          ],
+          "answer": "To determine the health condition and fitness of animals for slaughter before slaughtering"
+        },
+        {
+          "question": "When should post-mortem inspection be conducted?",
+          "choices": [
+            "After slaughter and dressing of the carcass",
+            "Before animals are transported to the slaughterhouse",
+            "Before stunning",
+            "During animal feeding"
+          ],
+          "answer": "After slaughter and dressing of the carcass"
+        },
+        {
+          "question": "What is the primary purpose of post-mortem meat inspection?",
+          "choices": [
+            "To detect abnormalities, diseases, and conditions that may affect meat safety",
+            "To determine the animal's breeding performance",
+            "To estimate the animal's daily feed consumption",
+            "To determine the animal's reproductive status"
+          ],
+          "answer": "To detect abnormalities, diseases, and conditions that may affect meat safety"
+        },
+        {
+          "question": "Which condition may result in the condemnation of an entire carcass during meat inspection?",
+          "choices": [
+            "Generalized septicemia",
+            "Slight variation in carcass color",
+            "Normal fat deposition",
+            "Minor differences in carcass shape"
+          ],
+          "answer": "Generalized septicemia"
+        },
+        {
+          "question": "What is the primary purpose of carcass dressing?",
+          "choices": [
+            "To remove inedible and unwanted parts and prepare the carcass for further processing",
+            "To increase the animal's live weight",
+            "To increase the animal's blood volume",
+            "To improve the animal's reproductive performance"
+          ],
+          "answer": "To remove inedible and unwanted parts and prepare the carcass for further processing"
+        },
+        {
+          "question": "Which of the following is commonly removed during cattle carcass dressing?",
+          "choices": [
+            "Hide",
+            "Longissimus dorsi muscle",
+            "Tenderloin muscle",
+            "Rib-eye muscle"
+          ],
+          "answer": "Hide"
+        },
+        {
+          "question": "What is the term used for dividing a dressed carcass into two approximately equal longitudinal portions?",
+          "choices": [
+            "Carcass splitting",
+            "Deboning",
+            "Trimming",
+            "Chilling"
+          ],
+          "answer": "Carcass splitting"
+        },
+        {
+          "question": "What is the main purpose of chilling a freshly slaughtered carcass?",
+          "choices": [
+            "To slow microbial growth and reduce the rate of spoilage",
+            "To increase bacterial multiplication",
+            "To increase the moisture content of the meat",
+            "To accelerate fat oxidation"
+          ],
+          "answer": "To slow microbial growth and reduce the rate of spoilage"
+        },
+        {
+          "question": "What is the recommended chilling temperature range commonly maintained for fresh meat?",
+          "choices": [
+            "Approximately 0–4°C",
+            "10–15°C",
+            "20–25°C",
+            "35–40°C"
+          ],
+          "answer": "Approximately 0–4°C"
+        },
+        {
+          "question": "What is the term for the stiffening of muscles following slaughter?",
+          "choices": [
+            "Rigor mortis",
+            "Glycolysis",
+            "Marbling",
+            "Proteolysis"
+          ],
+          "answer": "Rigor mortis"
+        },
+        {
+          "question": "Which substance is primarily responsible for providing energy for muscle contraction before slaughter?",
+          "choices": [
+            "Adenosine triphosphate (ATP)",
+            "Collagen",
+            "Myoglobin",
+            "Keratin"
+          ],
+          "answer": "Adenosine triphosphate (ATP)"
+        },
+        {
+          "question": "What causes rigor mortis to develop after slaughter?",
+          "choices": [
+            "Depletion of ATP, resulting in the formation of persistent actin-myosin bonds",
+            "Increased blood circulation in the muscles",
+            "Increased oxygen supply to the muscles",
+            "Continuous production of ATP after death"
+          ],
+          "answer": "Depletion of ATP, resulting in the formation of persistent actin-myosin bonds"
+        },
+        {
+          "question": "What is the major biochemical process responsible for the post-mortem decline in muscle pH?",
+          "choices": [
+            "Anaerobic glycolysis and accumulation of lactic acid",
+            "Aerobic respiration and accumulation of oxygen",
+            "Protein synthesis and fat deposition",
+            "Lipid digestion and absorption"
+          ],
+          "answer": "Anaerobic glycolysis and accumulation of lactic acid"
+        },
+        {
+          "question": "What is the approximate ultimate pH of normal beef after post-mortem glycolysis?",
+          "choices": [
+            "5.4–5.8",
+            "3.0–3.5",
+            "6.8–7.2",
+            "8.0–8.5"
+          ],
+          "answer": "5.4–5.8"
+        },
+        {
+          "question": "Which condition in beef is characterized by dark color, firm texture, and a relatively high ultimate pH?",
+          "choices": [
+            "Dark, Firm, and Dry (DFD)",
+            "Pale, Soft, and Exudative (PSE)",
+            "Rigor mortis",
+            "Cold shortening"
+          ],
+          "answer": "Dark, Firm, and Dry (DFD)"
+        },
+        {
+          "question": "Which condition is commonly associated with Pale, Soft, and Exudative (PSE) pork?",
+          "choices": [
+            "Rapid post-mortem pH decline while the carcass is still warm",
+            "Extremely slow post-mortem pH decline",
+            "Excessive intramuscular fat deposition",
+            "Abnormally high ultimate pH"
+          ],
+          "answer": "Rapid post-mortem pH decline while the carcass is still warm"
+        },
+        {
+          "question": "Which muscle is commonly used as an indicator of carcass muscling and meat quality in beef?",
+          "choices": [
+            "Longissimus dorsi",
+            "Masseter",
+            "Diaphragm",
+            "Sternocephalicus"
+          ],
+          "answer": "Longissimus dorsi"
+        },
+        {
+          "question": "What is the term for the process of removing bones from a carcass?",
+          "choices": [
+            "Deboning",
+            "Dressing",
+            "Scalding",
+            "Evisceration"
+          ],
+          "answer": "Deboning"
+        },
+        {
+          "question": "What does meat fabrication refer to?",
+          "choices": [
+            "Breaking down carcasses into wholesale and retail cuts",
+            "Breeding animals for improved meat production",
+            "Feeding livestock before slaughter",
+            "Inspecting animals before slaughter"
+          ],
+          "answer": "Breaking down carcasses into wholesale and retail cuts"
+        },
+        {
+          "question": "Which of the following is considered a high-value beef cut?",
+          "choices": [
+            "Tenderloin",
+            "Shank",
+            "Neck",
+            "Brisket"
+          ],
+          "answer": "Tenderloin"
+        },
+        {
+          "question": "Which beef cut is obtained from the hindquarter and is commonly associated with the round?",
+          "choices": [
+            "Top round",
+            "Chuck",
+            "Brisket",
+            "Short plate"
+          ],
+          "answer": "Top round"
+        },
+        {
+          "question": "Which primal cut of beef is obtained from the shoulder region?",
+          "choices": [
+            "Chuck",
+            "Loin",
+            "Round",
+            "Flank"
+          ],
+          "answer": "Chuck"
+        },
+        {
+          "question": "Which beef cut is obtained from the dorsal region of the carcass and includes the rib section?",
+          "choices": [
+            "Rib",
+            "Shank",
+            "Brisket",
+            "Flank"
+          ],
+          "answer": "Rib"
+        },
+        {
+          "question": "Which muscle is commonly associated with the tenderloin or filet mignon cut?",
+          "choices": [
+            "Psoas major",
+            "Gastrocnemius",
+            "Biceps femoris",
+            "Triceps brachii"
+          ],
+          "answer": "Psoas major"
+        },
+        {
+          "question": "Which of the following beef cuts is obtained from the lower chest region?",
+          "choices": [
+            "Brisket",
+            "Tenderloin",
+            "Strip loin",
+            "Top round"
+          ],
+          "answer": "Brisket"
+        },
+        {
+          "question": "Which pork cut is obtained from the shoulder region?",
+          "choices": [
+            "Boston butt",
+            "Pork loin",
+            "Pork belly",
+            "Ham"
+          ],
+          "answer": "Boston butt"
+        },
+        {
+          "question": "Which part of the pig is commonly processed into ham?",
+          "choices": [
+            "Hind leg",
+            "Foreleg",
+            "Belly",
+            "Neck"
+          ],
+          "answer": "Hind leg"
+        },
+        {
+          "question": "Which pork cut is the primary source of bacon?",
+          "choices": [
+            "Pork belly",
+            "Pork tenderloin",
+            "Pork shoulder",
+            "Pork hock"
+          ],
+          "answer": "Pork belly"
+        },
+        {
+          "question": "Which term refers to the visible fat deposited between muscle fibers?",
+          "choices": [
+            "Marbling",
+            "Backfat",
+            "Seam fat",
+            "Subcutaneous fat"
+          ],
+          "answer": "Marbling"
+        },
+        {
+          "question": "What is the primary function of connective tissue in meat?",
+          "choices": [
+            "To bind and support muscle fibers and other structural components",
+            "To transport oxygen through the bloodstream",
+            "To produce milk in mammary glands",
+            "To store glycogen in the liver"
+          ],
+          "answer": "To bind and support muscle fibers and other structural components"
+        },
+        {
+          "question": "Which connective tissue protein is primarily responsible for the toughness of meat?",
+          "choices": [
+            "Collagen",
+            "Myosin",
+            "Actin",
+            "Myoglobin"
+          ],
+          "answer": "Collagen"
+        },
+        {
+          "question": "Which of the following factors generally improves meat tenderness?",
+          "choices": [
+            "Proper aging or post-mortem conditioning",
+            "Increased connective tissue cross-linking",
+            "Excessive carcass chilling immediately after slaughter",
+            "Increased collagen insolubility"
+          ],
+          "answer": "Proper aging or post-mortem conditioning"
+        },
+        {
+          "question": "What is the primary purpose of electrical stimulation of carcasses?",
+          "choices": [
+            "To accelerate post-mortem glycolysis and help reduce the risk of cold shortening",
+            "To increase the live weight of the animal",
+            "To prevent blood removal during slaughter",
+            "To increase the fat content of the meat"
+          ],
+          "answer": "To accelerate post-mortem glycolysis and help reduce the risk of cold shortening"
+        },
+        {
+          "question": "What is cold shortening in meat?",
+          "choices": [
+            "Excessive contraction of muscles when chilled too rapidly before rigor mortis is completed",
+            "Excessive fat deposition caused by cold weather",
+            "Loss of moisture during cooking",
+            "Breakdown of connective tissue during aging"
+          ],
+          "answer": "Excessive contraction of muscles when chilled too rapidly before rigor mortis is completed"
+        },
+        {
+          "question": "What is the main purpose of carcass grading?",
+          "choices": [
+            "To assess carcass quality and classify it according to established standards",
+            "To determine the animal's daily feed intake",
+            "To measure the animal's reproductive efficiency",
+            "To identify the animal's breed only"
+          ],
+          "answer": "To assess carcass quality and classify it according to established standards"
+        },
+        {
+          "question": "Which factor is commonly considered in evaluating beef carcass quality?",
+          "choices": [
+            "Marbling",
+            "Ear length",
+            "Horn size",
+            "Tail length"
+          ],
+          "answer": "Marbling"
+        },
+        {
+          "question": "What is dressing percentage?",
+          "choices": [
+            "The ratio of dressed carcass weight to live animal weight multiplied by 100",
+            "The ratio of live weight to feed intake multiplied by 100",
+            "The ratio of meat weight to bone weight multiplied by 100",
+            "The ratio of fat weight to muscle weight multiplied by 100"
+          ],
+          "answer": "The ratio of dressed carcass weight to live animal weight multiplied by 100"
+        },
+        {
+          "question": "A beef animal has a live weight of 500 kg and a carcass weight of 300 kg. What is its dressing percentage?",
+          "choices": [
+            "60%",
+            "40%",
+            "50%",
+            "70%"
+          ],
+          "answer": "60%"
+        },
+        {
+          "question": "Which of the following is an essential practice in hygienic slaughterhouse operations?",
+          "choices": [
+            "Preventing cross-contamination between dirty and clean processing areas",
+            "Using the same unclean equipment for all carcasses",
+            "Allowing direct contact between carcasses and floors",
+            "Mixing inspected and uninspected meat"
+          ],
+          "answer": "Preventing cross-contamination between dirty and clean processing areas"
+        },
+        {
+          "question": "Under Philippine meat inspection regulations, which classification generally indicates that meat has passed inspection and is considered safe for human consumption when properly handled?",
+          "choices": [
+            "Passed and approved for human consumption",
+            "Condemned",
+            "Rejected as unfit for human consumption",
+            "Retained pending further examination"
+          ],
+          "answer": "Passed and approved for human consumption"
+        }
+      ]
+    },
+    {
+      "title": "Part 2. Characteristics and Composition of Farm Animal Products",
+      "questions": [
+        {
+          "question": "Which component constitutes the largest proportion of lean meat?",
+          "choices": [
+            "Water",
+            "Protein",
+            "Fat",
+            "Minerals"
+          ],
+          "answer": "Water"
+        },
+        {
+          "question": "What is the approximate protein content of lean meat?",
+          "choices": [
+            "18–22%",
+            "2–5%",
+            "8–10%",
+            "35–40%"
+          ],
+          "answer": "18–22%"
+        },
+        {
+          "question": "Which protein is primarily responsible for the red color of meat?",
+          "choices": [
+            "Myoglobin",
+            "Hemoglobin",
+            "Collagen",
+            "Albumin"
+          ],
+          "answer": "Myoglobin"
+        },
+        {
+          "question": "Which meat pigment is responsible for the bright cherry-red color of fresh beef exposed to oxygen?",
+          "choices": [
+            "Oxymyoglobin",
+            "Deoxymyoglobin",
+            "Metmyoglobin",
+            "Hemoglobin"
+          ],
+          "answer": "Oxymyoglobin"
+        },
+        {
+          "question": "What is the chemical form of myoglobin responsible for the brown discoloration of meat?",
+          "choices": [
+            "Metmyoglobin",
+            "Oxymyoglobin",
+            "Deoxymyoglobin",
+            "Carboxymyoglobin"
+          ],
+          "answer": "Metmyoglobin"
+        },
+        {
+          "question": "Which protein is primarily responsible for muscle contraction?",
+          "choices": [
+            "Actin and myosin",
+            "Collagen and elastin",
+            "Albumin and globulin",
+            "Keratin and gelatin"
+          ],
+          "answer": "Actin and myosin"
+        },
+        {
+          "question": "Which of the following is a major structural protein found in the connective tissue of meat?",
+          "choices": [
+            "Collagen",
+            "Myoglobin",
+            "Myosin",
+            "Actin"
+          ],
+          "answer": "Collagen"
+        },
+        {
+          "question": "Which component of meat contributes most to its energy value?",
+          "choices": [
+            "Fat",
+            "Water",
+            "Minerals",
+            "Vitamins"
+          ],
+          "answer": "Fat"
+        },
+        {
+          "question": "Which mineral is particularly abundant and highly bioavailable in red meat?",
+          "choices": [
+            "Iron",
+            "Iodine",
+            "Fluorine",
+            "Sodium"
+          ],
+          "answer": "Iron"
+        },
+        {
+          "question": "What type of iron is found in significant amounts in meat and is more readily absorbed by the human body?",
+          "choices": [
+            "Heme iron",
+            "Non-heme iron",
+            "Ferric sulfate",
+            "Calcium iron"
+          ],
+          "answer": "Heme iron"
+        },
+        {
+          "question": "Which vitamin is particularly abundant in meat and is important for normal red blood cell formation and nervous system function?",
+          "choices": [
+            "Vitamin B12",
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin B12"
+        },
+        {
+          "question": "What is the approximate normal ultimate pH range of properly handled fresh meat?",
+          "choices": [
+            "5.4–5.8",
+            "2.0–3.0",
+            "6.8–7.5",
+            "8.0–9.0"
+          ],
+          "answer": "5.4–5.8"
+        },
+        {
+          "question": "Which of the following is a major factor affecting meat tenderness?",
+          "choices": [
+            "Age of the animal and connective tissue content",
+            "Color of the animal's hair",
+            "Length of the animal's tail",
+            "Shape of the animal's ears"
+          ],
+          "answer": "Age of the animal and connective tissue content"
+        },
+        {
+          "question": "What is marbling in meat?",
+          "choices": [
+            "Intramuscular fat distributed within muscle tissue",
+            "Fat deposited beneath the skin",
+            "Fat surrounding the internal organs",
+            "Fat deposited between the skin and hide"
+          ],
+          "answer": "Intramuscular fat distributed within muscle tissue"
+        },
+        {
+          "question": "Which characteristic is generally associated with high-quality beef?",
+          "choices": [
+            "Desirable marbling and good muscle development",
+            "Excessive bruising and discoloration",
+            "Strong unpleasant odor",
+            "Excessive moisture loss"
+          ],
+          "answer": "Desirable marbling and good muscle development"
+        },
+        {
+          "question": "What is the approximate water content of whole cow's milk?",
+          "choices": [
+            "87%",
+            "50%",
+            "65%",
+            "98%"
+          ],
+          "answer": "87%"
+        },
+        {
+          "question": "Which component is present in the highest proportion in cow's milk?",
+          "choices": [
+            "Water",
+            "Fat",
+            "Protein",
+            "Lactose"
+          ],
+          "answer": "Water"
+        },
+        {
+          "question": "What is the principal carbohydrate found in milk?",
+          "choices": [
+            "Lactose",
+            "Sucrose",
+            "Maltose",
+            "Starch"
+          ],
+          "answer": "Lactose"
+        },
+        {
+          "question": "Which enzyme is responsible for the breakdown of lactose into glucose and galactose?",
+          "choices": [
+            "Lactase",
+            "Lipase",
+            "Protease",
+            "Amylase"
+          ],
+          "answer": "Lactase"
+        },
+        {
+          "question": "Which milk protein constitutes approximately 80% of the total protein in cow's milk?",
+          "choices": [
+            "Casein",
+            "Albumin",
+            "Globulin",
+            "Keratin"
+          ],
+          "answer": "Casein"
+        },
+        {
+          "question": "Which protein in milk remains soluble in the whey after casein coagulation?",
+          "choices": [
+            "Whey proteins",
+            "Casein",
+            "Collagen",
+            "Myosin"
+          ],
+          "answer": "Whey proteins"
+        },
+        {
+          "question": "Which of the following is the major protein fraction in whey?",
+          "choices": [
+            "Beta-lactoglobulin",
+            "Casein",
+            "Myosin",
+            "Keratin"
+          ],
+          "answer": "Beta-lactoglobulin"
+        },
+        {
+          "question": "What is the approximate average fat content of normal whole cow's milk?",
+          "choices": [
+            "3.5–4.0%",
+            "0.1–0.5%",
+            "1.0–1.5%",
+            "8.0–10.0%"
+          ],
+          "answer": "3.5–4.0%"
+        },
+        {
+          "question": "Which mineral is particularly abundant in milk and important for bone development?",
+          "choices": [
+            "Calcium",
+            "Iron",
+            "Iodine",
+            "Copper"
+          ],
+          "answer": "Calcium"
+        },
+        {
+          "question": "Which vitamin is naturally associated with milk fat and is important for calcium absorption?",
+          "choices": [
+            "Vitamin D",
+            "Vitamin C",
+            "Vitamin B1",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin D"
+        },
+        {
+          "question": "What is the primary purpose of milk pasteurization?",
+          "choices": [
+            "To destroy pathogenic microorganisms and reduce spoilage microorganisms",
+            "To remove all water from milk",
+            "To increase the fat content of milk",
+            "To convert lactose into sucrose"
+          ],
+          "answer": "To destroy pathogenic microorganisms and reduce spoilage microorganisms"
+        },
+        {
+          "question": "What is the standard temperature and holding time for the Holder method of milk pasteurization?",
+          "choices": [
+            "63°C for 30 minutes",
+            "50°C for 5 minutes",
+            "72°C for 5 seconds",
+            "100°C for 30 minutes"
+          ],
+          "answer": "63°C for 30 minutes"
+        },
+        {
+          "question": "What is the standard temperature and holding time for High-Temperature Short-Time (HTST) pasteurization of milk?",
+          "choices": [
+            "72°C for 15 seconds",
+            "63°C for 30 minutes",
+            "50°C for 30 seconds",
+            "100°C for 5 minutes"
+          ],
+          "answer": "72°C for 15 seconds"
+        },
+        {
+          "question": "Which test is commonly used to estimate the fat content of milk?",
+          "choices": [
+            "Gerber test",
+            "Methylene blue reduction test",
+            "Benedict's test",
+            "Biuret test"
+          ],
+          "answer": "Gerber test"
+        },
+        {
+          "question": "Which instrument is commonly used to determine the specific gravity of milk?",
+          "choices": [
+            "Lactometer",
+            "Thermometer",
+            "Hygrometer",
+            "Barometer"
+          ],
+          "answer": "Lactometer"
+        },
+        {
+          "question": "What does a lactometer reading primarily indicate?",
+          "choices": [
+            "The specific gravity of milk",
+            "The exact bacterial count of milk",
+            "The vitamin content of milk",
+            "The acidity of milk"
+          ],
+          "answer": "The specific gravity of milk"
+        },
+        {
+          "question": "Which test is commonly used to detect abnormal acidity in milk?",
+          "choices": [
+            "Titratable acidity test",
+            "Iodine test",
+            "Benedict's test",
+            "Biuret test"
+          ],
+          "answer": "Titratable acidity test"
+        },
+        {
+          "question": "Which chemical indicator is commonly used in determining the titratable acidity of milk?",
+          "choices": [
+            "Phenolphthalein",
+            "Methylene blue",
+            "Methyl orange",
+            "Lugol's iodine"
+          ],
+          "answer": "Phenolphthalein"
+        },
+        {
+          "question": "What is the approximate normal pH range of fresh cow's milk?",
+          "choices": [
+            "6.6–6.8",
+            "4.0–4.5",
+            "5.0–5.5",
+            "8.0–8.5"
+          ],
+          "answer": "6.6–6.8"
+        },
+        {
+          "question": "Which test is commonly used to evaluate the bacteriological quality of raw milk through the rate of dye reduction?",
+          "choices": [
+            "Methylene blue reduction test",
+            "Gerber test",
+            "Lactometer test",
+            "Alcohol test"
+          ],
+          "answer": "Methylene blue reduction test"
+        },
+        {
+          "question": "Which component makes up the largest proportion of an egg's weight?",
+          "choices": [
+            "Albumen",
+            "Yolk",
+            "Shell",
+            "Shell membrane"
+          ],
+          "answer": "Albumen"
+        },
+        {
+          "question": "Approximately what percentage of a chicken egg's total weight is albumen?",
+          "choices": [
+            "58–60%",
+            "10–12%",
+            "25–30%",
+            "75–80%"
+          ],
+          "answer": "58–60%"
+        },
+        {
+          "question": "Which part of the egg contains the highest proportion of fat?",
+          "choices": [
+            "Yolk",
+            "Albumen",
+            "Shell",
+            "Chalaza"
+          ],
+          "answer": "Yolk"
+        },
+        {
+          "question": "Which egg component is particularly rich in lecithin?",
+          "choices": [
+            "Yolk",
+            "Albumen",
+            "Shell",
+            "Chalaza"
+          ],
+          "answer": "Yolk"
+        },
+        {
+          "question": "Which egg component contains most of the egg's protein?",
+          "choices": [
+            "Albumen",
+            "Shell",
+            "Shell membrane",
+            "Air cell"
+          ],
+          "answer": "Albumen"
+        },
+        {
+          "question": "What is the primary function of the chalaza in a chicken egg?",
+          "choices": [
+            "To hold the yolk in position within the egg",
+            "To provide calcium for the embryo",
+            "To form the eggshell",
+            "To serve as the main air reservoir"
+          ],
+          "answer": "To hold the yolk in position within the egg"
+        },
+        {
+          "question": "What is the primary mineral component of an eggshell?",
+          "choices": [
+            "Calcium carbonate",
+            "Calcium phosphate",
+            "Sodium chloride",
+            "Magnesium sulfate"
+          ],
+          "answer": "Calcium carbonate"
+        },
+        {
+          "question": "Which vitamin is particularly abundant in egg yolk and is important for normal vision?",
+          "choices": [
+            "Vitamin A",
+            "Vitamin C",
+            "Vitamin B1",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin A"
+        },
+        {
+          "question": "Which protein in egg white possesses antimicrobial properties?",
+          "choices": [
+            "Lysozyme",
+            "Casein",
+            "Myosin",
+            "Collagen"
+          ],
+          "answer": "Lysozyme"
+        },
+        {
+          "question": "What is the primary purpose of the air cell in a chicken egg?",
+          "choices": [
+            "To provide an air space that enlarges as moisture and gases are lost during storage",
+            "To store the egg's fat",
+            "To produce the eggshell",
+            "To supply calcium to the yolk"
+          ],
+          "answer": "To provide an air space that enlarges as moisture and gases are lost during storage"
+        },
+        {
+          "question": "Which method is commonly used to evaluate the internal quality of an egg without breaking it?",
+          "choices": [
+            "Candling",
+            "Gerber test",
+            "Lactometer test",
+            "Methylene blue reduction test"
+          ],
+          "answer": "Candling"
+        },
+        {
+          "question": "What does the Haugh unit measure in evaluating egg quality?",
+          "choices": [
+            "Egg albumen quality based on albumen height and egg weight",
+            "Eggshell thickness alone",
+            "Yolk color alone",
+            "Eggshell calcium content"
+          ],
+          "answer": "Egg albumen quality based on albumen height and egg weight"
+        },
+        {
+          "question": "A higher Haugh unit generally indicates what characteristic of an egg?",
+          "choices": [
+            "Better internal egg quality and thicker albumen",
+            "Older egg with thinner albumen",
+            "Lower protein content",
+            "Greater eggshell porosity"
+          ],
+          "answer": "Better internal egg quality and thicker albumen"
+        },
+        {
+          "question": "Which of the following is considered a complete, high-quality protein source?",
+          "choices": [
+            "Whole egg",
+            "Corn starch",
+            "Vegetable oil",
+            "Refined sugar"
+          ],
+          "answer": "Whole egg"
+        },
+        {
+          "question": "Which statement correctly describes the biological value of proteins from meat, milk, and eggs?",
+          "choices": [
+            "They generally provide essential amino acids in proportions suitable for human nutritional requirements",
+            "They contain only nonessential amino acids",
+            "They are completely deficient in essential amino acids",
+            "They cannot support normal body growth and tissue repair"
+          ],
+          "answer": "They generally provide essential amino acids in proportions suitable for human nutritional requirements"
+        }
+      ]
+    },
+    {
+      "title": "Part 3. Principle of Proper Handling and Processing of Farm Animal Products",
+      "questions": [
+        {
+          "question": "What is the primary purpose of meat preservation?",
+          "choices": [
+            "To prevent or delay microbial growth and extend the shelf life of meat",
+            "To increase the moisture content of meat",
+            "To accelerate meat spoilage",
+            "To increase the pH of meat"
+          ],
+          "answer": "To prevent or delay microbial growth and extend the shelf life of meat"
+        },
+        {
+          "question": "Which method of meat preservation involves lowering the temperature to slow microbial and enzymatic activities without freezing the product?",
+          "choices": [
+            "Refrigeration",
+            "Canning",
+            "Dehydration",
+            "Fermentation"
+          ],
+          "answer": "Refrigeration"
+        },
+        {
+          "question": "What is the recommended storage temperature range for refrigerated fresh meat?",
+          "choices": [
+            "0–4°C",
+            "10–15°C",
+            "20–25°C",
+            "30–35°C"
+          ],
+          "answer": "0–4°C"
+        },
+        {
+          "question": "Which method of preservation involves storing meat at temperatures below its freezing point?",
+          "choices": [
+            "Freezing",
+            "Curing",
+            "Smoking",
+            "Drying"
+          ],
+          "answer": "Freezing"
+        },
+        {
+          "question": "What is the primary purpose of freezing meat?",
+          "choices": [
+            "To inhibit microbial growth and slow enzymatic reactions",
+            "To eliminate all microorganisms",
+            "To increase the water activity of meat",
+            "To accelerate protein decomposition"
+          ],
+          "answer": "To inhibit microbial growth and slow enzymatic reactions"
+        },
+        {
+          "question": "What is the primary principle behind dehydration as a method of meat preservation?",
+          "choices": [
+            "Reduction of moisture and water activity",
+            "Increase in moisture content",
+            "Increase in microbial activity",
+            "Increase in meat pH"
+          ],
+          "answer": "Reduction of moisture and water activity"
+        },
+        {
+          "question": "Which substance is commonly used in meat curing to develop characteristic flavor and color and inhibit certain microorganisms?",
+          "choices": [
+            "Sodium nitrite",
+            "Sodium bicarbonate",
+            "Calcium carbonate",
+            "Potassium chloride"
+          ],
+          "answer": "Sodium nitrite"
+        },
+        {
+          "question": "What is the primary purpose of adding salt during meat curing?",
+          "choices": [
+            "To reduce water activity and inhibit microbial growth",
+            "To increase water activity",
+            "To accelerate bacterial multiplication",
+            "To increase the moisture content of meat"
+          ],
+          "answer": "To reduce water activity and inhibit microbial growth"
+        },
+        {
+          "question": "Which meat preservation method involves exposing meat to smoke produced by burning wood?",
+          "choices": [
+            "Smoking",
+            "Blanching",
+            "Pasteurization",
+            "Irradiation"
+          ],
+          "answer": "Smoking"
+        },
+        {
+          "question": "What is the primary purpose of smoking meat?",
+          "choices": [
+            "To develop flavor, color, and contribute to preservation",
+            "To increase the water content of meat",
+            "To eliminate the need for sanitation",
+            "To increase the microbial load"
+          ],
+          "answer": "To develop flavor, color, and contribute to preservation"
+        },
+        {
+          "question": "Which microorganism is commonly used in the fermentation of certain fermented meat products?",
+          "choices": [
+            "Lactic acid bacteria",
+            "Salmonella species",
+            "Escherichia coli",
+            "Clostridium botulinum"
+          ],
+          "answer": "Lactic acid bacteria"
+        },
+        {
+          "question": "What is the primary function of lactic acid bacteria in fermented meat products?",
+          "choices": [
+            "To produce lactic acid and lower the pH",
+            "To increase the pH",
+            "To produce oxygen for microbial growth",
+            "To increase water activity"
+          ],
+          "answer": "To produce lactic acid and lower the pH"
+        },
+        {
+          "question": "Which method of meat preservation involves sealing food in airtight containers and applying heat to destroy microorganisms?",
+          "choices": [
+            "Canning",
+            "Refrigeration",
+            "Chilling",
+            "Salting"
+          ],
+          "answer": "Canning"
+        },
+        {
+          "question": "What is the purpose of vacuum packaging in meat preservation?",
+          "choices": [
+            "To reduce oxygen exposure and slow the growth of many spoilage microorganisms",
+            "To increase oxygen concentration",
+            "To increase moisture loss",
+            "To promote aerobic microbial growth"
+          ],
+          "answer": "To reduce oxygen exposure and slow the growth of many spoilage microorganisms"
+        },
+        {
+          "question": "What is the primary purpose of modified atmosphere packaging (MAP)?",
+          "choices": [
+            "To alter the gas composition surrounding the product to extend shelf life",
+            "To increase the temperature of packaged meat",
+            "To eliminate the need for refrigeration",
+            "To increase the water activity of meat"
+          ],
+          "answer": "To alter the gas composition surrounding the product to extend shelf life"
+        },
+        {
+          "question": "Which microorganism is particularly associated with botulism in improperly processed canned foods?",
+          "choices": [
+            "Clostridium botulinum",
+            "Lactobacillus acidophilus",
+            "Saccharomyces cerevisiae",
+            "Streptococcus thermophilus"
+          ],
+          "answer": "Clostridium botulinum"
+        },
+        {
+          "question": "Which type of microorganism is most commonly associated with food spoilage?",
+          "choices": [
+            "Bacteria",
+            "Algae",
+            "Protozoa",
+            "Helminths"
+          ],
+          "answer": "Bacteria"
+        },
+        {
+          "question": "What is cross-contamination in food processing?",
+          "choices": [
+            "Transfer of harmful microorganisms from contaminated sources to food or food-contact surfaces",
+            "Removal of microorganisms through heating",
+            "Reduction of moisture through drying",
+            "Separation of meat from bones"
+          ],
+          "answer": "Transfer of harmful microorganisms from contaminated sources to food or food-contact surfaces"
+        },
+        {
+          "question": "Which practice is most effective in preventing cross-contamination in a meat processing facility?",
+          "choices": [
+            "Using separate and properly sanitized equipment for raw and ready-to-eat products",
+            "Using the same unwashed knife for all products",
+            "Storing raw meat above cooked meat",
+            "Allowing raw meat to contact finished products"
+          ],
+          "answer": "Using separate and properly sanitized equipment for raw and ready-to-eat products"
+        },
+        {
+          "question": "What is the primary purpose of sanitation in meat processing facilities?",
+          "choices": [
+            "To reduce microbial contamination and maintain hygienic conditions",
+            "To increase the microbial population",
+            "To improve meat marbling",
+            "To increase carcass weight"
+          ],
+          "answer": "To reduce microbial contamination and maintain hygienic conditions"
+        },
+        {
+          "question": "What does the acronym FIFO mean in food storage management?",
+          "choices": [
+            "First In, First Out",
+            "First Inspection, Final Output",
+            "Fresh Inventory, Fresh Output",
+            "Final In, First Out"
+          ],
+          "answer": "First In, First Out"
+        },
+        {
+          "question": "Which food safety principle requires separating raw meat from cooked or ready-to-eat foods?",
+          "choices": [
+            "Prevention of cross-contamination",
+            "Temperature abuse",
+            "Food irradiation",
+            "Product fermentation"
+          ],
+          "answer": "Prevention of cross-contamination"
+        },
+        {
+          "question": "What is the primary purpose of pasteurization of milk?",
+          "choices": [
+            "To destroy pathogenic microorganisms and reduce spoilage microorganisms",
+            "To remove all milk fat",
+            "To eliminate all water from milk",
+            "To increase the lactose concentration"
+          ],
+          "answer": "To destroy pathogenic microorganisms and reduce spoilage microorganisms"
+        },
+        {
+          "question": "Which of the following correctly describes the Holder method of milk pasteurization?",
+          "choices": [
+            "63°C for 30 minutes",
+            "72°C for 15 seconds",
+            "100°C for 10 seconds",
+            "50°C for 5 minutes"
+          ],
+          "answer": "63°C for 30 minutes"
+        },
+        {
+          "question": "Which of the following correctly describes the High-Temperature Short-Time (HTST) method of milk pasteurization?",
+          "choices": [
+            "72°C for 15 seconds",
+            "63°C for 30 minutes",
+            "100°C for 30 minutes",
+            "50°C for 60 minutes"
+          ],
+          "answer": "72°C for 15 seconds"
+        },
+        {
+          "question": "Which enzyme is used to verify the effectiveness of proper milk pasteurization?",
+          "choices": [
+            "Alkaline phosphatase",
+            "Amylase",
+            "Pepsin",
+            "Lipase"
+          ],
+          "answer": "Alkaline phosphatase"
+        },
+        {
+          "question": "What does a negative alkaline phosphatase test indicate in properly tested pasteurized milk?",
+          "choices": [
+            "Adequate pasteurization, provided the test is properly performed and interpreted",
+            "Excessive milk fat content",
+            "High lactose concentration",
+            "Presence of added water"
+          ],
+          "answer": "Adequate pasteurization, provided the test is properly performed and interpreted"
+        },
+        {
+          "question": "What is the primary purpose of milk homogenization?",
+          "choices": [
+            "To reduce fat globule size and prevent cream separation",
+            "To destroy all bacterial spores",
+            "To remove lactose",
+            "To increase milk acidity"
+          ],
+          "answer": "To reduce fat globule size and prevent cream separation"
+        },
+        {
+          "question": "Which process is used to separate cream from whole milk?",
+          "choices": [
+            "Centrifugation",
+            "Fermentation",
+            "Pasteurization",
+            "Dehydration"
+          ],
+          "answer": "Centrifugation"
+        },
+        {
+          "question": "Which equipment is commonly used for separating cream from milk on a commercial scale?",
+          "choices": [
+            "Cream separator",
+            "Homogenizer",
+            "Pasteurizer",
+            "Incubator"
+          ],
+          "answer": "Cream separator"
+        },
+        {
+          "question": "Which microorganism is commonly used as a starter culture in yogurt production?",
+          "choices": [
+            "Lactobacillus delbrueckii subsp. bulgaricus",
+            "Salmonella enterica",
+            "Escherichia coli",
+            "Clostridium botulinum"
+          ],
+          "answer": "Lactobacillus delbrueckii subsp. bulgaricus"
+        },
+        {
+          "question": "What is the primary purpose of starter cultures in yogurt production?",
+          "choices": [
+            "To ferment lactose into lactic acid and develop the characteristic flavor and texture",
+            "To increase the pH of milk",
+            "To remove all milk proteins",
+            "To prevent coagulation of milk proteins"
+          ],
+          "answer": "To ferment lactose into lactic acid and develop the characteristic flavor and texture"
+        },
+        {
+          "question": "What is the primary purpose of ultra-high-temperature (UHT) processing of milk?",
+          "choices": [
+            "To achieve commercial sterility through high-temperature, short-time treatment",
+            "To increase the water content of milk",
+            "To remove all milk proteins",
+            "To convert lactose into starch"
+          ],
+          "answer": "To achieve commercial sterility through high-temperature, short-time treatment"
+        },
+        {
+          "question": "What is the major advantage of properly processed UHT milk packaged aseptically?",
+          "choices": [
+            "It can be stored unopened at room temperature for an extended period",
+            "It never requires hygienic packaging",
+            "It can be stored indefinitely after opening",
+            "It does not require processing"
+          ],
+          "answer": "It can be stored unopened at room temperature for an extended period"
+        },
+        {
+          "question": "What is the primary purpose of cooling raw milk immediately after milking?",
+          "choices": [
+            "To slow bacterial multiplication and maintain milk quality",
+            "To increase bacterial activity",
+            "To increase milk acidity",
+            "To accelerate lactose fermentation"
+          ],
+          "answer": "To slow bacterial multiplication and maintain milk quality"
+        },
+        {
+          "question": "Which temperature is generally recommended for rapid cooling and refrigerated storage of raw milk?",
+          "choices": [
+            "4°C or below",
+            "15°C",
+            "25°C",
+            "35°C"
+          ],
+          "answer": "4°C or below"
+        },
+        {
+          "question": "What is the primary purpose of drying eggs for commercial processing?",
+          "choices": [
+            "To reduce moisture content and inhibit microbial growth",
+            "To increase water activity",
+            "To accelerate egg spoilage",
+            "To increase shell porosity"
+          ],
+          "answer": "To reduce moisture content and inhibit microbial growth"
+        },
+        {
+          "question": "Which method is commonly used to evaluate the internal quality of eggs before marketing without breaking them?",
+          "choices": [
+            "Candling",
+            "Gerber test",
+            "Lactometer test",
+            "Alcohol test"
+          ],
+          "answer": "Candling"
+        },
+        {
+          "question": "Why should eggs be stored under appropriate refrigeration conditions?",
+          "choices": [
+            "To slow microbial growth and maintain internal quality",
+            "To accelerate moisture loss",
+            "To increase microbial multiplication",
+            "To promote albumen deterioration"
+          ],
+          "answer": "To slow microbial growth and maintain internal quality"
+        },
+        {
+          "question": "What happens to the albumen of an egg during prolonged storage?",
+          "choices": [
+            "It becomes thinner and loses its viscosity",
+            "It becomes progressively thicker",
+            "It develops a higher Haugh unit",
+            "It increases in protein concentration"
+          ],
+          "answer": "It becomes thinner and loses its viscosity"
+        },
+        {
+          "question": "Which condition generally causes eggs to deteriorate more rapidly during storage?",
+          "choices": [
+            "High storage temperature",
+            "Low storage temperature",
+            "Proper refrigeration",
+            "Stable storage conditions"
+          ],
+          "answer": "High storage temperature"
+        },
+        {
+          "question": "What is the primary purpose of proper egg packaging?",
+          "choices": [
+            "To protect eggs from physical damage, contamination, and excessive moisture loss",
+            "To increase eggshell porosity",
+            "To accelerate evaporation",
+            "To promote microbial penetration"
+          ],
+          "answer": "To protect eggs from physical damage, contamination, and excessive moisture loss"
+        },
+        {
+          "question": "Which foodborne pathogen is commonly associated with contaminated eggs and egg products?",
+          "choices": [
+            "Salmonella Enteritidis",
+            "Lactobacillus bulgaricus",
+            "Saccharomyces cerevisiae",
+            "Rhizobium leguminosarum"
+          ],
+          "answer": "Salmonella Enteritidis"
+        },
+        {
+          "question": "Which of the following is an example of a chemical cause of food deterioration?",
+          "choices": [
+            "Lipid oxidation",
+            "Physical bruising",
+            "Mechanical damage",
+            "Temperature-related freezing injury"
+          ],
+          "answer": "Lipid oxidation"
+        },
+        {
+          "question": "What is rancidity in animal products?",
+          "choices": [
+            "Deterioration of fats resulting in undesirable odors and flavors",
+            "Increase in protein quality",
+            "Increase in mineral concentration",
+            "Improvement in product freshness"
+          ],
+          "answer": "Deterioration of fats resulting in undesirable odors and flavors"
+        },
+        {
+          "question": "Which factor primarily promotes oxidative rancidity in meat and animal fats?",
+          "choices": [
+            "Exposure to oxygen, especially in the presence of light, heat, or metal catalysts",
+            "Proper vacuum packaging",
+            "Low-temperature storage",
+            "Protection from light"
+          ],
+          "answer": "Exposure to oxygen, especially in the presence of light, heat, or metal catalysts"
+        },
+        {
+          "question": "What is the temperature danger zone commonly emphasized in food safety training?",
+          "choices": [
+            "Approximately 5–60°C",
+            "-20 to -10°C",
+            "0–4°C",
+            "70–100°C"
+          ],
+          "answer": "Approximately 5–60°C"
+        },
+        {
+          "question": "What does HACCP stand for in food safety management?",
+          "choices": [
+            "Hazard Analysis and Critical Control Points",
+            "Health Assessment and Consumer Control Program",
+            "Hazardous Animal Control and Cleaning Procedure",
+            "Hygiene Analysis and Carcass Classification Process"
+          ],
+          "answer": "Hazard Analysis and Critical Control Points"
+        },
+        {
+          "question": "What is a critical control point (CCP) in a HACCP system?",
+          "choices": [
+            "A step where control can be applied to prevent, eliminate, or reduce a food safety hazard to an acceptable level",
+            "A step used only for product packaging",
+            "A step used exclusively for determining product price",
+            "A step that does not affect food safety"
+          ],
+          "answer": "A step where control can be applied to prevent, eliminate, or reduce a food safety hazard to an acceptable level"
+        },
+        {
+          "question": "Which Philippine government agency is primarily responsible for regulating food safety standards and licensing establishments handling processed food products, including many milk and egg products?",
+          "choices": [
+            "Food and Drug Administration (FDA)",
+            "Philippine Coconut Authority (PCA)",
+            "Bureau of Plant Industry (BPI)",
+            "Philippine Rice Research Institute (PhilRice)"
+          ],
+          "answer": "Food and Drug Administration (FDA)"
+        }
+      ]
+    },
+    {
+      "title": "Part 4. Marketing of Live Animals and Livestock Products",
+      "questions": [
+        {
+          "question": "What is the primary objective of agricultural marketing?",
+          "choices": [
+            "To facilitate the movement of agricultural products from producers to consumers",
+            "To increase the cost of production",
+            "To eliminate agricultural production",
+            "To reduce the quality of agricultural products"
+          ],
+          "answer": "To facilitate the movement of agricultural products from producers to consumers"
+        },
+        {
+          "question": "Which of the following best describes a marketing channel?",
+          "choices": [
+            "The series of intermediaries through which a product moves from producer to final consumer",
+            "The physical location where animals are raised",
+            "The process of producing livestock feeds",
+            "The method of selecting breeding animals"
+          ],
+          "answer": "The series of intermediaries through which a product moves from producer to final consumer"
+        },
+        {
+          "question": "Which marketing channel involves the direct sale of livestock products from the producer to the consumer?",
+          "choices": [
+            "Direct marketing",
+            "Indirect marketing",
+            "Wholesale marketing",
+            "Commission marketing"
+          ],
+          "answer": "Direct marketing"
+        },
+        {
+          "question": "Which of the following is an example of an intermediary in livestock marketing?",
+          "choices": [
+            "Wholesaler",
+            "Livestock breeder",
+            "Final consumer",
+            "Farm laborer"
+          ],
+          "answer": "Wholesaler"
+        },
+        {
+          "question": "What is the primary function of a livestock assembler?",
+          "choices": [
+            "To collect animals from different producers and consolidate them for resale",
+            "To process milk into cheese",
+            "To manufacture livestock feeds",
+            "To conduct artificial insemination"
+          ],
+          "answer": "To collect animals from different producers and consolidate them for resale"
+        },
+        {
+          "question": "Which marketing intermediary typically purchases livestock in large quantities and resells them to retailers or processors?",
+          "choices": [
+            "Wholesaler",
+            "Final consumer",
+            "Farm worker",
+            "Breeder"
+          ],
+          "answer": "Wholesaler"
+        },
+        {
+          "question": "What is the primary function of a livestock retailer?",
+          "choices": [
+            "To sell livestock products in smaller quantities to final consumers",
+            "To produce breeding animals",
+            "To manufacture animal vaccines",
+            "To transport feeds to farms"
+          ],
+          "answer": "To sell livestock products in smaller quantities to final consumers"
+        },
+        {
+          "question": "Which of the following represents the shortest marketing channel for fresh meat?",
+          "choices": [
+            "Producer → Consumer",
+            "Producer → Wholesaler → Retailer → Consumer",
+            "Producer → Assembler → Wholesaler → Retailer → Consumer",
+            "Producer → Broker → Wholesaler → Retailer → Consumer"
+          ],
+          "answer": "Producer → Consumer"
+        },
+        {
+          "question": "What is the main disadvantage of having too many intermediaries in a marketing channel?",
+          "choices": [
+            "Increased marketing costs and potentially lower producer share of the consumer's peso",
+            "Elimination of transportation costs",
+            "Guaranteed higher farm-gate prices",
+            "Elimination of product handling"
+          ],
+          "answer": "Increased marketing costs and potentially lower producer share of the consumer's peso"
+        },
+        {
+          "question": "What is meant by farm-gate price?",
+          "choices": [
+            "The price received by the farmer at the farm before additional marketing costs",
+            "The final retail price paid by consumers",
+            "The price charged by restaurants",
+            "The price of livestock feeds"
+          ],
+          "answer": "The price received by the farmer at the farm before additional marketing costs"
+        },
+        {
+          "question": "What is marketing margin?",
+          "choices": [
+            "The difference between the price received at one marketing level and the price paid at another level",
+            "The total number of animals produced per farm",
+            "The difference between feed intake and weight gain",
+            "The total amount of livestock inventory"
+          ],
+          "answer": "The difference between the price received at one marketing level and the price paid at another level"
+        },
+        {
+          "question": "A farmer sells live hogs to a trader for PHP 150 per kilogram, while the retailer sells the equivalent meat at PHP 300 per kilogram. What is the simple price difference per kilogram?",
+          "choices": [
+            "PHP 150",
+            "PHP 100",
+            "PHP 200",
+            "PHP 450"
+          ],
+          "answer": "PHP 150"
+        },
+        {
+          "question": "What is the primary purpose of market information in livestock marketing?",
+          "choices": [
+            "To help producers make informed decisions regarding production, pricing, and selling",
+            "To eliminate market competition",
+            "To prevent consumers from purchasing livestock products",
+            "To increase production costs"
+          ],
+          "answer": "To help producers make informed decisions regarding production, pricing, and selling"
+        },
+        {
+          "question": "Which factor is most likely to influence the market price of live hogs?",
+          "choices": [
+            "Supply and demand",
+            "Color of the farmer's clothing",
+            "Number of farm buildings",
+            "Shape of the animal's ears"
+          ],
+          "answer": "Supply and demand"
+        },
+        {
+          "question": "According to the law of demand, what generally happens to the quantity demanded of a product when its price increases, assuming other factors remain constant?",
+          "choices": [
+            "Quantity demanded decreases",
+            "Quantity demanded increases",
+            "Supply automatically decreases",
+            "Demand becomes unlimited"
+          ],
+          "answer": "Quantity demanded decreases"
+        },
+        {
+          "question": "According to the law of supply, what generally happens to the quantity supplied when the market price increases, assuming other factors remain constant?",
+          "choices": [
+            "Quantity supplied increases",
+            "Quantity supplied decreases",
+            "Demand becomes zero",
+            "Production automatically stops"
+          ],
+          "answer": "Quantity supplied increases"
+        },
+        {
+          "question": "What is market equilibrium?",
+          "choices": [
+            "The point where quantity demanded equals quantity supplied",
+            "The point where supply is always greater than demand",
+            "The point where demand is always greater than supply",
+            "The point where prices are determined only by producers"
+          ],
+          "answer": "The point where quantity demanded equals quantity supplied"
+        },
+        {
+          "question": "What happens when the market supply of pork exceeds market demand, assuming other factors remain constant?",
+          "choices": [
+            "Downward pressure on market prices",
+            "Automatic increase in consumer demand",
+            "Permanent increase in farm-gate prices",
+            "Elimination of market competition"
+          ],
+          "answer": "Downward pressure on market prices"
+        },
+        {
+          "question": "Which economic concept refers to the responsiveness of quantity demanded to a change in price?",
+          "choices": [
+            "Price elasticity of demand",
+            "Price elasticity of supply",
+            "Marginal productivity",
+            "Opportunity cost"
+          ],
+          "answer": "Price elasticity of demand"
+        },
+        {
+          "question": "Which of the following is generally true about the demand for basic food commodities such as meat and eggs?",
+          "choices": [
+            "Demand is often relatively price inelastic in the short run",
+            "Demand is always perfectly elastic",
+            "Demand does not respond to income changes",
+            "Demand becomes zero whenever prices increase"
+          ],
+          "answer": "Demand is often relatively price inelastic in the short run"
+        },
+        {
+          "question": "What is the primary advantage of cooperative marketing among livestock producers?",
+          "choices": [
+            "It strengthens bargaining power and allows collective marketing",
+            "It eliminates the need for quality standards",
+            "It prevents members from accessing market information",
+            "It guarantees that production costs will become zero"
+          ],
+          "answer": "It strengthens bargaining power and allows collective marketing"
+        },
+        {
+          "question": "What is contract farming?",
+          "choices": [
+            "An arrangement in which producers agree to supply agricultural products under specified conditions to a buyer",
+            "A system where livestock are sold without any agreement",
+            "A method of raising animals without commercial feeds",
+            "A system where consumers directly own slaughterhouses"
+          ],
+          "answer": "An arrangement in which producers agree to supply agricultural products under specified conditions to a buyer"
+        },
+        {
+          "question": "Which of the following is a major advantage of contract growing in the Philippine poultry and hog industries?",
+          "choices": [
+            "Access to production inputs, technical assistance, and an established marketing arrangement",
+            "Complete freedom from production risks",
+            "Guaranteed unlimited farm income regardless of performance",
+            "Elimination of all biosecurity requirements"
+          ],
+          "answer": "Access to production inputs, technical assistance, and an established marketing arrangement"
+        },
+        {
+          "question": "What is the main purpose of grading livestock products before marketing?",
+          "choices": [
+            "To classify products according to established quality characteristics",
+            "To increase the number of products",
+            "To eliminate product inspection",
+            "To reduce the nutritional value of products"
+          ],
+          "answer": "To classify products according to established quality characteristics"
+        },
+        {
+          "question": "Which of the following is an important quality characteristic considered in marketing table eggs?",
+          "choices": [
+            "Egg size, shell condition, and internal quality",
+            "Color of the chicken's feathers only",
+            "Length of the chicken's legs",
+            "Shape of the chicken's comb"
+          ],
+          "answer": "Egg size, shell condition, and internal quality"
+        },
+        {
+          "question": "Why is standardization important in livestock product marketing?",
+          "choices": [
+            "It promotes uniformity in quality, size, and product specifications",
+            "It eliminates the need for consumer protection",
+            "It prevents the comparison of products",
+            "It increases product variability"
+          ],
+          "answer": "It promotes uniformity in quality, size, and product specifications"
+        },
+        {
+          "question": "Which of the following is the most appropriate basis for pricing live hogs?",
+          "choices": [
+            "Live weight and prevailing market price per kilogram",
+            "Length of the animal's tail",
+            "Number of piglets previously produced",
+            "Color of the animal's skin alone"
+          ],
+          "answer": "Live weight and prevailing market price per kilogram"
+        },
+        {
+          "question": "A hog weighs 100 kg and is sold at PHP 180 per kilogram live weight. What is its total selling price?",
+          "choices": [
+            "PHP 18,000",
+            "PHP 16,000",
+            "PHP 20,000",
+            "PHP 22,000"
+          ],
+          "answer": "PHP 18,000"
+        },
+        {
+          "question": "What is the primary purpose of weighing livestock before sale?",
+          "choices": [
+            "To establish the animal's marketable weight and determine its selling value",
+            "To determine the animal's breed with certainty",
+            "To determine its reproductive cycle",
+            "To measure its daily feed consumption"
+          ],
+          "answer": "To establish the animal's marketable weight and determine its selling value"
+        },
+        {
+          "question": "Which factor should be considered when selecting a market outlet for live animals?",
+          "choices": [
+            "Price offered, transportation costs, market demand, and buyer reliability",
+            "Distance alone",
+            "Animal color alone",
+            "Number of workers on the farm alone"
+          ],
+          "answer": "Price offered, transportation costs, market demand, and buyer reliability"
+        },
+        {
+          "question": "What is the primary advantage of selling livestock by live weight rather than by visual estimation?",
+          "choices": [
+            "It provides a more objective basis for determining the selling price",
+            "It eliminates the need for weighing equipment",
+            "It guarantees the highest possible market price",
+            "It eliminates transportation expenses"
+          ],
+          "answer": "It provides a more objective basis for determining the selling price"
+        },
+        {
+          "question": "What is shrinkage in livestock marketing?",
+          "choices": [
+            "Loss of live weight due to factors such as fasting, transportation, stress, and water loss",
+            "Increase in carcass weight after slaughter",
+            "Increase in body fat during finishing",
+            "Increase in the number of animals in a herd"
+          ],
+          "answer": "Loss of live weight due to factors such as fasting, transportation, stress, and water loss"
+        },
+        {
+          "question": "Which practice helps minimize shrinkage during the transportation of market animals?",
+          "choices": [
+            "Providing proper handling, adequate ventilation, and appropriate transport duration",
+            "Overcrowding animals during transport",
+            "Withholding water for unnecessarily long periods",
+            "Exposing animals to extreme heat"
+          ],
+          "answer": "Providing proper handling, adequate ventilation, and appropriate transport duration"
+        },
+        {
+          "question": "What is the primary purpose of a livestock auction market?",
+          "choices": [
+            "To facilitate competitive buying and selling of livestock",
+            "To provide veterinary treatment exclusively",
+            "To manufacture processed meat products",
+            "To conduct livestock breeding activities"
+          ],
+          "answer": "To facilitate competitive buying and selling of livestock"
+        },
+        {
+          "question": "What is meant by a commission agent in livestock marketing?",
+          "choices": [
+            "An intermediary who facilitates sales and receives a commission for the service",
+            "A producer who sells only breeding animals",
+            "A consumer who purchases meat for household use",
+            "A processor who manufactures animal feeds"
+          ],
+          "answer": "An intermediary who facilitates sales and receives a commission for the service"
+        },
+        {
+          "question": "Which marketing strategy involves identifying consumer needs and developing products to satisfy those needs?",
+          "choices": [
+            "Market-oriented marketing",
+            "Production-oriented marketing",
+            "Random marketing",
+            "Unplanned marketing"
+          ],
+          "answer": "Market-oriented marketing"
+        },
+        {
+          "question": "What is product differentiation in livestock product marketing?",
+          "choices": [
+            "Making a product distinct through characteristics such as quality, packaging, branding, or production method",
+            "Selling all products at identical prices regardless of quality",
+            "Eliminating product labels",
+            "Reducing all products to one uniform size"
+          ],
+          "answer": "Making a product distinct through characteristics such as quality, packaging, branding, or production method"
+        },
+        {
+          "question": "What is the main purpose of branding livestock products?",
+          "choices": [
+            "To establish product identity and help consumers distinguish one product from another",
+            "To eliminate product traceability",
+            "To increase microbial contamination",
+            "To avoid consumer recognition"
+          ],
+          "answer": "To establish product identity and help consumers distinguish one product from another"
+        },
+        {
+          "question": "Which marketing strategy is most appropriate for promoting locally produced processed meat products?",
+          "choices": [
+            "Product branding, quality assurance, attractive packaging, and effective promotion",
+            "Selling products without labels or identification",
+            "Avoiding consumer feedback",
+            "Ignoring product quality"
+          ],
+          "answer": "Product branding, quality assurance, attractive packaging, and effective promotion"
+        },
+        {
+          "question": "What is value addition in livestock marketing?",
+          "choices": [
+            "Increasing product value through processing, packaging, preservation, or improved presentation",
+            "Selling products without processing or preparation",
+            "Reducing product quality to lower production costs",
+            "Increasing transportation losses"
+          ],
+          "answer": "Increasing product value through processing, packaging, preservation, or improved presentation"
+        },
+        {
+          "question": "Which of the following is an example of value addition in the Philippine livestock industry?",
+          "choices": [
+            "Processing fresh milk into cheese or yogurt",
+            "Selling unprocessed milk without proper handling",
+            "Allowing meat to spoil before selling",
+            "Transporting live animals without proper facilities"
+          ],
+          "answer": "Processing fresh milk into cheese or yogurt"
+        },
+        {
+          "question": "What is the main advantage of cold-chain management in meat and dairy marketing?",
+          "choices": [
+            "Maintaining appropriate temperatures to preserve product quality and safety throughout distribution",
+            "Eliminating all transportation expenses",
+            "Increasing product temperature during storage",
+            "Allowing products to remain unrefrigerated indefinitely"
+          ],
+          "answer": "Maintaining appropriate temperatures to preserve product quality and safety throughout distribution"
+        },
+        {
+          "question": "What is marketing efficiency?",
+          "choices": [
+            "The ability of a marketing system to perform its functions at the lowest reasonable cost while providing value to producers and consumers",
+            "The ability to increase the number of intermediaries regardless of cost",
+            "The ability to maximize retail prices without considering quality",
+            "The ability to eliminate all marketing services"
+          ],
+          "answer": "The ability of a marketing system to perform its functions at the lowest reasonable cost while providing value to producers and consumers"
+        },
+        {
+          "question": "Which indicator is commonly used to assess the performance of a livestock marketing system?",
+          "choices": [
+            "Marketing costs, margins, producer share, and product losses",
+            "Number of farm animals with no consideration of sales",
+            "Number of farm workers alone",
+            "Total farm area regardless of production"
+          ],
+          "answer": "Marketing costs, margins, producer share, and product losses"
+        },
+        {
+          "question": "What is the producer's share of the consumer's peso?",
+          "choices": [
+            "The percentage of the final consumer price received by the producer",
+            "The percentage of farm expenses paid by consumers",
+            "The percentage of marketing costs paid by wholesalers",
+            "The percentage of livestock products lost during transportation"
+          ],
+          "answer": "The percentage of the final consumer price received by the producer"
+        },
+        {
+          "question": "A consumer pays PHP 250 per kilogram of pork, while the farmer receives PHP 150 per kilogram on a comparable product-price basis. What is the producer's share of the consumer's peso?",
+          "choices": [
+            "60%",
+            "40%",
+            "50%",
+            "75%"
+          ],
+          "answer": "60%"
+        },
+        {
+          "question": "Which Philippine government agency is primarily responsible for the development and promotion of livestock and poultry industries?",
+          "choices": [
+            "Department of Agriculture (DA)",
+            "Department of Tourism (DOT)",
+            "Department of Public Works and Highways (DPWH)",
+            "Department of Information and Communications Technology (DICT)"
+          ],
+          "answer": "Department of Agriculture (DA)"
+        },
+        {
+          "question": "Which Philippine government agency is primarily responsible for meat inspection and regulation of meat establishments?",
+          "choices": [
+            "National Meat Inspection Service (NMIS)",
+            "Philippine Coconut Authority (PCA)",
+            "Bureau of Plant Industry (BPI)",
+            "Philippine Rice Research Institute (PhilRice)"
+          ],
+          "answer": "National Meat Inspection Service (NMIS)"
+        },
+        {
+          "question": "What is the main purpose of traceability in livestock and livestock product marketing?",
+          "choices": [
+            "To track animals and products through the supply chain for identification, monitoring, and food safety purposes",
+            "To eliminate the need for product inspection",
+            "To increase the number of marketing intermediaries",
+            "To prevent consumers from identifying product sources"
+          ],
+          "answer": "To track animals and products through the supply chain for identification, monitoring, and food safety purposes"
+        },
+        {
+          "question": "Which of the following practices contributes most to a sustainable and competitive livestock marketing system in the Philippines?",
+          "choices": [
+            "Improving product quality, strengthening market linkages, ensuring food safety, and providing timely market information",
+            "Ignoring consumer preferences and market prices",
+            "Eliminating quality standards and inspection",
+            "Increasing unnecessary marketing costs and product losses"
+          ],
+          "answer": "Improving product quality, strengthening market linkages, ensuring food safety, and providing timely market information"
+        }
+      ]
+    }
+  ]
+}

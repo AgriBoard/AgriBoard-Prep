@@ -1,0 +1,3026 @@
+{
+  "id": "animal-science-2",
+  "title": "Animal Science PRC Board Exam Reviewer",
+  "tag": "Genetics and Animal Breeding",
+  "description": "This examination covers the fundamental principles of Genetics and Animal Breeding, including animal heredity, genes, chromosomes, DNA, Mendelian and non-Mendelian inheritance, genotype, phenotype, heritability, and genetic variation. It also focuses on animal selection methods, inbreeding, outbreeding, crossbreeding, grading up, purebreeding, linebreeding, and heterosis. Furthermore, it covers animal reproductive systems, estrous cycles, heat detection, ovulation, fertilization, pregnancy, gestation, parturition, artificial insemination, embryo transfer, and reproductive biotechnology, emphasizing their applications in improving livestock genetics, reproductive efficiency, adaptability, and productivity.",
+  "sections": [
+    {
+      "title": "Part 1. Animal Genetics",
+      "description": "This examination covers the basic principles of Animal Genetics, including genes, chromosomes, DNA, Mendelian and non-Mendelian inheritance, genotype and phenotype, dominant and recessive traits, heritability, and genetic variation. It also focuses on the application of genetics in livestock improvement, emphasizing the inheritance of desirable traits, genetic selection, and increased animal productivity.",
+      "questions": [
+        {
+          "question": "Genetics is the branch of biology that deals primarily with:",
+          "choices": [
+            "Heredity and variation",
+            "Animal nutrition and feeding",
+            "Animal behavior and management",
+            "Anatomy and physiology"
+          ],
+          "answer": "Heredity and variation"
+        },
+        {
+          "question": "Who is known as the Father of Genetics?",
+          "choices": [
+            "Gregor Johann Mendel",
+            "Charles Darwin",
+            "Louis Pasteur",
+            "Robert Hooke"
+          ],
+          "answer": "Gregor Johann Mendel"
+        },
+        {
+          "question": "What is the basic unit of heredity?",
+          "choices": [
+            "Gene",
+            "Chromosome",
+            "Nucleotide",
+            "Cell"
+          ],
+          "answer": "Gene"
+        },
+        {
+          "question": "The transmission of genetic characteristics from parents to offspring is called:",
+          "choices": [
+            "Heredity",
+            "Variation",
+            "Adaptation",
+            "Evolution"
+          ],
+          "answer": "Heredity"
+        },
+        {
+          "question": "Differences in characteristics among individuals of the same species are referred to as:",
+          "choices": [
+            "Variation",
+            "Heredity",
+            "Fertilization",
+            "Differentiation"
+          ],
+          "answer": "Variation"
+        },
+        {
+          "question": "Which of the following is an example of a qualitative trait in livestock?",
+          "choices": [
+            "Coat color",
+            "Body weight",
+            "Milk yield",
+            "Average daily gain"
+          ],
+          "answer": "Coat color"
+        },
+        {
+          "question": "Which of the following is an example of a quantitative trait in farm animals?",
+          "choices": [
+            "Milk production",
+            "Presence of horns",
+            "Coat color category",
+            "Blood group"
+          ],
+          "answer": "Milk production"
+        },
+        {
+          "question": "Which of the following factors contributes to phenotypic variation in livestock?",
+          "choices": [
+            "Genetic and environmental factors",
+            "Genetic factors only",
+            "Environmental factors only",
+            "Nutritional factors only"
+          ],
+          "answer": "Genetic and environmental factors"
+        },
+        {
+          "question": "Which of the following is primarily responsible for transmitting hereditary information from one generation to another?",
+          "choices": [
+            "DNA",
+            "Lipids",
+            "Carbohydrates",
+            "Vitamins"
+          ],
+          "answer": "DNA"
+        },
+        {
+          "question": "The science that studies the inheritance of traits and their variation in populations is called:",
+          "choices": [
+            "Genetics",
+            "Ecology",
+            "Taxonomy",
+            "Histology"
+          ],
+          "answer": "Genetics"
+        },
+        {
+          "question": "What is the complete meaning of DNA?",
+          "choices": [
+            "Deoxyribonucleic acid",
+            "Dinucleic acid",
+            "Deoxyribose nitrogen acid",
+            "Double nitrogen acid"
+          ],
+          "answer": "Deoxyribonucleic acid"
+        },
+        {
+          "question": "Where are chromosomes primarily located in animal cells?",
+          "choices": [
+            "Nucleus",
+            "Ribosome",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer": "Nucleus"
+        },
+        {
+          "question": "What is the characteristic structure of DNA?",
+          "choices": [
+            "Double helix",
+            "Single helix",
+            "Triple helix",
+            "Linear protein chain"
+          ],
+          "answer": "Double helix"
+        },
+        {
+          "question": "Which nitrogenous base is present in DNA but absent in RNA?",
+          "choices": [
+            "Thymine",
+            "Uracil",
+            "Adenine",
+            "Guanine"
+          ],
+          "answer": "Thymine"
+        },
+        {
+          "question": "Which nitrogenous base pairs with adenine in DNA?",
+          "choices": [
+            "Thymine",
+            "Guanine",
+            "Cytosine",
+            "Uracil"
+          ],
+          "answer": "Thymine"
+        },
+        {
+          "question": "Which nitrogenous base pairs with cytosine in DNA?",
+          "choices": [
+            "Guanine",
+            "Adenine",
+            "Thymine",
+            "Uracil"
+          ],
+          "answer": "Guanine"
+        },
+        {
+          "question": "The basic structural unit of DNA is called:",
+          "choices": [
+            "Nucleotide",
+            "Amino acid",
+            "Fatty acid",
+            "Monosaccharide"
+          ],
+          "answer": "Nucleotide"
+        },
+        {
+          "question": "Alternative forms of a particular gene are called:",
+          "choices": [
+            "Alleles",
+            "Chromatids",
+            "Centromeres",
+            "Ribosomes"
+          ],
+          "answer": "Alleles"
+        },
+        {
+          "question": "The specific position occupied by a gene on a chromosome is called:",
+          "choices": [
+            "Locus",
+            "Genome",
+            "Allele",
+            "Phenotype"
+          ],
+          "answer": "Locus"
+        },
+        {
+          "question": "How many chromosomes are normally present in the somatic cells of domestic cattle?",
+          "choices": [
+            "60",
+            "38",
+            "46",
+            "78"
+          ],
+          "answer": "60"
+        },
+        {
+          "question": "How many chromosomes are normally found in the somatic cells of domestic pigs?",
+          "choices": [
+            "38",
+            "40",
+            "60",
+            "78"
+          ],
+          "answer": "38"
+        },
+        {
+          "question": "What is the diploid chromosome number of domestic chickens?",
+          "choices": [
+            "78",
+            "46",
+            "60",
+            "64"
+          ],
+          "answer": "78"
+        },
+        {
+          "question": "What is the diploid chromosome number of domestic goats?",
+          "choices": [
+            "60",
+            "54",
+            "38",
+            "78"
+          ],
+          "answer": "60"
+        },
+        {
+          "question": "What is the chromosome number of swamp buffaloes?",
+          "choices": [
+            "48",
+            "46",
+            "50",
+            "60"
+          ],
+          "answer": "48"
+        },
+        {
+          "question": "What is the chromosome number of river buffaloes?",
+          "choices": [
+            "50",
+            "48",
+            "54",
+            "60"
+          ],
+          "answer": "50"
+        },
+        {
+          "question": "Which type of cell division reduces the chromosome number by half?",
+          "choices": [
+            "Meiosis",
+            "Mitosis",
+            "Binary fission",
+            "Budding"
+          ],
+          "answer": "Meiosis"
+        },
+        {
+          "question": "What type of cell division is responsible for growth and tissue repair?",
+          "choices": [
+            "Mitosis",
+            "Meiosis",
+            "Fertilization",
+            "Conjugation"
+          ],
+          "answer": "Mitosis"
+        },
+        {
+          "question": "An animal having two complete sets of chromosomes is described as:",
+          "choices": [
+            "Diploid",
+            "Haploid",
+            "Triploid",
+            "Tetraploid"
+          ],
+          "answer": "Diploid"
+        },
+        {
+          "question": "A gamete containing only one set of chromosomes is described as:",
+          "choices": [
+            "Haploid",
+            "Diploid",
+            "Triploid",
+            "Polyploid"
+          ],
+          "answer": "Haploid"
+        },
+        {
+          "question": "The exchange of genetic material between homologous chromosomes during meiosis is called:",
+          "choices": [
+            "Crossing over",
+            "Replication",
+            "Translation",
+            "Transcription"
+          ],
+          "answer": "Crossing over"
+        },
+        {
+          "question": "Which Mendelian law states that allele pairs separate during gamete formation?",
+          "choices": [
+            "Law of Segregation",
+            "Law of Independent Assortment",
+            "Law of Dominance",
+            "Law of Acquired Characteristics"
+          ],
+          "answer": "Law of Segregation"
+        },
+        {
+          "question": "The Law of Independent Assortment states that:",
+          "choices": [
+            "Alleles of different genes assort independently when the genes are unlinked",
+            "Dominant alleles always eliminate recessive alleles",
+            "Genes are never transmitted together",
+            "All offspring inherit identical chromosomes"
+          ],
+          "answer": "Alleles of different genes assort independently when the genes are unlinked"
+        },
+        {
+          "question": "In a monohybrid cross between two heterozygous individuals (Aa × Aa), what is the expected genotypic ratio?",
+          "choices": [
+            "1 AA : 2 Aa : 1 aa",
+            "3 AA : 1 aa",
+            "1 AA : 1 aa",
+            "9 AA : 3 Aa : 4 aa"
+          ],
+          "answer": "1 AA : 2 Aa : 1 aa"
+        },
+        {
+          "question": "What is the expected phenotypic ratio in a monohybrid cross involving complete dominance (Aa × Aa)?",
+          "choices": [
+            "3 : 1",
+            "1 : 2 : 1",
+            "1 : 1",
+            "9 : 3 : 3 : 1"
+          ],
+          "answer": "3 : 1"
+        },
+        {
+          "question": "If a homozygous dominant animal (AA) is crossed with a homozygous recessive animal (aa), what percentage of the offspring will be heterozygous?",
+          "choices": [
+            "100%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "answer": "100%"
+        },
+        {
+          "question": "In cattle, assume black coat color (B) is dominant over red coat color (b). What is the expected result of BB × bb?",
+          "choices": [
+            "100% black heterozygous offspring",
+            "100% red offspring",
+            "50% black and 50% red offspring",
+            "75% black and 25% red offspring"
+          ],
+          "answer": "100% black heterozygous offspring"
+        },
+        {
+          "question": "If two heterozygous black cattle are mated (Bb × Bb), what percentage of offspring is expected to have red coats?",
+          "choices": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "What is the expected phenotypic ratio of a dihybrid cross (AaBb × AaBb) when the genes assort independently and show complete dominance?",
+          "choices": [
+            "9 : 3 : 3 : 1",
+            "3 : 1",
+            "1 : 2 : 1",
+            "1 : 1 : 1 : 1"
+          ],
+          "answer": "9 : 3 : 3 : 1"
+        },
+        {
+          "question": "What type of cross is used to determine the unknown genotype of an individual showing a dominant phenotype?",
+          "choices": [
+            "Test cross",
+            "Reciprocal cross",
+            "Dihybrid cross",
+            "Random cross"
+          ],
+          "answer": "Test cross"
+        },
+        {
+          "question": "A heterozygous animal (Aa) is crossed with a homozygous recessive animal (aa). What is the expected genotypic ratio?",
+          "choices": [
+            "1 Aa : 1 aa",
+            "3 Aa : 1 aa",
+            "1 AA : 2 Aa : 1 aa",
+            "100% Aa"
+          ],
+          "answer": "1 Aa : 1 aa"
+        },
+        {
+          "question": "In a cross of Aa × Aa, what is the probability of obtaining a homozygous recessive offspring?",
+          "choices": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "In a cross of Aa × Aa, what is the probability of obtaining a heterozygous offspring?",
+          "choices": [
+            "50%",
+            "25%",
+            "75%",
+            "100%"
+          ],
+          "answer": "50%"
+        },
+        {
+          "question": "In a dihybrid cross AaBb × AaBb, what fraction of offspring is expected to show both recessive traits?",
+          "choices": [
+            "1/16",
+            "3/16",
+            "9/16",
+            "4/16"
+          ],
+          "answer": "1/16"
+        },
+        {
+          "question": "Which of the following crosses is considered a backcross?",
+          "choices": [
+            "F1 hybrid crossed with one of its parental types",
+            "Two F1 hybrids crossed together",
+            "Two unrelated purebred animals crossed",
+            "Two homozygous recessive animals crossed"
+          ],
+          "answer": "F1 hybrid crossed with one of its parental types"
+        },
+        {
+          "question": "In a species where males are XY and females are XX, what determines the chromosomal sex of the offspring?",
+          "choices": [
+            "The sex chromosome contributed by the male parent",
+            "The sex chromosome contributed by the female parent",
+            "The age of the female parent",
+            "The body weight of the male parent"
+          ],
+          "answer": "The sex chromosome contributed by the male parent"
+        },
+        {
+          "question": "What type of inheritance occurs when the heterozygote expresses an intermediate phenotype between the two homozygotes?",
+          "choices": [
+            "Incomplete dominance",
+            "Complete dominance",
+            "Codominance",
+            "Sex-linked inheritance"
+          ],
+          "answer": "Incomplete dominance"
+        },
+        {
+          "question": "In Shorthorn cattle, roan coat color results from the expression of both red and white hairs. This is an example of:",
+          "choices": [
+            "Codominance",
+            "Complete dominance",
+            "Incomplete dominance",
+            "Recessive inheritance"
+          ],
+          "answer": "Codominance"
+        },
+        {
+          "question": "Which inheritance pattern occurs when both alleles are fully expressed in the heterozygous individual?",
+          "choices": [
+            "Codominance",
+            "Complete dominance",
+            "Incomplete dominance",
+            "Epistasis"
+          ],
+          "answer": "Codominance"
+        },
+        {
+          "question": "A cross between red and white cattle produces pink offspring. This illustrates:",
+          "choices": [
+            "Incomplete dominance",
+            "Codominance",
+            "Complete dominance",
+            "Sex-linked inheritance"
+          ],
+          "answer": "Incomplete dominance"
+        },
+        {
+          "question": "What is multiple allelism?",
+          "choices": [
+            "The existence of more than two alternative alleles for a gene within a population",
+            "The presence of multiple genes on one chromosome",
+            "The inheritance of only one allele",
+            "The absence of genetic variation"
+          ],
+          "answer": "The existence of more than two alternative alleles for a gene within a population"
+        },
+        {
+          "question": "Which of the following is a classic example of multiple alleles?",
+          "choices": [
+            "ABO blood group system",
+            "Mendelian pea plant height",
+            "Simple dominant hornlessness",
+            "Sex determination in cattle"
+          ],
+          "answer": "ABO blood group system"
+        },
+        {
+          "question": "What is epistasis?",
+          "choices": [
+            "Interaction in which one gene affects or masks the expression of another gene at a different locus",
+            "Separation of alleles during meiosis",
+            "Exchange of genetic material between chromosomes",
+            "Expression of only one allele in a heterozygote"
+          ],
+          "answer": "Interaction in which one gene affects or masks the expression of another gene at a different locus"
+        },
+        {
+          "question": "What is pleiotropy?",
+          "choices": [
+            "One gene influences multiple phenotypic traits",
+            "Multiple genes control only one trait",
+            "One chromosome contains several centromeres",
+            "Two alleles always produce identical phenotypes"
+          ],
+          "answer": "One gene influences multiple phenotypic traits"
+        },
+        {
+          "question": "What is polygenic inheritance?",
+          "choices": [
+            "A trait controlled by several genes",
+            "A trait controlled by only one allele",
+            "A trait controlled exclusively by the environment",
+            "A trait inherited only through the mother"
+          ],
+          "answer": "A trait controlled by several genes"
+        },
+        {
+          "question": "Which of the following is an example of a polygenic trait in livestock?",
+          "choices": [
+            "Body weight",
+            "A simple single-gene coat color trait",
+            "A single-gene recessive disorder",
+            "A simple blood group allele"
+          ],
+          "answer": "Body weight"
+        },
+        {
+          "question": "What is sex-linked inheritance?",
+          "choices": [
+            "Inheritance of traits controlled by genes located on sex chromosomes",
+            "Inheritance of traits controlled only by autosomes",
+            "Inheritance of traits transmitted exclusively by females",
+            "Inheritance of traits that are not affected by genes"
+          ],
+          "answer": "Inheritance of traits controlled by genes located on sex chromosomes"
+        },
+        {
+          "question": "What is a lethal allele?",
+          "choices": [
+            "An allele that can cause death in a particular genotype",
+            "An allele that always improves productivity",
+            "An allele that prevents reproduction in every carrier",
+            "An allele that cannot be inherited"
+          ],
+          "answer": "An allele that can cause death in a particular genotype"
+        },
+        {
+          "question": "What is the term for a trait controlled by genes located on the same chromosome?",
+          "choices": [
+            "Linked trait",
+            "Independent trait",
+            "Acquired trait",
+            "Environmental trait"
+          ],
+          "answer": "Linked trait"
+        },
+        {
+          "question": "What is the primary consequence of crossing over during meiosis?",
+          "choices": [
+            "Formation of new combinations of alleles",
+            "Reduction of gene number",
+            "Elimination of all recessive alleles",
+            "Prevention of fertilization"
+          ],
+          "answer": "Formation of new combinations of alleles"
+        },
+        {
+          "question": "What is the term for the interaction of several genes affecting a single trait?",
+          "choices": [
+            "Polygenic inheritance",
+            "Pleiotropy",
+            "Complete dominance",
+            "Codominance"
+          ],
+          "answer": "Polygenic inheritance"
+        },
+        {
+          "question": "What is genotype?",
+          "choices": [
+            "The genetic constitution of an individual",
+            "The observable appearance of an individual",
+            "The environmental condition of an individual",
+            "The nutritional status of an individual"
+          ],
+          "answer": "The genetic constitution of an individual"
+        },
+        {
+          "question": "What is phenotype?",
+          "choices": [
+            "The observable characteristics resulting from genetic and environmental influences",
+            "The complete genetic constitution only",
+            "The chromosome number only",
+            "The DNA sequence without gene expression"
+          ],
+          "answer": "The observable characteristics resulting from genetic and environmental influences"
+        },
+        {
+          "question": "Which of the following represents a genotype?",
+          "choices": [
+            "Aa",
+            "Black coat",
+            "High milk production",
+            "Large body size"
+          ],
+          "answer": "Aa"
+        },
+        {
+          "question": "Which of the following represents a phenotype?",
+          "choices": [
+            "White coat color",
+            "BB",
+            "Aa",
+            "bb"
+          ],
+          "answer": "White coat color"
+        },
+        {
+          "question": "An individual possessing two identical alleles for a particular gene is called:",
+          "choices": [
+            "Homozygous",
+            "Heterozygous",
+            "Hemizygous",
+            "Polygenic"
+          ],
+          "answer": "Homozygous"
+        },
+        {
+          "question": "An animal possessing two different alleles for a particular gene is called:",
+          "choices": [
+            "Heterozygous",
+            "Homozygous",
+            "Haploid",
+            "Polyploid"
+          ],
+          "answer": "Heterozygous"
+        },
+        {
+          "question": "Which genotype represents a homozygous dominant individual?",
+          "choices": [
+            "AA",
+            "Aa",
+            "aa",
+            "A"
+          ],
+          "answer": "AA"
+        },
+        {
+          "question": "Which genotype represents a homozygous recessive individual?",
+          "choices": [
+            "aa",
+            "AA",
+            "Aa",
+            "A"
+          ],
+          "answer": "aa"
+        },
+        {
+          "question": "Two animals possess the same dominant phenotype but different genotypes. Which combination is possible?",
+          "choices": [
+            "AA and Aa",
+            "AA and aa",
+            "Aa and aa",
+            "aa and BB"
+          ],
+          "answer": "AA and Aa"
+        },
+        {
+          "question": "Which equation best represents the relationship between phenotype, genotype and environment?",
+          "choices": [
+            "P = G + E",
+            "P = G - E",
+            "G = P + E",
+            "E = P × G"
+          ],
+          "answer": "P = G + E"
+        },
+        {
+          "question": "A dominant allele is one that:",
+          "choices": [
+            "Is expressed in a heterozygote under complete dominance",
+            "Is expressed only in the homozygous condition",
+            "Is always harmful to the animal",
+            "Cannot be passed to offspring"
+          ],
+          "answer": "Is expressed in a heterozygote under complete dominance"
+        },
+        {
+          "question": "A recessive allele is generally expressed in the phenotype when:",
+          "choices": [
+            "Present in the homozygous recessive condition under complete dominance",
+            "Present with a dominant allele",
+            "Present in only one chromosome of a normal diploid individual",
+            "Combined with any dominant allele"
+          ],
+          "answer": "Present in the homozygous recessive condition under complete dominance"
+        },
+        {
+          "question": "In cattle, assume hornlessness (P) is dominant over horned condition (p). What is the genotype of a horned animal?",
+          "choices": [
+            "pp",
+            "PP",
+            "Pp",
+            "P"
+          ],
+          "answer": "pp"
+        },
+        {
+          "question": "A heterozygous hornless bull (Pp) is mated with a horned cow (pp). What percentage of the offspring is expected to be horned?",
+          "choices": [
+            "50%",
+            "25%",
+            "75%",
+            "100%"
+          ],
+          "answer": "50%"
+        },
+        {
+          "question": "Two heterozygous carriers of a recessive genetic disorder are mated. What is the probability that their offspring will be affected?",
+          "choices": [
+            "25%",
+            "0%",
+            "50%",
+            "100%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "What is a carrier of a recessive genetic condition?",
+          "choices": [
+            "An individual possessing one recessive allele without expressing the condition under complete dominance",
+            "An individual possessing two dominant alleles",
+            "An individual lacking recessive alleles",
+            "An individual unable to reproduce"
+          ],
+          "answer": "An individual possessing one recessive allele without expressing the condition under complete dominance"
+        },
+        {
+          "question": "If a heterozygous animal is crossed with a homozygous recessive animal, what percentage of offspring will express the recessive phenotype?",
+          "choices": [
+            "50%",
+            "25%",
+            "75%",
+            "100%"
+          ],
+          "answer": "50%"
+        },
+        {
+          "question": "What is the probability of obtaining a dominant phenotype from a cross of Aa × Aa under complete dominance?",
+          "choices": [
+            "75%",
+            "25%",
+            "50%",
+            "100%"
+          ],
+          "answer": "75%"
+        },
+        {
+          "question": "What is the probability of obtaining a homozygous dominant offspring from Aa × Aa?",
+          "choices": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "In livestock genetics, why is identifying recessive genetic disorders important?",
+          "choices": [
+            "To prevent affected offspring through appropriate breeding decisions",
+            "To increase the frequency of harmful alleles",
+            "To eliminate all genetic variation",
+            "To ensure that all offspring are heterozygous"
+          ],
+          "answer": "To prevent affected offspring through appropriate breeding decisions"
+        },
+        {
+          "question": "What is heritability in animal breeding?",
+          "choices": [
+            "The proportion of phenotypic variance attributable to genetic variance in a population",
+            "The percentage of animals that survive to maturity",
+            "The percentage of offspring produced by a sire",
+            "The proportion of animals having identical phenotypes"
+          ],
+          "answer": "The proportion of phenotypic variance attributable to genetic variance in a population"
+        },
+        {
+          "question": "Which symbol is used to represent narrow-sense heritability?",
+          "choices": [
+            "h²",
+            "H",
+            "G",
+            "V"
+          ],
+          "answer": "h²"
+        },
+        {
+          "question": "Which component of genetic variance is considered in narrow-sense heritability?",
+          "choices": [
+            "Additive genetic variance",
+            "Dominance variance only",
+            "Epistatic variance only",
+            "Environmental variance"
+          ],
+          "answer": "Additive genetic variance"
+        },
+        {
+          "question": "What is the formula for narrow-sense heritability?",
+          "choices": [
+            "h² = VA / VP",
+            "h² = VP / VA",
+            "h² = VE / VP",
+            "h² = VD / VP"
+          ],
+          "answer": "h² = VA / VP"
+        },
+        {
+          "question": "Broad-sense heritability includes:",
+          "choices": [
+            "Additive, dominance and epistatic genetic variance",
+            "Environmental variance only",
+            "Additive genetic variance only",
+            "Dominance variance only"
+          ],
+          "answer": "Additive, dominance and epistatic genetic variance"
+        },
+        {
+          "question": "Which of the following traits generally has relatively high heritability in livestock?",
+          "choices": [
+            "Carcass composition",
+            "Fertility",
+            "Reproductive efficiency",
+            "Survival under variable environmental conditions"
+          ],
+          "answer": "Carcass composition"
+        },
+        {
+          "question": "Which of the following traits generally has relatively low heritability?",
+          "choices": [
+            "Fertility",
+            "Carcass fat thickness",
+            "Muscle conformation",
+            "Some carcass composition traits"
+          ],
+          "answer": "Fertility"
+        },
+        {
+          "question": "A heritability estimate of 0.40 indicates that:",
+          "choices": [
+            "40% of the phenotypic variance in the studied population is attributable to additive genetic variance",
+            "40% of individual traits are inherited from the sire",
+            "40% of animals will reproduce successfully",
+            "40% of offspring will express dominant characteristics"
+          ],
+          "answer": "40% of the phenotypic variance in the studied population is attributable to additive genetic variance"
+        },
+        {
+          "question": "What does a high heritability estimate indicate?",
+          "choices": [
+            "Genetic differences account for a relatively large proportion of phenotypic variation",
+            "Environmental factors have no influence",
+            "All animals possess the same genotype",
+            "The trait cannot be improved through selection"
+          ],
+          "answer": "Genetic differences account for a relatively large proportion of phenotypic variation"
+        },
+        {
+          "question": "Which component of phenotypic variance represents variation caused by environmental factors?",
+          "choices": [
+            "Environmental variance",
+            "Additive genetic variance",
+            "Dominance variance",
+            "Epistatic variance"
+          ],
+          "answer": "Environmental variance"
+        },
+        {
+          "question": "What is the main objective of genetic improvement in livestock?",
+          "choices": [
+            "To increase the genetic merit of animals for economically important traits",
+            "To make all animals physically identical",
+            "To eliminate the need for proper feeding",
+            "To eliminate environmental influences completely"
+          ],
+          "answer": "To increase the genetic merit of animals for economically important traits"
+        },
+        {
+          "question": "Which equation is used to estimate the expected response to selection per generation?",
+          "choices": [
+            "R = h² × S",
+            "R = h² + S",
+            "R = S / h²",
+            "R = h² × VP"
+          ],
+          "answer": "R = h² × S"
+        },
+        {
+          "question": "In the breeder's equation R = h²S, what does S represent?",
+          "choices": [
+            "Selection differential",
+            "Selection intensity",
+            "Survival rate",
+            "Environmental variance"
+          ],
+          "answer": "Selection differential"
+        },
+        {
+          "question": "A cattle population has a heritability of 0.40 for body weight and a selection differential of 5 kg. What is the expected genetic response to selection?",
+          "choices": [
+            "2 kg",
+            "1 kg",
+            "5 kg",
+            "10 kg"
+          ],
+          "answer": "2 kg"
+        },
+        {
+          "question": "Which trait is commonly targeted for genetic improvement in dairy cattle?",
+          "choices": [
+            "Milk yield",
+            "Tail length",
+            "Ear size",
+            "Horn curvature"
+          ],
+          "answer": "Milk yield"
+        },
+        {
+          "question": "Which trait is particularly important in selecting beef cattle for meat production?",
+          "choices": [
+            "Average daily gain",
+            "Egg production",
+            "Wool production",
+            "Milk fat percentage"
+          ],
+          "answer": "Average daily gain"
+        },
+        {
+          "question": "What is the main advantage of selecting animals with superior breeding values?",
+          "choices": [
+            "They are expected to transmit superior additive genetic merit to their offspring",
+            "They guarantee that every offspring will have an identical phenotype",
+            "They eliminate all environmental variation",
+            "They remove the need for reproductive management"
+          ],
+          "answer": "They are expected to transmit superior additive genetic merit to their offspring"
+        },
+        {
+          "question": "What is the expected response to selection if heritability is zero?",
+          "choices": [
+            "No response through selection for additive genetic differences in that population and environment",
+            "Maximum genetic improvement",
+            "Complete elimination of recessive genes",
+            "All offspring become homozygous dominant"
+          ],
+          "answer": "No response through selection for additive genetic differences in that population and environment"
+        },
+        {
+          "question": "Which genetic improvement strategy is particularly appropriate for improving Philippine native livestock?",
+          "choices": [
+            "Improving economically important traits while maintaining adaptation to local environmental conditions",
+            "Eliminating all locally adapted genetic characteristics",
+            "Selecting animals exclusively based on coat color",
+            "Disregarding disease resistance and environmental adaptation"
+          ],
+          "answer": "Improving economically important traits while maintaining adaptation to local environmental conditions"
+        },
+        {
+          "question": "A livestock raiser wants to increase milk production in succeeding generations. Which practice is most appropriate?",
+          "choices": [
+            "Select and mate animals with superior genetic merit for milk production",
+            "Select animals based exclusively on coat color",
+            "Mate animals randomly without performance records",
+            "Select animals solely based on feed consumption"
+          ],
+          "answer": "Select and mate animals with superior genetic merit for milk production"
+        }
+      ]
+    },
+    {
+      "title": "Part 2. Animal Breeding",
+      "description": "This examination covers the fundamental principles of Animal Breeding, including breeding objectives, selection methods, individual, family and progeny selection, inbreeding and outbreeding, crossbreeding, grading up, purebreeding, linebreeding, and heterosis or hybrid vigor. It also focuses on different breeding systems and their practical applications in improving the genetic quality, productivity, reproductive performance, and adaptability of livestock.",
+      "questions": [
+        {
+          "question": "What is the primary objective of animal breeding?",
+          "choices": [
+            "To improve the genetic quality and productivity of farm animals",
+            "To increase the number of animals regardless of quality",
+            "To eliminate all environmental influences",
+            "To produce animals with identical physical appearances"
+          ],
+          "answer": "To improve the genetic quality and productivity of farm animals"
+        },
+        {
+          "question": "Animal breeding is primarily concerned with:",
+          "choices": [
+            "The selection and mating of animals to improve desirable inherited traits",
+            "The feeding and nutrition of livestock",
+            "The prevention and treatment of animal diseases",
+            "The construction of livestock housing facilities"
+          ],
+          "answer": "The selection and mating of animals to improve desirable inherited traits"
+        },
+        {
+          "question": "Which of the following is an economically important trait in dairy cattle breeding?",
+          "choices": [
+            "Milk production",
+            "Horn length",
+            "Ear shape",
+            "Tail length"
+          ],
+          "answer": "Milk production"
+        },
+        {
+          "question": "Which characteristic is most desirable when selecting beef cattle for meat production?",
+          "choices": [
+            "High growth rate and desirable carcass quality",
+            "Low body weight at maturity",
+            "Poor feed conversion efficiency",
+            "Delayed sexual maturity"
+          ],
+          "answer": "High growth rate and desirable carcass quality"
+        },
+        {
+          "question": "What is the ultimate goal of a livestock improvement program?",
+          "choices": [
+            "To produce animals with superior genetic merit for economically important traits",
+            "To produce animals with maximum body size regardless of efficiency",
+            "To eliminate all local livestock breeds",
+            "To increase the cost of animal production"
+          ],
+          "answer": "To produce animals with superior genetic merit for economically important traits"
+        },
+        {
+          "question": "Which of the following is an important breeding objective for commercial poultry?",
+          "choices": [
+            "High egg production and good feed efficiency",
+            "Low egg production",
+            "Poor hatchability",
+            "Slow growth and development"
+          ],
+          "answer": "High egg production and good feed efficiency"
+        },
+        {
+          "question": "Which trait is commonly considered in selecting replacement gilts for breeding?",
+          "choices": [
+            "Reproductive performance and structural soundness",
+            "Coat color alone",
+            "Ear length alone",
+            "Tail length alone"
+          ],
+          "answer": "Reproductive performance and structural soundness"
+        },
+        {
+          "question": "What is the main purpose of maintaining breeding records in livestock production?",
+          "choices": [
+            "To evaluate animal performance and make informed breeding decisions",
+            "To determine the amount of rainfall",
+            "To calculate the cost of farm buildings only",
+            "To identify animals based exclusively on appearance"
+          ],
+          "answer": "To evaluate animal performance and make informed breeding decisions"
+        },
+        {
+          "question": "Which of the following is considered a desirable reproductive trait in breeding animals?",
+          "choices": [
+            "High fertility",
+            "Low conception rate",
+            "High incidence of reproductive disorders",
+            "Delayed puberty"
+          ],
+          "answer": "High fertility"
+        },
+        {
+          "question": "Which of the following is a major consideration in selecting breeding animals for tropical production systems such as those in the Philippines?",
+          "choices": [
+            "Adaptability to local climate and resistance to prevalent diseases",
+            "Coat color alone",
+            "Maximum body size regardless of maintenance requirements",
+            "Elimination of all locally adapted characteristics"
+          ],
+          "answer": "Adaptability to local climate and resistance to prevalent diseases"
+        },
+        {
+          "question": "What is selection in animal breeding?",
+          "choices": [
+            "Choosing animals with desirable characteristics to become parents of the next generation",
+            "Randomly mating all animals",
+            "Feeding animals according to their body weight",
+            "Separating animals according to age only"
+          ],
+          "answer": "Choosing animals with desirable characteristics to become parents of the next generation"
+        },
+        {
+          "question": "What type of selection is based on an animal's own performance?",
+          "choices": [
+            "Individual selection",
+            "Family selection",
+            "Progeny selection",
+            "Reciprocal selection"
+          ],
+          "answer": "Individual selection"
+        },
+        {
+          "question": "Which selection method evaluates an animal based on the performance of its relatives?",
+          "choices": [
+            "Family selection",
+            "Individual selection",
+            "Mass selection based only on appearance",
+            "Random selection"
+          ],
+          "answer": "Family selection"
+        },
+        {
+          "question": "What is progeny testing?",
+          "choices": [
+            "Evaluating a breeding animal based on the performance of its offspring",
+            "Evaluating an animal based only on its body weight",
+            "Selecting animals based on coat color",
+            "Testing the feed quality of offspring"
+          ],
+          "answer": "Evaluating a breeding animal based on the performance of its offspring"
+        },
+        {
+          "question": "Which selection method is particularly useful for evaluating the genetic merit of dairy bulls for milk production?",
+          "choices": [
+            "Progeny testing",
+            "Individual selection based on the bull's milk yield",
+            "Selection based on coat color",
+            "Selection based on body length alone"
+          ],
+          "answer": "Progeny testing"
+        },
+        {
+          "question": "What is mass selection?",
+          "choices": [
+            "Selecting animals based on their own observable performance",
+            "Selecting animals based exclusively on pedigree",
+            "Selecting animals based on offspring performance only",
+            "Selecting animals through random mating"
+          ],
+          "answer": "Selecting animals based on their own observable performance"
+        },
+        {
+          "question": "Which selection method is most appropriate when the trait cannot be measured directly in the candidate animal but can be evaluated in its relatives?",
+          "choices": [
+            "Family selection",
+            "Individual selection",
+            "Random selection",
+            "Phenotypic selection only"
+          ],
+          "answer": "Family selection"
+        },
+        {
+          "question": "What is pedigree selection?",
+          "choices": [
+            "Selecting animals based on the performance and ancestry of their relatives",
+            "Selecting animals based only on their body weight",
+            "Selecting animals based only on feed intake",
+            "Selecting animals without considering ancestry"
+          ],
+          "answer": "Selecting animals based on the performance and ancestry of their relatives"
+        },
+        {
+          "question": "Which of the following is a major limitation of individual selection for traits with low heritability?",
+          "choices": [
+            "Environmental effects may strongly influence the observed performance",
+            "Individual performance is always genetically identical",
+            "Low-heritability traits cannot be inherited",
+            "It automatically eliminates recessive genes"
+          ],
+          "answer": "Environmental effects may strongly influence the observed performance"
+        },
+        {
+          "question": "Which selection method provides information about the transmitting ability of a sire through the performance of its offspring?",
+          "choices": [
+            "Progeny testing",
+            "Individual selection",
+            "Visual appraisal",
+            "Random selection"
+          ],
+          "answer": "Progeny testing"
+        },
+        {
+          "question": "What is the purpose of selecting breeding animals based on estimated breeding values (EBVs)?",
+          "choices": [
+            "To estimate their genetic merit for transmitting additive genetic superiority",
+            "To determine their exact environmental requirements",
+            "To measure their daily feed intake only",
+            "To identify their physical appearance"
+          ],
+          "answer": "To estimate their genetic merit for transmitting additive genetic superiority"
+        },
+        {
+          "question": "Which of the following is generally the most reliable basis for selecting animals for highly heritable traits?",
+          "choices": [
+            "Individual performance records",
+            "Coat color alone",
+            "Age of the animal only",
+            "Random selection"
+          ],
+          "answer": "Individual performance records"
+        },
+        {
+          "question": "What is selection intensity?",
+          "choices": [
+            "The degree of superiority of selected parents over the population average",
+            "The total number of animals in a herd",
+            "The average age of breeding animals",
+            "The percentage of animals that become pregnant"
+          ],
+          "answer": "The degree of superiority of selected parents over the population average"
+        },
+        {
+          "question": "What is the selection differential?",
+          "choices": [
+            "The difference between the mean performance of selected parents and the population mean",
+            "The difference between male and female chromosome numbers",
+            "The difference between birth weight and weaning age",
+            "The difference between feed intake and water consumption"
+          ],
+          "answer": "The difference between the mean performance of selected parents and the population mean"
+        },
+        {
+          "question": "Which of the following practices increases selection intensity?",
+          "choices": [
+            "Selecting a smaller proportion of superior animals as parents",
+            "Selecting all animals regardless of performance",
+            "Randomly mating all available animals",
+            "Selecting animals based only on age"
+          ],
+          "answer": "Selecting a smaller proportion of superior animals as parents"
+        },
+        {
+          "question": "A farmer selects replacement heifers based on their own weaning weights. What selection method is being applied?",
+          "choices": [
+            "Individual selection",
+            "Family selection",
+            "Progeny selection",
+            "Reciprocal selection"
+          ],
+          "answer": "Individual selection"
+        },
+        {
+          "question": "A breeder selects a young bull based on the average performance of its full-sib brothers and sisters. What method is used?",
+          "choices": [
+            "Family selection",
+            "Individual selection",
+            "Progeny testing",
+            "Random selection"
+          ],
+          "answer": "Family selection"
+        },
+        {
+          "question": "A dairy organization evaluates a bull by recording the milk production of its daughters. This is an example of:",
+          "choices": [
+            "Progeny testing",
+            "Individual selection",
+            "Mass selection",
+            "Pedigree selection only"
+          ],
+          "answer": "Progeny testing"
+        },
+        {
+          "question": "Which of the following is an advantage of progeny testing?",
+          "choices": [
+            "It provides information about the genetic merit of a parent through offspring performance",
+            "It eliminates the need for breeding records",
+            "It guarantees that all offspring will be identical",
+            "It measures only environmental influences"
+          ],
+          "answer": "It provides information about the genetic merit of a parent through offspring performance"
+        },
+        {
+          "question": "What is a major disadvantage of progeny testing?",
+          "choices": [
+            "It requires considerable time, cost and offspring records",
+            "It does not require offspring",
+            "It cannot evaluate breeding animals",
+            "It eliminates genetic variation"
+          ],
+          "answer": "It requires considerable time, cost and offspring records"
+        },
+        {
+          "question": "Which method is most useful in selecting breeding animals for traits expressed only in one sex, such as milk production?",
+          "choices": [
+            "Progeny testing",
+            "Individual selection of males based on milk yield",
+            "Selection based on coat color",
+            "Random selection"
+          ],
+          "answer": "Progeny testing"
+        },
+        {
+          "question": "What is the main purpose of family selection?",
+          "choices": [
+            "To use information from relatives to improve selection accuracy",
+            "To increase the number of unrelated animals",
+            "To eliminate pedigree information",
+            "To select animals based only on body color"
+          ],
+          "answer": "To use information from relatives to improve selection accuracy"
+        },
+        {
+          "question": "When selection is based on an animal's own phenotype, what is being evaluated?",
+          "choices": [
+            "Its observable performance",
+            "Its offspring's performance only",
+            "Its parents' performance only",
+            "Its chromosome number only"
+          ],
+          "answer": "Its observable performance"
+        },
+        {
+          "question": "Which of the following is a disadvantage of selecting animals exclusively through pedigree information?",
+          "choices": [
+            "Pedigree records do not guarantee superior actual performance",
+            "Pedigrees always eliminate environmental effects",
+            "Pedigrees provide no information about ancestry",
+            "Pedigree selection prevents inheritance"
+          ],
+          "answer": "Pedigree records do not guarantee superior actual performance"
+        },
+        {
+          "question": "Which selection method is particularly valuable for evaluating traits that are expressed after slaughter?",
+          "choices": [
+            "Progeny testing or selection using relatives' carcass records",
+            "Individual selection based on coat color",
+            "Selection based only on birth weight",
+            "Selection based on horn shape"
+          ],
+          "answer": "Progeny testing or selection using relatives' carcass records"
+        },
+        {
+          "question": "What is inbreeding?",
+          "choices": [
+            "Mating of animals that are more closely related than the average relationship within the population",
+            "Mating of unrelated animals from different breeds",
+            "Mating of animals from unrelated species",
+            "Random mating without considering ancestry"
+          ],
+          "answer": "Mating of animals that are more closely related than the average relationship within the population"
+        },
+        {
+          "question": "What is the primary genetic effect of inbreeding?",
+          "choices": [
+            "Increased homozygosity",
+            "Increased heterozygosity in every mating",
+            "Elimination of all recessive alleles",
+            "Increased chromosome number"
+          ],
+          "answer": "Increased homozygosity"
+        },
+        {
+          "question": "What is inbreeding depression?",
+          "choices": [
+            "Reduction in performance caused by increased homozygosity of unfavorable recessive alleles and loss of heterozygosity",
+            "Improvement in fertility due to random mating",
+            "Increase in hybrid vigor",
+            "Increase in environmental adaptability in every generation"
+          ],
+          "answer": "Reduction in performance caused by increased homozygosity of unfavorable recessive alleles and loss of heterozygosity"
+        },
+        {
+          "question": "Which of the following traits is particularly susceptible to inbreeding depression?",
+          "choices": [
+            "Fertility",
+            "Coat color",
+            "Horn shape",
+            "Ear length"
+          ],
+          "answer": "Fertility"
+        },
+        {
+          "question": "What is linebreeding?",
+          "choices": [
+            "A form of inbreeding designed to maintain a relatively close relationship to a desirable ancestor",
+            "Mating animals from unrelated breeds",
+            "Mating animals without pedigree records",
+            "Crossing two unrelated species"
+          ],
+          "answer": "A form of inbreeding designed to maintain a relatively close relationship to a desirable ancestor"
+        },
+        {
+          "question": "What is the main objective of linebreeding?",
+          "choices": [
+            "To concentrate the genes of a superior ancestor while controlling the degree of inbreeding",
+            "To eliminate all desirable genes",
+            "To produce maximum genetic diversity in every mating",
+            "To prevent inheritance of parental characteristics"
+          ],
+          "answer": "To concentrate the genes of a superior ancestor while controlling the degree of inbreeding"
+        },
+        {
+          "question": "Which mating is an example of close inbreeding?",
+          "choices": [
+            "Full brother mated to full sister",
+            "Unrelated bull mated to an unrelated cow",
+            "Animals from two different breeds mated together",
+            "Two unrelated animals from different herds mated together"
+          ],
+          "answer": "Full brother mated to full sister"
+        },
+        {
+          "question": "What is outbreeding?",
+          "choices": [
+            "Mating of animals that are less closely related than the average relationship within the population",
+            "Mating of close relatives",
+            "Mating of full siblings",
+            "Mating of parent and offspring"
+          ],
+          "answer": "Mating of animals that are less closely related than the average relationship within the population"
+        },
+        {
+          "question": "What is outcrossing?",
+          "choices": [
+            "Mating unrelated animals within the same breed",
+            "Mating closely related animals within the same family",
+            "Mating animals from different species",
+            "Mating parent and offspring"
+          ],
+          "answer": "Mating unrelated animals within the same breed"
+        },
+        {
+          "question": "What is the major advantage of outcrossing?",
+          "choices": [
+            "It can reduce inbreeding and restore heterozygosity",
+            "It always increases homozygosity",
+            "It eliminates all genetic variation",
+            "It guarantees purebred offspring from different species"
+          ],
+          "answer": "It can reduce inbreeding and restore heterozygosity"
+        },
+        {
+          "question": "What is the coefficient of inbreeding?",
+          "choices": [
+            "The probability that two alleles at a locus are identical by descent",
+            "The percentage of animals showing dominant traits",
+            "The proportion of animals that are pregnant",
+            "The percentage of offspring that survive"
+          ],
+          "answer": "The probability that two alleles at a locus are identical by descent"
+        },
+        {
+          "question": "What is the expected inbreeding coefficient of offspring from a mating between a parent and its offspring, assuming unrelated and non-inbred founders?",
+          "choices": [
+            "25%",
+            "6.25%",
+            "12.5%",
+            "50%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "What is the expected inbreeding coefficient of offspring from a mating between full siblings whose parents are unrelated and non-inbred?",
+          "choices": [
+            "25%",
+            "6.25%",
+            "12.5%",
+            "50%"
+          ],
+          "answer": "25%"
+        },
+        {
+          "question": "Which practice is recommended to control excessive inbreeding in a livestock herd?",
+          "choices": [
+            "Maintain accurate pedigree records and use unrelated breeding animals when appropriate",
+            "Continuously mate close relatives",
+            "Ignore the ancestry of breeding animals",
+            "Use only one sire for all generations without monitoring relationships"
+          ],
+          "answer": "Maintain accurate pedigree records and use unrelated breeding animals when appropriate"
+        },
+        {
+          "question": "Which of the following is a possible consequence of excessive inbreeding?",
+          "choices": [
+            "Reduced fertility and increased expression of harmful recessive traits",
+            "Guaranteed improvement in all production traits",
+            "Complete elimination of genetic disorders",
+            "Increased heterosis in every generation"
+          ],
+          "answer": "Reduced fertility and increased expression of harmful recessive traits"
+        },
+        {
+          "question": "What is crossbreeding?",
+          "choices": [
+            "Mating animals belonging to different breeds of the same species",
+            "Mating animals of the same pure breed",
+            "Mating full siblings",
+            "Mating animals belonging to different species"
+          ],
+          "answer": "Mating animals belonging to different breeds of the same species"
+        },
+        {
+          "question": "What is the main objective of crossbreeding in livestock production?",
+          "choices": [
+            "To combine desirable breed characteristics and utilize heterosis",
+            "To increase inbreeding depression",
+            "To eliminate all genetic variation",
+            "To produce genetically identical offspring"
+          ],
+          "answer": "To combine desirable breed characteristics and utilize heterosis"
+        },
+        {
+          "question": "A purebred Angus bull is mated with a purebred Brahman cow. What is the expected breed composition of their F1 offspring?",
+          "choices": [
+            "50% Angus and 50% Brahman",
+            "75% Angus and 25% Brahman",
+            "25% Angus and 75% Brahman",
+            "100% Angus"
+          ],
+          "answer": "50% Angus and 50% Brahman"
+        },
+        {
+          "question": "What is grading up?",
+          "choices": [
+            "Repeatedly mating crossbred or native females to purebred sires of a desired breed",
+            "Repeatedly mating full siblings",
+            "Mating animals from unrelated species",
+            "Randomly mating animals from different breeds"
+          ],
+          "answer": "Repeatedly mating crossbred or native females to purebred sires of a desired breed"
+        },
+        {
+          "question": "In grading up, what is the expected percentage of the desired breed in the offspring after the first generation when a purebred sire is mated with a native female?",
+          "choices": [
+            "50%",
+            "25%",
+            "75%",
+            "100%"
+          ],
+          "answer": "50%"
+        },
+        {
+          "question": "If a 50% upgraded female is mated to a purebred sire of the same desired breed, what is the expected breed composition of the offspring?",
+          "choices": [
+            "75%",
+            "50%",
+            "25%",
+            "100%"
+          ],
+          "answer": "75%"
+        },
+        {
+          "question": "After the third successive mating to purebred sires of the desired breed, beginning with a native female, what is the expected breed composition of the offspring?",
+          "choices": [
+            "87.5%",
+            "75%",
+            "93.75%",
+            "50%"
+          ],
+          "answer": "87.5%"
+        },
+        {
+          "question": "After the fourth successive mating to purebred sires of the desired breed, beginning with a native female, what is the expected percentage of the desired breed?",
+          "choices": [
+            "93.75%",
+            "87.5%",
+            "75%",
+            "100%"
+          ],
+          "answer": "93.75%"
+        },
+        {
+          "question": "Which crossbreeding system uses two breeds and continuously produces replacement females from the crossbred population?",
+          "choices": [
+            "Two-breed rotational crossbreeding",
+            "Purebreeding",
+            "Linebreeding",
+            "Close inbreeding"
+          ],
+          "answer": "Two-breed rotational crossbreeding"
+        },
+        {
+          "question": "Which breeding system involves mating animals of two different breeds to produce a first-generation hybrid?",
+          "choices": [
+            "Two-breed cross",
+            "Purebreeding",
+            "Inbreeding",
+            "Linebreeding"
+          ],
+          "answer": "Two-breed cross"
+        },
+        {
+          "question": "What is a terminal crossbreeding system?",
+          "choices": [
+            "A system in which crossbred offspring are marketed rather than retained as breeding replacements",
+            "A system in which all offspring are retained for breeding",
+            "A system that involves only one breed",
+            "A system that involves mating close relatives"
+          ],
+          "answer": "A system in which crossbred offspring are marketed rather than retained as breeding replacements"
+        },
+        {
+          "question": "Which breeding system is commonly used to combine maternal ability and growth or carcass performance?",
+          "choices": [
+            "Terminal crossbreeding",
+            "Close inbreeding",
+            "Purebreeding",
+            "Linebreeding"
+          ],
+          "answer": "Terminal crossbreeding"
+        },
+        {
+          "question": "What is the main purpose of rotational crossbreeding?",
+          "choices": [
+            "To maintain some heterosis while producing replacement females within the system",
+            "To eliminate heterosis completely",
+            "To produce only purebred offspring",
+            "To increase close inbreeding"
+          ],
+          "answer": "To maintain some heterosis while producing replacement females within the system"
+        },
+        {
+          "question": "Which of the following is an example of crossbreeding in Philippine livestock production?",
+          "choices": [
+            "Mating a Brahman bull with a native cow",
+            "Mating two unrelated purebred Brahman cattle",
+            "Mating a purebred native cow with her son",
+            "Mating two full-sibling goats"
+          ],
+          "answer": "Mating a Brahman bull with a native cow"
+        },
+        {
+          "question": "What is the primary consideration when choosing breeds for a crossbreeding program?",
+          "choices": [
+            "Complementarity of economically important traits and adaptation to the production environment",
+            "Coat color similarity only",
+            "Ear shape only",
+            "Breed popularity regardless of performance"
+          ],
+          "answer": "Complementarity of economically important traits and adaptation to the production environment"
+        },
+        {
+          "question": "What is purebreeding?",
+          "choices": [
+            "Mating animals belonging to the same recognized breed",
+            "Mating animals from different species",
+            "Mating animals from unrelated breeds",
+            "Mating animals regardless of breed identity"
+          ],
+          "answer": "Mating animals belonging to the same recognized breed"
+        },
+        {
+          "question": "What is the main objective of purebreeding?",
+          "choices": [
+            "To maintain and improve the characteristics of a particular breed",
+            "To maximize crossbred heterosis",
+            "To eliminate breed characteristics",
+            "To produce offspring from different species"
+          ],
+          "answer": "To maintain and improve the characteristics of a particular breed"
+        },
+        {
+          "question": "Which of the following best describes a purebred animal?",
+          "choices": [
+            "An animal belonging to a recognized breed with documented ancestry according to applicable breed standards",
+            "An animal with any desirable coat color",
+            "An animal produced from two different species",
+            "An animal without identifiable parents"
+          ],
+          "answer": "An animal belonging to a recognized breed with documented ancestry according to applicable breed standards"
+        },
+        {
+          "question": "Which breeding practice is most appropriate for maintaining breed uniformity?",
+          "choices": [
+            "Purebreeding",
+            "Random crossbreeding",
+            "Interspecies hybridization",
+            "Uncontrolled outbreeding"
+          ],
+          "answer": "Purebreeding"
+        },
+        {
+          "question": "What is a major disadvantage of excessive use of purebreeding within a small closed population?",
+          "choices": [
+            "Increased risk of inbreeding and loss of genetic diversity",
+            "Guaranteed heterosis",
+            "Elimination of all inherited defects",
+            "Automatic improvement in fertility"
+          ],
+          "answer": "Increased risk of inbreeding and loss of genetic diversity"
+        },
+        {
+          "question": "What distinguishes linebreeding from close inbreeding?",
+          "choices": [
+            "Linebreeding aims to maintain relationship to a superior ancestor while limiting the degree of inbreeding",
+            "Linebreeding always involves unrelated breeds",
+            "Linebreeding does not involve pedigree relationships",
+            "Linebreeding is mating between different species"
+          ],
+          "answer": "Linebreeding aims to maintain relationship to a superior ancestor while limiting the degree of inbreeding"
+        },
+        {
+          "question": "Which of the following is an example of purebreeding?",
+          "choices": [
+            "Mating a purebred Duroc boar with a purebred Duroc sow",
+            "Mating a Duroc boar with a Landrace sow",
+            "Mating a Brahman bull with a native cow",
+            "Mating a goat with a sheep"
+          ],
+          "answer": "Mating a purebred Duroc boar with a purebred Duroc sow"
+        },
+        {
+          "question": "What is the primary purpose of breed registration?",
+          "choices": [
+            "To document ancestry and verify conformity with breed requirements",
+            "To guarantee that an animal will never become sick",
+            "To guarantee maximum reproductive performance",
+            "To eliminate the need for performance evaluation"
+          ],
+          "answer": "To document ancestry and verify conformity with breed requirements"
+        },
+        {
+          "question": "Which breeding strategy is most appropriate for preserving a genetically valuable indigenous livestock population?",
+          "choices": [
+            "Conservation-oriented purebreeding with proper population management",
+            "Uncontrolled crossbreeding with all available breeds",
+            "Continuous mating of close relatives",
+            "Replacing all indigenous animals immediately"
+          ],
+          "answer": "Conservation-oriented purebreeding with proper population management"
+        },
+        {
+          "question": "What is the main concern when maintaining a small purebred breeding population?",
+          "choices": [
+            "Loss of genetic diversity and increased inbreeding",
+            "Excessive hybrid vigor",
+            "Excessive breed diversity",
+            "Absence of inherited characteristics"
+          ],
+          "answer": "Loss of genetic diversity and increased inbreeding"
+        },
+        {
+          "question": "What is heterosis?",
+          "choices": [
+            "The superior performance of crossbred offspring compared with the average performance of the parental breeds",
+            "The reduction of performance caused by inbreeding",
+            "The production of identical offspring",
+            "The complete elimination of genetic variation"
+          ],
+          "answer": "The superior performance of crossbred offspring compared with the average performance of the parental breeds"
+        },
+        {
+          "question": "What is another term for heterosis?",
+          "choices": [
+            "Hybrid vigor",
+            "Inbreeding depression",
+            "Genetic drift",
+            "Natural selection"
+          ],
+          "answer": "Hybrid vigor"
+        },
+        {
+          "question": "In which generation is heterosis generally most pronounced in a simple cross between two genetically distinct breeds?",
+          "choices": [
+            "F1 generation",
+            "P generation",
+            "F2 generation",
+            "F3 generation"
+          ],
+          "answer": "F1 generation"
+        },
+        {
+          "question": "Which of the following traits generally shows substantial heterosis in livestock?",
+          "choices": [
+            "Fertility",
+            "Coat color",
+            "Horn shape",
+            "Ear length"
+          ],
+          "answer": "Fertility"
+        },
+        {
+          "question": "Which genetic effect is primarily associated with individual heterosis?",
+          "choices": [
+            "Non-additive genetic effects, particularly dominance",
+            "Environmental effects only",
+            "Additive genetic effects only",
+            "Chromosome number differences only"
+          ],
+          "answer": "Non-additive genetic effects, particularly dominance"
+        },
+        {
+          "question": "What is maternal heterosis?",
+          "choices": [
+            "Improved performance of crossbred dams in maternal traits",
+            "Improved performance of purebred sires only",
+            "Increased performance of crossbred offspring due exclusively to paternal genes",
+            "Reduced fertility of crossbred females"
+          ],
+          "answer": "Improved performance of crossbred dams in maternal traits"
+        },
+        {
+          "question": "What is the main advantage of using crossbred females in commercial livestock production?",
+          "choices": [
+            "Improved maternal performance, including fertility and mothering ability",
+            "Reduced reproductive efficiency in all cases",
+            "Elimination of milk production",
+            "Increased inbreeding depression"
+          ],
+          "answer": "Improved maternal performance, including fertility and mothering ability"
+        },
+        {
+          "question": "Which of the following is an example of heterosis in swine production?",
+          "choices": [
+            "Crossbred pigs showing improved survival and growth compared with the parental breed average",
+            "Purebred pigs showing identical coat colors",
+            "Reduced litter size in all crossbred pigs",
+            "Increased genetic uniformity through close inbreeding"
+          ],
+          "answer": "Crossbred pigs showing improved survival and growth compared with the parental breed average"
+        },
+        {
+          "question": "What happens to heterosis when crossbred animals are mated randomly over generations?",
+          "choices": [
+            "Heterosis may decrease as heterozygosity declines or changes",
+            "Heterosis always increases indefinitely",
+            "Heterosis becomes permanently fixed",
+            "All offspring become purebred"
+          ],
+          "answer": "Heterosis may decrease as heterozygosity declines or changes"
+        },
+        {
+          "question": "What is the primary reason crossbreeding is widely used in commercial livestock production?",
+          "choices": [
+            "It combines breed complementarity and heterosis",
+            "It eliminates the need for selection",
+            "It guarantees genetically identical offspring",
+            "It prevents all environmental variation"
+          ],
+          "answer": "It combines breed complementarity and heterosis"
+        },
+        {
+          "question": "Which breeding system involves mating animals within the same breed?",
+          "choices": [
+            "Purebreeding",
+            "Crossbreeding",
+            "Interspecies breeding",
+            "Grading up"
+          ],
+          "answer": "Purebreeding"
+        },
+        {
+          "question": "Which breeding system involves mating closely related animals?",
+          "choices": [
+            "Inbreeding",
+            "Outcrossing",
+            "Crossbreeding",
+            "Random mating"
+          ],
+          "answer": "Inbreeding"
+        },
+        {
+          "question": "Which breeding system involves mating unrelated animals within the same breed?",
+          "choices": [
+            "Outcrossing",
+            "Close inbreeding",
+            "Linebreeding",
+            "Parent-offspring mating"
+          ],
+          "answer": "Outcrossing"
+        },
+        {
+          "question": "Which system is commonly used to produce commercial broilers with improved growth and feed efficiency?",
+          "choices": [
+            "Crossbreeding",
+            "Close inbreeding",
+            "Random mating without selection",
+            "Purebreeding without performance evaluation"
+          ],
+          "answer": "Crossbreeding"
+        },
+        {
+          "question": "What is the main purpose of a rotational crossbreeding system?",
+          "choices": [
+            "To maintain heterosis and produce replacement females within the herd",
+            "To produce only one pure breed",
+            "To eliminate maternal heterosis",
+            "To increase the degree of close inbreeding"
+          ],
+          "answer": "To maintain heterosis and produce replacement females within the herd"
+        },
+        {
+          "question": "A farmer wants to improve the growth rate of native cattle while retaining some local adaptability. Which approach is most appropriate?",
+          "choices": [
+            "Strategic crossbreeding using an adapted and productive breed",
+            "Continuous mating of full siblings",
+            "Selection based solely on coat color",
+            "Uncontrolled mating without records"
+          ],
+          "answer": "Strategic crossbreeding using an adapted and productive breed"
+        },
+        {
+          "question": "Which of the following is the most important reason for selecting a suitable sire in a commercial herd?",
+          "choices": [
+            "The sire can influence the genetic merit of many offspring",
+            "The sire determines all environmental conditions",
+            "The sire determines the nutritional quality of feed",
+            "The sire eliminates the need for disease prevention"
+          ],
+          "answer": "The sire can influence the genetic merit of many offspring"
+        },
+        {
+          "question": "What is the main purpose of using artificial insemination in an animal breeding program?",
+          "choices": [
+            "To disseminate desirable genetics from selected sires to a larger number of females",
+            "To eliminate the need for heat detection",
+            "To guarantee pregnancy in every inseminated female",
+            "To eliminate the need for reproductive records"
+          ],
+          "answer": "To disseminate desirable genetics from selected sires to a larger number of females"
+        },
+        {
+          "question": "Which of the following is a desirable characteristic when selecting a breeding bull?",
+          "choices": [
+            "Sound reproductive organs, good fertility and superior genetic merit",
+            "Poor semen quality",
+            "Unsound feet and legs",
+            "History of reproductive disorders"
+          ],
+          "answer": "Sound reproductive organs, good fertility and superior genetic merit"
+        },
+        {
+          "question": "What is the primary purpose of performance testing in animal breeding?",
+          "choices": [
+            "To evaluate animals based on economically important production traits",
+            "To determine coat color only",
+            "To measure environmental temperature only",
+            "To identify animals without collecting performance data"
+          ],
+          "answer": "To evaluate animals based on economically important production traits"
+        },
+        {
+          "question": "Which of the following records is most useful in a swine breeding program?",
+          "choices": [
+            "Litter size, birth weight, weaning weight and reproductive performance",
+            "Coat color only",
+            "Ear length only",
+            "Tail length only"
+          ],
+          "answer": "Litter size, birth weight, weaning weight and reproductive performance"
+        },
+        {
+          "question": "Which of the following is an important selection criterion for replacement dairy heifers?",
+          "choices": [
+            "Genetic merit for milk production, fertility and structural soundness",
+            "Coat color alone",
+            "Body color alone",
+            "Ear shape alone"
+          ],
+          "answer": "Genetic merit for milk production, fertility and structural soundness"
+        },
+        {
+          "question": "What is the main advantage of maintaining genetic diversity in a livestock population?",
+          "choices": [
+            "It provides opportunities for future genetic improvement and adaptation",
+            "It prevents all genetic mutations",
+            "It eliminates the need for selection",
+            "It guarantees identical offspring"
+          ],
+          "answer": "It provides opportunities for future genetic improvement and adaptation"
+        },
+        {
+          "question": "A livestock breeder wants to develop a herd with improved growth, fertility and environmental adaptability. What should be the primary basis of the breeding program?",
+          "choices": [
+            "A well-planned selection and mating system based on breeding objectives and performance records",
+            "Random mating without performance evaluation",
+            "Selection based exclusively on physical appearance",
+            "Continuous mating of close relatives"
+          ],
+          "answer": "A well-planned selection and mating system based on breeding objectives and performance records"
+        },
+        {
+          "question": "A commercial livestock raiser wants to produce offspring with improved growth performance and good maternal characteristics. Which breeding strategy is most appropriate?",
+          "choices": [
+            "A planned crossbreeding program using complementary breeds with desirable genetic traits",
+            "Continuous close inbreeding",
+            "Random mating without breed evaluation",
+            "Selection based exclusively on coat color"
+          ],
+          "answer": "A planned crossbreeding program using complementary breeds with desirable genetic traits"
+        }
+      ]
+    },
+    {
+      "title": "Part 3. Animal Reproduction",
+      "description": "This examination covers the fundamental principles of Animal Reproduction, including male and female reproductive systems, estrous cycle, stages of heat, signs of estrus, ovulation, fertilization, implantation, pregnancy, gestation, and parturition. It also focuses on artificial insemination, embryo transfer, assisted reproductive technologies, and reproductive biotechnology used to improve fertility, reproductive efficiency, and livestock production.",
+      "questions": [
+        {
+          "question": "What is the primary function of the testes in male farm animals?",
+          "choices": [
+            "Production of sperm cells and testosterone",
+            "Production of estrogen and progesterone",
+            "Storage of urine",
+            "Production of digestive enzymes"
+          ],
+          "answer": "Production of sperm cells and testosterone"
+        },
+        {
+          "question": "Where does sperm maturation primarily occur in the male reproductive system?",
+          "choices": [
+            "Epididymis",
+            "Testis",
+            "Prostate gland",
+            "Urinary bladder"
+          ],
+          "answer": "Epididymis"
+        },
+        {
+          "question": "What is the primary function of the scrotum?",
+          "choices": [
+            "To maintain the testes at a temperature lower than body temperature",
+            "To produce sperm cells",
+            "To produce testosterone",
+            "To transport urine"
+          ],
+          "answer": "To maintain the testes at a temperature lower than body temperature"
+        },
+        {
+          "question": "Which hormone is primarily responsible for the development and maintenance of male secondary sexual characteristics?",
+          "choices": [
+            "Testosterone",
+            "Estrogen",
+            "Progesterone",
+            "Oxytocin"
+          ],
+          "answer": "Testosterone"
+        },
+        {
+          "question": "Which structure transports sperm from the epididymis toward the urethra?",
+          "choices": [
+            "Vas deferens",
+            "Seminiferous tubules",
+            "Ureter",
+            "Epididymal head"
+          ],
+          "answer": "Vas deferens"
+        },
+        {
+          "question": "Where does spermatogenesis take place?",
+          "choices": [
+            "Seminiferous tubules",
+            "Epididymis",
+            "Prostate gland",
+            "Vas deferens"
+          ],
+          "answer": "Seminiferous tubules"
+        },
+        {
+          "question": "Which pituitary hormone stimulates testosterone production by the Leydig cells?",
+          "choices": [
+            "Luteinizing hormone (LH)",
+            "Follicle-stimulating hormone (FSH)",
+            "Prolactin",
+            "Oxytocin"
+          ],
+          "answer": "Luteinizing hormone (LH)"
+        },
+        {
+          "question": "Which hormone primarily stimulates Sertoli cells and supports spermatogenesis?",
+          "choices": [
+            "Follicle-stimulating hormone (FSH)",
+            "Progesterone",
+            "Oxytocin",
+            "Prolactin"
+          ],
+          "answer": "Follicle-stimulating hormone (FSH)"
+        },
+        {
+          "question": "What is the function of seminal vesicles in male farm animals?",
+          "choices": [
+            "To contribute fluid and nutrients to semen",
+            "To produce sperm cells",
+            "To store urine",
+            "To regulate body temperature"
+          ],
+          "answer": "To contribute fluid and nutrients to semen"
+        },
+        {
+          "question": "What is the primary function of the penis in male animals?",
+          "choices": [
+            "Deposition of semen into the female reproductive tract",
+            "Production of testosterone",
+            "Production of sperm cells",
+            "Storage of sperm cells"
+          ],
+          "answer": "Deposition of semen into the female reproductive tract"
+        },
+        {
+          "question": "Which accessory sex gland is particularly important in producing seminal plasma?",
+          "choices": [
+            "Prostate gland",
+            "Thyroid gland",
+            "Adrenal gland",
+            "Pituitary gland"
+          ],
+          "answer": "Prostate gland"
+        },
+        {
+          "question": "What is the term for the process of sperm cell formation?",
+          "choices": [
+            "Spermatogenesis",
+            "Oogenesis",
+            "Ovulation",
+            "Fertilization"
+          ],
+          "answer": "Spermatogenesis"
+        },
+        {
+          "question": "What is the normal chromosome number of a mature bovine sperm cell?",
+          "choices": [
+            "30",
+            "60",
+            "46",
+            "38"
+          ],
+          "answer": "30"
+        },
+        {
+          "question": "Which part of the sperm contains enzymes that assist in penetrating the egg's protective coverings?",
+          "choices": [
+            "Acrosome",
+            "Midpiece",
+            "Tail",
+            "Nucleus"
+          ],
+          "answer": "Acrosome"
+        },
+        {
+          "question": "What is the main function of the sperm midpiece?",
+          "choices": [
+            "To provide energy for sperm movement through mitochondria",
+            "To contain the genetic material only",
+            "To penetrate the zona pellucida",
+            "To produce seminal plasma"
+          ],
+          "answer": "To provide energy for sperm movement through mitochondria"
+        },
+        {
+          "question": "What is the primary reproductive organ of the female animal?",
+          "choices": [
+            "Ovary",
+            "Uterus",
+            "Vagina",
+            "Cervix"
+          ],
+          "answer": "Ovary"
+        },
+        {
+          "question": "What is the primary function of the ovary?",
+          "choices": [
+            "Production of ova and female reproductive hormones",
+            "Storage of embryos",
+            "Deposition of semen",
+            "Transportation of urine"
+          ],
+          "answer": "Production of ova and female reproductive hormones"
+        },
+        {
+          "question": "Which hormone is primarily produced by the developing ovarian follicles?",
+          "choices": [
+            "Estrogen",
+            "Testosterone",
+            "Oxytocin",
+            "Relaxin"
+          ],
+          "answer": "Estrogen"
+        },
+        {
+          "question": "Which hormone is mainly secreted by the corpus luteum?",
+          "choices": [
+            "Progesterone",
+            "Testosterone",
+            "FSH",
+            "Prolactin"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "What is the function of the oviduct in female farm animals?",
+          "choices": [
+            "It serves as the usual site of fertilization and transports the ovum or early embryo",
+            "It produces milk",
+            "It stores urine",
+            "It produces progesterone exclusively"
+          ],
+          "answer": "It serves as the usual site of fertilization and transports the ovum or early embryo"
+        },
+        {
+          "question": "In which part of the female reproductive tract does fertilization normally occur in farm animals?",
+          "choices": [
+            "Ampulla of the oviduct",
+            "Cervix",
+            "Vagina",
+            "Uterine body"
+          ],
+          "answer": "Ampulla of the oviduct"
+        },
+        {
+          "question": "What is the primary function of the uterus?",
+          "choices": [
+            "To support embryonic and fetal development",
+            "To produce sperm cells",
+            "To produce ova",
+            "To store semen permanently"
+          ],
+          "answer": "To support embryonic and fetal development"
+        },
+        {
+          "question": "What is the function of the cervix?",
+          "choices": [
+            "To act as a protective passage between the uterus and vagina",
+            "To produce ova",
+            "To produce milk",
+            "To serve as the primary site of fertilization"
+          ],
+          "answer": "To act as a protective passage between the uterus and vagina"
+        },
+        {
+          "question": "Which part of the female reproductive system receives the penis during natural mating?",
+          "choices": [
+            "Vagina",
+            "Ovary",
+            "Oviduct",
+            "Uterine horn"
+          ],
+          "answer": "Vagina"
+        },
+        {
+          "question": "What is the primary function of the endometrium?",
+          "choices": [
+            "To provide the uterine lining involved in implantation and pregnancy maintenance",
+            "To produce sperm cells",
+            "To transport ova from the ovary",
+            "To produce testosterone"
+          ],
+          "answer": "To provide the uterine lining involved in implantation and pregnancy maintenance"
+        },
+        {
+          "question": "What is the term for the formation and development of female reproductive cells?",
+          "choices": [
+            "Oogenesis",
+            "Spermatogenesis",
+            "Fertilization",
+            "Spermiation"
+          ],
+          "answer": "Oogenesis"
+        },
+        {
+          "question": "Which structure connects the ovary to the uterus and serves as the usual site of fertilization?",
+          "choices": [
+            "Oviduct",
+            "Cervix",
+            "Vagina",
+            "Urethra"
+          ],
+          "answer": "Oviduct"
+        },
+        {
+          "question": "What is the main function of the ovarian follicles?",
+          "choices": [
+            "To support the development of oocytes and produce estrogen",
+            "To store mature sperm",
+            "To produce testosterone exclusively",
+            "To transport embryos to the cervix"
+          ],
+          "answer": "To support the development of oocytes and produce estrogen"
+        },
+        {
+          "question": "What is the corpus luteum?",
+          "choices": [
+            "A temporary endocrine structure formed from the ovulated follicle",
+            "A permanent structure of the uterus",
+            "A structure responsible for sperm production",
+            "A gland that produces testosterone"
+          ],
+          "answer": "A temporary endocrine structure formed from the ovulated follicle"
+        },
+        {
+          "question": "Which hormone maintains the uterine environment during early pregnancy?",
+          "choices": [
+            "Progesterone",
+            "Testosterone",
+            "FSH",
+            "Adrenaline"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "What is the estrous cycle?",
+          "choices": [
+            "The recurring reproductive cycle of female mammals from one period of estrus to the next",
+            "The period from fertilization to parturition",
+            "The process of sperm formation",
+            "The period of milk production after parturition"
+          ],
+          "answer": "The recurring reproductive cycle of female mammals from one period of estrus to the next"
+        },
+        {
+          "question": "Which of the following is the correct sequence of the four stages of the estrous cycle?",
+          "choices": [
+            "Proestrus, estrus, metestrus and diestrus",
+            "Estrus, diestrus, proestrus and metestrus",
+            "Metestrus, proestrus, diestrus and estrus",
+            "Diestrus, estrus, metestrus and proestrus"
+          ],
+          "answer": "Proestrus, estrus, metestrus and diestrus"
+        },
+        {
+          "question": "During which stage of the estrous cycle does the female accept the male for mating?",
+          "choices": [
+            "Estrus",
+            "Proestrus",
+            "Metestrus",
+            "Diestrus"
+          ],
+          "answer": "Estrus"
+        },
+        {
+          "question": "Which stage of the estrous cycle is characterized by follicular development and increasing estrogen secretion?",
+          "choices": [
+            "Proestrus",
+            "Metestrus",
+            "Diestrus",
+            "Anestrus"
+          ],
+          "answer": "Proestrus"
+        },
+        {
+          "question": "During which stage does the corpus luteum develop following ovulation?",
+          "choices": [
+            "Metestrus",
+            "Proestrus",
+            "Estrus",
+            "Diestrus"
+          ],
+          "answer": "Metestrus"
+        },
+        {
+          "question": "Which stage is characterized by a functional corpus luteum and high progesterone secretion?",
+          "choices": [
+            "Diestrus",
+            "Estrus",
+            "Proestrus",
+            "Metestrus"
+          ],
+          "answer": "Diestrus"
+        },
+        {
+          "question": "What is the average length of the estrous cycle in cattle?",
+          "choices": [
+            "21 days",
+            "14 days",
+            "28 days",
+            "35 days"
+          ],
+          "answer": "21 days"
+        },
+        {
+          "question": "What is the average length of the estrous cycle in pigs?",
+          "choices": [
+            "21 days",
+            "17 days",
+            "28 days",
+            "35 days"
+          ],
+          "answer": "21 days"
+        },
+        {
+          "question": "What is the average length of the estrous cycle in goats?",
+          "choices": [
+            "21 days",
+            "14 days",
+            "28 days",
+            "35 days"
+          ],
+          "answer": "21 days"
+        },
+        {
+          "question": "What is the average length of the estrous cycle in sheep?",
+          "choices": [
+            "17 days",
+            "21 days",
+            "28 days",
+            "35 days"
+          ],
+          "answer": "17 days"
+        },
+        {
+          "question": "What is the approximate duration of estrus in cattle?",
+          "choices": [
+            "12 to 18 hours",
+            "2 to 3 days",
+            "5 to 7 days",
+            "10 to 12 days"
+          ],
+          "answer": "12 to 18 hours"
+        },
+        {
+          "question": "What is the average duration of estrus in pigs?",
+          "choices": [
+            "2 to 3 days",
+            "12 to 18 hours",
+            "5 to 7 days",
+            "10 to 12 days"
+          ],
+          "answer": "2 to 3 days"
+        },
+        {
+          "question": "Which species is generally considered a short-day seasonal breeder?",
+          "choices": [
+            "Sheep",
+            "Cattle",
+            "Swine",
+            "Poultry"
+          ],
+          "answer": "Sheep"
+        },
+        {
+          "question": "Which of the following is generally considered a polyestrous species?",
+          "choices": [
+            "Cattle",
+            "Dog",
+            "Cat",
+            "Horse"
+          ],
+          "answer": "Cattle"
+        },
+        {
+          "question": "What is anestrus?",
+          "choices": [
+            "A period of reproductive inactivity characterized by the absence of regular estrous cycles",
+            "The period when the female accepts the male",
+            "The stage immediately after fertilization",
+            "The period of active ovulation every day"
+          ],
+          "answer": "A period of reproductive inactivity characterized by the absence of regular estrous cycles"
+        },
+        {
+          "question": "Which is the most reliable behavioral sign of estrus in cattle?",
+          "choices": [
+            "Standing to be mounted by another animal",
+            "Decreased water intake",
+            "Sleeping more frequently",
+            "Complete loss of appetite"
+          ],
+          "answer": "Standing to be mounted by another animal"
+        },
+        {
+          "question": "Which of the following is a common external sign of heat in cattle?",
+          "choices": [
+            "Swollen vulva with clear mucus discharge",
+            "Closed and dry vulva",
+            "Complete absence of activity",
+            "Severe reduction in body temperature"
+          ],
+          "answer": "Swollen vulva with clear mucus discharge"
+        },
+        {
+          "question": "Which hormone is primarily responsible for the behavioral manifestations of estrus?",
+          "choices": [
+            "Estrogen",
+            "Progesterone",
+            "Oxytocin",
+            "Prolactin"
+          ],
+          "answer": "Estrogen"
+        },
+        {
+          "question": "When does ovulation normally occur in cattle relative to the onset of standing estrus?",
+          "choices": [
+            "Approximately 10 to 12 hours after the end of standing estrus",
+            "Immediately at the beginning of standing estrus",
+            "Three days before standing estrus",
+            "Seven days after standing estrus"
+          ],
+          "answer": "Approximately 10 to 12 hours after the end of standing estrus"
+        },
+        {
+          "question": "Which hormone triggers ovulation in female farm animals?",
+          "choices": [
+            "Luteinizing hormone (LH)",
+            "Progesterone",
+            "Prolactin",
+            "Oxytocin"
+          ],
+          "answer": "Luteinizing hormone (LH)"
+        },
+        {
+          "question": "What is the primary function of FSH in the female reproductive system?",
+          "choices": [
+            "To stimulate ovarian follicular development",
+            "To cause milk ejection",
+            "To maintain pregnancy directly",
+            "To cause uterine contractions during parturition"
+          ],
+          "answer": "To stimulate ovarian follicular development"
+        },
+        {
+          "question": "Which hormone is primarily responsible for maintaining pregnancy?",
+          "choices": [
+            "Progesterone",
+            "Estrogen",
+            "Testosterone",
+            "FSH"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "Which of the following is a common sign of estrus in female pigs?",
+          "choices": [
+            "Standing immobile when pressure is applied to the back",
+            "Refusal to stand under all circumstances",
+            "Complete absence of vulvar changes",
+            "Continuous sleeping"
+          ],
+          "answer": "Standing immobile when pressure is applied to the back"
+        },
+        {
+          "question": "What is the primary purpose of heat detection in a livestock breeding program?",
+          "choices": [
+            "To identify the appropriate time for mating or artificial insemination",
+            "To determine the animal's body weight",
+            "To estimate milk fat percentage",
+            "To diagnose all reproductive diseases"
+          ],
+          "answer": "To identify the appropriate time for mating or artificial insemination"
+        },
+        {
+          "question": "What is the best management practice when a dairy cow is detected in standing heat?",
+          "choices": [
+            "Record the time of detection and follow the appropriate insemination schedule",
+            "Delay breeding until the next estrous cycle",
+            "Immediately administer antibiotics",
+            "Prevent the animal from drinking water"
+          ],
+          "answer": "Record the time of detection and follow the appropriate insemination schedule"
+        },
+        {
+          "question": "What is fertilization?",
+          "choices": [
+            "The union of a sperm cell and an ovum to form a zygote",
+            "The release of an ovum from the ovary",
+            "The attachment of the placenta to the uterus",
+            "The development of milk-producing glands"
+          ],
+          "answer": "The union of a sperm cell and an ovum to form a zygote"
+        },
+        {
+          "question": "Where does fertilization normally occur in cattle?",
+          "choices": [
+            "Ampulla of the oviduct",
+            "Uterus",
+            "Cervix",
+            "Vagina"
+          ],
+          "answer": "Ampulla of the oviduct"
+        },
+        {
+          "question": "What is the first cell formed following successful fertilization?",
+          "choices": [
+            "Zygote",
+            "Blastocyst",
+            "Morula",
+            "Fetus"
+          ],
+          "answer": "Zygote"
+        },
+        {
+          "question": "What is cleavage in embryonic development?",
+          "choices": [
+            "Rapid mitotic divisions of the fertilized egg without significant overall growth",
+            "The release of an ovum",
+            "The formation of sperm cells",
+            "The expulsion of the fetus"
+          ],
+          "answer": "Rapid mitotic divisions of the fertilized egg without significant overall growth"
+        },
+        {
+          "question": "What is a morula?",
+          "choices": [
+            "A solid ball of embryonic cells formed during early development",
+            "A mature ovarian follicle",
+            "A fully developed fetus",
+            "A structure that produces progesterone"
+          ],
+          "answer": "A solid ball of embryonic cells formed during early development"
+        },
+        {
+          "question": "What is a blastocyst?",
+          "choices": [
+            "An early embryo consisting of a fluid-filled cavity, inner cell mass and outer cell layer",
+            "A mature sperm cell",
+            "A fully developed placenta",
+            "A mature ovarian follicle"
+          ],
+          "answer": "An early embryo consisting of a fluid-filled cavity, inner cell mass and outer cell layer"
+        },
+        {
+          "question": "What is implantation?",
+          "choices": [
+            "Attachment and establishment of the developing embryo in the uterine lining",
+            "Release of the ovum from the ovary",
+            "Production of sperm cells",
+            "Formation of the corpus luteum"
+          ],
+          "answer": "Attachment and establishment of the developing embryo in the uterine lining"
+        },
+        {
+          "question": "Which embryonic structure primarily develops into the fetus?",
+          "choices": [
+            "Inner cell mass",
+            "Zona pellucida",
+            "Corpus luteum",
+            "Endometrium"
+          ],
+          "answer": "Inner cell mass"
+        },
+        {
+          "question": "What is the primary function of the placenta?",
+          "choices": [
+            "Exchange of nutrients, gases and waste products between the mother and fetus",
+            "Production of sperm cells",
+            "Storage of urine",
+            "Production of digestive enzymes"
+          ],
+          "answer": "Exchange of nutrients, gases and waste products between the mother and fetus"
+        },
+        {
+          "question": "What is the primary function of the umbilical cord?",
+          "choices": [
+            "To connect the fetus to the placenta and facilitate blood circulation",
+            "To connect the fetus directly to the ovary",
+            "To produce ovarian hormones",
+            "To initiate ovulation"
+          ],
+          "answer": "To connect the fetus to the placenta and facilitate blood circulation"
+        },
+        {
+          "question": "What is gestation?",
+          "choices": [
+            "The period from conception to birth",
+            "The period between two estrous cycles",
+            "The process of ovulation",
+            "The period of milk secretion only"
+          ],
+          "answer": "The period from conception to birth"
+        },
+        {
+          "question": "What is the average gestation period of cattle?",
+          "choices": [
+            "283 days",
+            "114 days",
+            "150 days",
+            "365 days"
+          ],
+          "answer": "283 days"
+        },
+        {
+          "question": "What is the average gestation period of pigs?",
+          "choices": [
+            "114 days",
+            "150 days",
+            "283 days",
+            "365 days"
+          ],
+          "answer": "114 days"
+        },
+        {
+          "question": "What is the average gestation period of goats?",
+          "choices": [
+            "150 days",
+            "114 days",
+            "283 days",
+            "365 days"
+          ],
+          "answer": "150 days"
+        },
+        {
+          "question": "What is the average gestation period of sheep?",
+          "choices": [
+            "147 days",
+            "114 days",
+            "283 days",
+            "365 days"
+          ],
+          "answer": "147 days"
+        },
+        {
+          "question": "What is the average gestation period of horses?",
+          "choices": [
+            "340 days",
+            "150 days",
+            "283 days",
+            "114 days"
+          ],
+          "answer": "340 days"
+        },
+        {
+          "question": "What is the average gestation period of buffaloes?",
+          "choices": [
+            "Approximately 310 days",
+            "114 days",
+            "150 days",
+            "365 days"
+          ],
+          "answer": "Approximately 310 days"
+        },
+        {
+          "question": "Which hormone is mainly responsible for maintaining the uterine environment during pregnancy?",
+          "choices": [
+            "Progesterone",
+            "FSH",
+            "Testosterone",
+            "Adrenaline"
+          ],
+          "answer": "Progesterone"
+        },
+        {
+          "question": "Which hormone is involved in maintaining pregnancy in pigs through maternal recognition of pregnancy?",
+          "choices": [
+            "Estrogen",
+            "Oxytocin",
+            "Testosterone",
+            "Prolactin"
+          ],
+          "answer": "Estrogen"
+        },
+        {
+          "question": "What is the purpose of pregnancy diagnosis in livestock?",
+          "choices": [
+            "To determine pregnancy status and improve reproductive management",
+            "To determine coat color",
+            "To measure daily feed consumption",
+            "To identify the breed of the animal"
+          ],
+          "answer": "To determine pregnancy status and improve reproductive management"
+        },
+        {
+          "question": "What is parturition?",
+          "choices": [
+            "The process of giving birth",
+            "The process of fertilization",
+            "The process of ovulation",
+            "The process of milk synthesis"
+          ],
+          "answer": "The process of giving birth"
+        },
+        {
+          "question": "Which hormone plays an important role in initiating uterine contractions during parturition?",
+          "choices": [
+            "Oxytocin",
+            "FSH",
+            "Testosterone",
+            "Melatonin"
+          ],
+          "answer": "Oxytocin"
+        },
+        {
+          "question": "What is the first stage of parturition characterized by?",
+          "choices": [
+            "Cervical dilation and the onset of uterine contractions",
+            "Expulsion of the fetus",
+            "Expulsion of fetal membranes",
+            "Milk letdown only"
+          ],
+          "answer": "Cervical dilation and the onset of uterine contractions"
+        },
+        {
+          "question": "What happens during the second stage of parturition?",
+          "choices": [
+            "Expulsion of the fetus",
+            "Cervical dilation only",
+            "Formation of the corpus luteum",
+            "Development of the placenta"
+          ],
+          "answer": "Expulsion of the fetus"
+        },
+        {
+          "question": "What occurs during the third stage of parturition?",
+          "choices": [
+            "Expulsion of fetal membranes",
+            "Fertilization of the ovum",
+            "Cervical dilation",
+            "Development of the embryo"
+          ],
+          "answer": "Expulsion of fetal membranes"
+        },
+        {
+          "question": "What is dystocia?",
+          "choices": [
+            "Difficult or abnormal birth",
+            "Normal birth",
+            "Absence of estrus",
+            "Failure of ovulation"
+          ],
+          "answer": "Difficult or abnormal birth"
+        },
+        {
+          "question": "Which of the following is a common cause of dystocia in cattle?",
+          "choices": [
+            "Fetal-maternal disproportion",
+            "Normal cervical dilation",
+            "Normal uterine contractions",
+            "Proper fetal presentation"
+          ],
+          "answer": "Fetal-maternal disproportion"
+        },
+        {
+          "question": "What is colostrum?",
+          "choices": [
+            "The first milk produced after parturition, rich in antibodies",
+            "Milk produced only during late lactation",
+            "Artificial milk substitute",
+            "Milk containing no immunoglobulins"
+          ],
+          "answer": "The first milk produced after parturition, rich in antibodies"
+        },
+        {
+          "question": "Why should newborn calves receive colostrum as soon as possible after birth?",
+          "choices": [
+            "To obtain maternal antibodies for passive immunity",
+            "To increase their chromosome number",
+            "To accelerate ovulation",
+            "To prevent all nutritional deficiencies permanently"
+          ],
+          "answer": "To obtain maternal antibodies for passive immunity"
+        },
+        {
+          "question": "What is the primary purpose of postpartum reproductive management?",
+          "choices": [
+            "To support uterine recovery and restore reproductive efficiency",
+            "To prevent milk production",
+            "To stop ovarian activity permanently",
+            "To eliminate the need for feeding"
+          ],
+          "answer": "To support uterine recovery and restore reproductive efficiency"
+        },
+        {
+          "question": "What is artificial insemination?",
+          "choices": [
+            "The deliberate introduction of semen into the female reproductive tract without natural mating",
+            "The natural mating of a male and female",
+            "The transfer of an embryo into the uterus",
+            "The surgical removal of the ovaries"
+          ],
+          "answer": "The deliberate introduction of semen into the female reproductive tract without natural mating"
+        },
+        {
+          "question": "What is the primary advantage of artificial insemination in livestock?",
+          "choices": [
+            "Wider utilization of genetically superior sires",
+            "Elimination of the need for heat detection",
+            "Guaranteed conception in every female",
+            "Elimination of all reproductive diseases"
+          ],
+          "answer": "Wider utilization of genetically superior sires"
+        },
+        {
+          "question": "Which of the following is commonly used for long-term preservation of semen?",
+          "choices": [
+            "Liquid nitrogen",
+            "Warm water",
+            "Ordinary refrigeration without controlled conditions",
+            "Room-temperature storage"
+          ],
+          "answer": "Liquid nitrogen"
+        },
+        {
+          "question": "At what temperature is liquid nitrogen commonly maintained for semen cryopreservation?",
+          "choices": [
+            "-196°C",
+            "0°C",
+            "-20°C",
+            "37°C"
+          ],
+          "answer": "-196°C"
+        },
+        {
+          "question": "What is the purpose of adding a suitable extender to semen?",
+          "choices": [
+            "To provide nutrients and protect sperm cells during storage and handling",
+            "To destroy all sperm cells",
+            "To increase semen temperature permanently",
+            "To prevent sperm movement"
+          ],
+          "answer": "To provide nutrients and protect sperm cells during storage and handling"
+        },
+        {
+          "question": "Which of the following is an important factor affecting the success of artificial insemination?",
+          "choices": [
+            "Proper semen handling and correct timing of insemination",
+            "Coat color of the female",
+            "Ear length of the sire",
+            "Size of the animal's horns"
+          ],
+          "answer": "Proper semen handling and correct timing of insemination"
+        },
+        {
+          "question": "What is embryo transfer?",
+          "choices": [
+            "The collection and transfer of embryos from a donor female into recipient females",
+            "The transfer of semen from a male into a female",
+            "The removal of an ovary",
+            "The natural mating of two animals"
+          ],
+          "answer": "The collection and transfer of embryos from a donor female into recipient females"
+        },
+        {
+          "question": "What is the primary objective of embryo transfer technology?",
+          "choices": [
+            "To increase the reproductive contribution of genetically superior females",
+            "To eliminate the need for breeding animals",
+            "To prevent all genetic mutations",
+            "To increase the gestation period"
+          ],
+          "answer": "To increase the reproductive contribution of genetically superior females"
+        },
+        {
+          "question": "What is a superovulation treatment in embryo transfer programs?",
+          "choices": [
+            "Hormonal stimulation of a donor female to produce multiple ovulations",
+            "Prevention of ovulation",
+            "Reduction of the number of ovarian follicles",
+            "Permanent suppression of reproductive hormones"
+          ],
+          "answer": "Hormonal stimulation of a donor female to produce multiple ovulations"
+        },
+        {
+          "question": "What is the role of a recipient female in embryo transfer?",
+          "choices": [
+            "To carry and maintain the transferred embryo during pregnancy",
+            "To produce the donor embryo",
+            "To provide semen for fertilization",
+            "To produce sperm cells"
+          ],
+          "answer": "To carry and maintain the transferred embryo during pregnancy"
+        },
+        {
+          "question": "What is in vitro fertilization (IVF)?",
+          "choices": [
+            "Fertilization of an ovum by sperm outside the body under controlled laboratory conditions",
+            "Fertilization through natural mating",
+            "Transfer of semen into the uterus",
+            "Natural implantation without fertilization"
+          ],
+          "answer": "Fertilization of an ovum by sperm outside the body under controlled laboratory conditions"
+        },
+        {
+          "question": "What is the primary purpose of semen sexing technology?",
+          "choices": [
+            "To separate sperm populations according to the chromosome associated with the desired offspring sex",
+            "To increase sperm chromosome numbers",
+            "To eliminate all sperm cells",
+            "To determine the age of the male animal"
+          ],
+          "answer": "To separate sperm populations according to the chromosome associated with the desired offspring sex"
+        },
+        {
+          "question": "What is cloning in animal reproduction?",
+          "choices": [
+            "Producing a genetically similar or nearly genetically identical individual from a donor cell or embryo",
+            "Producing offspring exclusively through natural mating",
+            "Producing offspring by random crossbreeding",
+            "Combining two unrelated breeds through selection"
+          ],
+          "answer": "Producing a genetically similar or nearly genetically identical individual from a donor cell or embryo"
+        },
+        {
+          "question": "What is the main application of reproductive biotechnology in livestock production?",
+          "choices": [
+            "Accelerating genetic improvement and increasing reproductive efficiency",
+            "Eliminating the need for animal nutrition",
+            "Preventing all environmental effects",
+            "Eliminating the need for disease management"
+          ],
+          "answer": "Accelerating genetic improvement and increasing reproductive efficiency"
+        },
+        {
+          "question": "A dairy farmer wants to multiply offspring from a genetically superior cow. Which reproductive technology is most appropriate?",
+          "choices": [
+            "Embryo transfer",
+            "Natural mating only",
+            "Castration",
+            "Pregnancy termination"
+          ],
+          "answer": "Embryo transfer"
+        }
+      ]
+    }
+  ]
+}
