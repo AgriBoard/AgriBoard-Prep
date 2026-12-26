@@ -1,0 +1,3614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#153d29">
+<title>AgriBoard Prep</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --forest: #153d29;
+  --deep: #103221;
+  --green: #28784c;
+  --soft: #eff6f0;
+  --gold: #c5a15b;
+  --ink: #20372a;
+  --muted: #68776c;
+  --border: #e3ebe5;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  background: #f5f8f5;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,h2,h3,.font-editorial,.section-heading {
+  font-family: 'Manrope', sans-serif;
+  letter-spacing: -.035em;
+  line-height: 1.35;
+}
+
+button,select,input { font-family: inherit; }
+
+button {
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:active { transform: scale(.98); }
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(40,120,76,.3);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--green);
+  color: white;
+}
+
+/* HERO */
+
+.main-header {
+  position: relative;
+  height: 430px;
+  overflow: hidden;
+  background: var(--deep);
+  color: white;
+  isolation: isolate;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 1.2s ease, transform 7s ease;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg,
+      rgba(7,35,21,.84),
+      rgba(8,47,28,.56),
+      rgba(8,47,28,.28)),
+    linear-gradient(0deg,rgba(7,39,23,.45),transparent 70%);
+}
+
+.hero-bottom-fade {
+  position: absolute;
+  z-index: 2;
+  inset-inline: 0;
+  bottom: 0;
+  height: 55px;
+  background: linear-gradient(to top,#f5f8f5,transparent);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 1152px;
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  padding: 35px 28px 60px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-panel {
+  width: 100%;
+  max-width: 710px;
+  padding: 34px 38px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 17px 17px 0;
+  background: rgba(7,35,21,.58);
+  backdrop-filter: blur(9px);
+  box-shadow: 0 12px 35px rgba(0,0,0,.12);
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 17px;
+  color: #e8d4a5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.hero-eyebrow::before {
+  content: "";
+  width: 27px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.hero-title {
+  font-size: clamp(34px,5vw,53px);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -.045em;
+  color: white;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.hero-description {
+  max-width: 570px;
+  margin-top: 16px;
+  color: rgba(255,255,255,.87);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 24px;
+}
+
+.hero-dot {
+  width: 17px;
+  height: 5px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255,255,255,.4);
+}
+
+.hero-dot.active {
+  width: 31px;
+  background: #e6c77f;
+}
+
+/* GENERAL */
+
+.section-heading {
+  color: var(--forest);
+  font-weight: 800;
+}
+
+.body-copy {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+main {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+/* SUBJECTS */
+
+.subject-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 4px 18px rgba(24,59,39,.045);
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-3px);
+  border-color: #a9cbb3;
+  box-shadow: 0 9px 24px rgba(24,59,39,.08);
+}
+
+.subject-card h3 {
+  font-size: 19px;
+  color: var(--forest);
+  line-height: 1.45;
+}
+
+.subject-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.subject-card button {
+  min-height: 43px;
+  padding: 10px;
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+/* HOME INFORMATION */
+
+#viewHome > div:last-child {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 21px;
+  box-shadow: 0 4px 18px rgba(24,59,39,.045);
+}
+
+#viewHome > div:last-child > div:last-child > div {
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: none;
+}
+
+/* =========================================
+   PRACTICE EXAM & FLASHCARD FOLDER DESIGN
+========================================= */
+
+#viewExamList > div:first-child,
+#viewFlashList > div:first-child {
+  position: relative;
+  overflow: hidden;
+  padding: 27px 30px;
+  border: 1px solid #dce9df;
+  border-radius: 17px;
+  background: linear-gradient(120deg,#fff 0%,#f5faf6 100%);
+  box-shadow: 0 5px 20px rgba(21,61,41,.045);
+}
+
+#viewExamList > div:first-child::before,
+#viewFlashList > div:first-child::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #28784c;
+}
+
+#viewFlashList > div:first-child::before {
+  background: #c5a15b;
+}
+
+#examListSubject,
+#flashListSubject {
+  color: #153d29;
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: 1.25;
+}
+
+#viewExamList > div:first-child h2,
+#viewFlashList > div:first-child h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  letter-spacing: .16em;
+}
+
+#viewExamList > div:first-child h2::before,
+#viewFlashList > div:first-child h2::before {
+  content: "";
+  width: 19px;
+  height: 2px;
+  background: #28784c;
+}
+
+#viewFlashList > div:first-child h2::before {
+  background: #c5a15b;
+}
+
+#viewExamList > div:first-child > button,
+#viewFlashList > div:first-child > button {
+  padding: 10px 19px;
+  border: 1px solid #dce9df;
+  border-radius: 9px;
+  background: white;
+  color: #153d29;
+  font-weight: 700;
+  transition: all .2s ease;
+}
+
+#viewExamList > div:first-child > button:hover,
+#viewFlashList > div:first-child > button:hover {
+  background: #153d29;
+  border-color: #153d29;
+  color: white;
+}
+
+#examListContainer,
+#flashListContainer {
+  align-items: stretch;
+  gap: 19px;
+}
+
+#examListContainer > .folder-card,
+#flashListContainer > .folder-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  min-width: 0;
+  padding: 25px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e1ebe3;
+  border-radius: 16px;
+  box-shadow: 0 3px 14px rgba(21,61,41,.035);
+  transition: transform .22s ease,
+              border-color .22s ease,
+              box-shadow .22s ease;
+}
+
+#examListContainer > .folder-card {
+  border-top: 3px solid #28784c;
+}
+
+#flashListContainer > .folder-card {
+  border-top: 3px solid #c5a15b;
+}
+
+#examListContainer > .folder-card:hover,
+#flashListContainer > .folder-card:hover {
+  transform: translateY(-4px);
+  border-color: #b8d1bf;
+  box-shadow: 0 12px 28px rgba(21,61,41,.085);
+}
+
+.folder-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.folder-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: #edf6ef;
+  color: #21663d;
+}
+
+.folder-card-icon.flash {
+  background: #faf4e8;
+  color: #9b7734;
+}
+
+.folder-card-number {
+  color: #a0b2a4;
+  font-family: 'Manrope',sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.folder-card h3 {
+  color: #153d29;
+  font-family: 'Manrope',sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+/* Small rounded pill tag with green border for Practice Exam files */
+.exam-tag-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.exam-tag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 12px;
+  border: 1.5px solid #28784c;
+  border-radius: 9999px;
+  background: #f2f9f4;
+  color: #153d29;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  line-height: 1.4;
+}
+
+.folder-card-description {
+  margin-top: 10px;
+  color: #718076;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.folder-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-top: 19px;
+}
+
+.folder-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid #e6eee7;
+  border-radius: 7px;
+  background: #f7faf7;
+  color: #52675a;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.folder-card-divider {
+  height: 1px;
+  margin: 20px 0;
+  background: #edf1ed;
+}
+
+.folder-card-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+
+.folder-card-action button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 11px 16px;
+  border: 1px solid #153d29;
+  border-radius: 9px;
+  background: #153d29;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all .2s ease;
+}
+
+.folder-card-action button.secondary-action {
+  background: #eff6f0;
+  border-color: #b8d1bf;
+  color: #153d29;
+}
+
+.folder-card-action button.secondary-action:hover:not(:disabled) {
+  background: #dcece0;
+  border-color: #28784c;
+  color: #103221;
+  box-shadow: none;
+}
+
+.folder-card-action button:hover:not(:disabled) {
+  background: #28784c;
+  border-color: #28784c;
+  box-shadow: 0 4px 12px rgba(40,120,76,.16);
+}
+
+.folder-card-action button:focus-visible {
+  outline: 3px solid rgba(40,120,76,.25);
+  outline-offset: 3px;
+}
+
+.folder-action-arrow {
+  font-size: 17px;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+
+.folder-card-action button:hover .folder-action-arrow {
+  transform: translateX(3px);
+}
+
+/* Empty states */
+
+.folder-empty {
+  grid-column: 1 / -1;
+  padding: 55px 25px;
+  border: 1px dashed #cbdccd;
+  border-radius: 16px;
+  background: white;
+  text-align: center;
+}
+
+.folder-empty-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 17px;
+  border-radius: 15px;
+  background: #eff6f0;
+  color: #28784c;
+  font-size: 23px;
+}
+
+.folder-empty h3 {
+  color: #153d29;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.folder-empty p {
+  max-width: 390px;
+  margin: 8px auto 0;
+  color: #78867c;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Loading */
+
+.folder-loading {
+  grid-column: 1 / -1;
+  padding: 45px 20px;
+  border: 1px solid #e3ebe5;
+  border-radius: 15px;
+  background: white;
+  text-align: center;
+  color: #28784c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.folder-loading-indicator {
+  width: 27px;
+  height: 27px;
+  margin: 0 auto 13px;
+  border: 3px solid #e2eee4;
+  border-top-color: #28784c;
+  border-radius: 50%;
+  animation: folderSpin .75s linear infinite;
+}
+
+@keyframes folderSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* PAGE HEADERS */
+
+#viewFlashStudy > div:first-child {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: none;
+}
+
+/* CONTENT CARDS */
+
+#viewExamLobby > div,
+#viewFlashLobby > div,
+#viewFlashTest > div.test-card,
+#viewFlashTestResult > div:first-child,
+#viewExamResult > div:first-child,
+#examQuestionsForm > div,
+#resultSummaryList > div,
+#flashTestSummaryList > div {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(24,59,39,.045);
+}
+
+#viewExamLobby > div,
+#viewFlashLobby > div {
+  padding: 30px;
+}
+
+/* REDESIGNED EXAM LOBBY SECTION CARDS */
+
+.lobby-section-card {
+  background: #f8fbf9;
+  border: 1px solid #d9e7dc;
+  border-left: 4px solid #28784c;
+  border-radius: 14px;
+  padding: 18px 20px;
+  transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.lobby-section-card:hover {
+  background: #ffffff;
+  border-color: #b7d2be;
+  box-shadow: 0 6px 18px rgba(21,61,41,.06);
+}
+
+.lobby-section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lobby-section-title {
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: #153d29;
+  letter-spacing: -.02em;
+}
+
+.lobby-section-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: #21663d;
+  background: #ffffff;
+  border: 1px solid #cce0d0;
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+
+.lobby-section-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed #d5e4d9;
+}
+
+.lobby-btn-take {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+  min-height: 42px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #153d29;
+  border: 1px solid #153d29;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lobby-btn-take:hover {
+  background: #28784c;
+  border-color: #28784c;
+}
+
+.lobby-btn-review {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+  min-height: 42px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1.5px solid #28784c;
+  color: #153d29;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lobby-btn-review:hover {
+  background: #edf6ef;
+  border-color: #153d29;
+}
+
+/* EXAM SECTION HEADERS */
+
+.exam-section-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px 20px;
+  border-left: 4px solid var(--green);
+  border-radius: 12px;
+  background: #edf6ef;
+  box-shadow: none !important;
+  border-top: 1px solid #d5e6d8 !important;
+  border-right: 1px solid #d5e6d8 !important;
+  border-bottom: 1px solid #d5e6d8 !important;
+  margin-top: 10px;
+}
+
+.exam-section-banner:first-child {
+  margin-top: 0;
+}
+
+.exam-section-banner-title {
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--forest);
+  letter-spacing: -.02em;
+}
+
+.exam-section-banner-count {
+  font-size: 11px;
+  font-weight: 700;
+  color: #21663d;
+  background: #ffffff;
+  border: 1px solid #cce0d0;
+  padding: 4px 10px;
+  border-radius: 9999px;
+}
+
+/* QUESTIONS */
+
+#examQuestionsForm {
+  gap: 16px;
+}
+
+#examQuestionsForm > div.question-card {
+  padding: 24px;
+}
+
+#examQuestionsForm h3 {
+  font-family: 'Inter',sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.75;
+  color: var(--forest);
+}
+
+.choice-option {
+  min-height: 53px;
+  border: 1px solid #e7eee8;
+  background: white;
+  border-radius: 11px;
+  transition: background .18s ease,border-color .18s ease;
+}
+
+.choice-option:hover {
+  border-color: #a8c9b1;
+  background: #f8fbf8;
+}
+
+.choice-option:has(input:checked) {
+  border-color: #398458;
+  background: #eff7f0;
+  box-shadow: inset 0 0 0 1px rgba(40,120,76,.12);
+}
+
+.choice-option.review-correct {
+  border: 2px solid #28784c;
+  background: #e9f6ec;
+  box-shadow: 0 2px 8px rgba(40,120,76,.08);
+}
+
+.choice-option.review-correct span.choice-text {
+  color: #103221;
+  font-weight: 700;
+}
+
+.review-answer-badge {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  background: #28784c;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.choice-option span {
+  color: #34483a;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+input[type="radio"] {
+  accent-color: var(--green);
+}
+
+/* EXAM TIMER */
+
+#viewExamActive > .exam-top-bar {
+  background: var(--forest);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(16,54,36,.12);
+}
+
+#examTimerDisplay {
+  font-size: 15px;
+  letter-spacing: .04em;
+}
+
+.exam-sticky-timer {
+  position: sticky;
+  top: 10px;
+  z-index: 30;
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+  margin-top: -8px;
+}
+
+.exam-sticky-timer-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border-radius: 9999px;
+  background: var(--forest);
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,.16);
+  box-shadow: 0 6px 18px rgba(16,54,36,.22);
+}
+
+/* RESULTS */
+
+#resultScore,
+#flashTestResultScore {
+  font-family: 'Manrope',sans-serif;
+  font-size: clamp(54px,8vw,72px);
+  font-weight: 800;
+  color: var(--forest);
+  letter-spacing: -.06em;
+}
+
+#resultSummaryList > div.result-item-card,
+#flashTestSummaryList > div {
+  padding: 22px;
+}
+
+#resultBreakdown,
+#flashTestResultBreakdown {
+  font-size: 15px;
+}
+
+/* FLASHCARDS */
+
+.flashcard-perspective {
+  perspective: 1400px;
+  touch-action: pan-y;
+}
+
+.flashcard-inner {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .6s cubic-bezier(.22,1,.36,1);
+}
+
+.flashcard-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-swipe-wrap {
+  transition: transform .22s ease, opacity .22s ease;
+  will-change: transform, opacity;
+}
+
+.flashcard-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 19px;
+  box-shadow: 0 7px 22px rgba(24,59,39,.07);
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(145deg,#245b3c,#153c29);
+}
+
+#flashFrontText,
+#flashBackText {
+  font-size: clamp(20px,3vw,25px);
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+#viewFlashStudy > div:nth-child(2) {
+  background: #f0f5f1;
+  border: 1px solid #e0e9e2;
+  border-radius: 13px;
+}
+
+/* Flashcard Configuration Toggle Switches */
+.config-toggle-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  border: 1px solid #e3ebe5;
+  border-radius: 12px;
+  background: #f8fbf8;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease;
+}
+
+.config-toggle-card:hover {
+  border-color: #a8c9b1;
+  background: #f1f7f2;
+}
+
+.config-switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 26px;
+  flex-shrink: 0;
+}
+
+.config-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.config-slider {
+  position: absolute;
+  inset: 0;
+  background-color: #cbd5cf;
+  border-radius: 9999px;
+  transition: background-color .2s ease;
+}
+
+.config-slider::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform .2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,.15);
+}
+
+.config-switch input:checked + .config-slider {
+  background-color: #28784c;
+}
+
+.config-switch input:checked + .config-slider::before {
+  transform: translateX(20px);
+}
+
+/* Unscrollable Test Your Knowledge viewport layout */
+body.flash-test-locked {
+  overflow: hidden;
+  height: 100dvh;
+}
+
+body.flash-test-locked > main {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  max-width: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 8px;
+  padding-right: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+body.flash-test-locked > footer {
+  display: none;
+}
+
+#viewFlashTest.flash-test-locked-view {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  max-width: 960px;
+  height: 100%;
+  padding-bottom: 0;
+  gap: 8px;
+  overflow: hidden;
+}
+
+#viewFlashTest.flash-test-locked-view.hidden {
+  display: none;
+}
+
+#viewFlashTest.flash-test-locked-view > .test-card {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 12px;
+  overflow: hidden;
+}
+
+/* Built-in On-Screen Keyboard for Test Your Knowledge */
+.built-in-answer-box {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1.5px solid #28784c;
+  border-radius: 12px;
+  background: #f8fbf8;
+  color: #153d29;
+  font-size: 15px;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.built-in-answer-placeholder {
+  color: #87988d;
+  font-weight: 400;
+}
+
+.built-in-keyboard {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 7px;
+  padding: 8px 4px;
+  border: 1px solid #dce9df;
+  border-radius: 16px;
+  background: #eef4ef;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.built-in-kb-row {
+  display: flex;
+  width: 100%;
+  justify-content: stretch;
+  gap: 4px;
+}
+
+.built-in-key {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 46px;
+  padding: 0;
+  border: 1px solid #d5e2d8;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #153d29;
+  font-size: 17px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 2px rgba(21,61,41,.08);
+}
+
+.built-in-key:hover {
+  background: #f3f9f4;
+  border-color: #9ec2aa;
+}
+
+.built-in-key:active {
+  transform: scale(.96);
+  background: #dcece0;
+}
+
+.built-in-key.fn-key {
+  flex: 1.55 1 0;
+  background: #dfe9e2;
+  color: #153d29;
+  font-size: 15px;
+}
+
+.built-in-key.space-key {
+  flex: 5 1 0;
+  font-size: 14px;
+  color: #52675a;
+}
+
+.built-in-key.shift-active {
+  background: #153d29;
+  border-color: #153d29;
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  body.flash-test-locked > main {
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  #viewFlashTest.flash-test-locked-view {
+    gap: 6px;
+  }
+
+  #viewFlashTest.flash-test-locked-view > .test-card {
+    border-radius: 14px 14px 0 0;
+    padding: 12px 6px 8px;
+  }
+
+  .built-in-keyboard {
+    width: 100vw;
+    margin-left: -6px;
+    border-radius: 12px 12px 0 0;
+    padding: 6px 3px;
+    gap: 5px;
+  }
+
+  .built-in-kb-row {
+    gap: 3px;
+  }
+
+  .built-in-key {
+    height: 48px;
+    font-size: 19px;
+    border-radius: 7px;
+  }
+
+  .built-in-key.fn-key {
+    height: 48px;
+    font-size: 15px;
+  }
+
+  .built-in-key.space-key {
+    height: 46px;
+    font-size: 14px;
+  }
+}
+
+/* MODAL */
+
+#confirmModal > div,
+#durationModal > div {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 18px 55px rgba(0,0,0,.15);
+}
+
+#modalTitle,
+#durationModalTitle {
+  font-family: 'Manrope',sans-serif;
+  font-weight: 800;
+}
+
+#modalMessage {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+  background: white;
+  border-top: 1px solid var(--border);
+  color: #718076;
+}
+
+footer .font-editorial {
+  color: var(--forest);
+}
+
+/* RESPONSIVE */
+
+@media(min-width:768px) {
+  .main-header { height: 450px; }
+  .hero-panel { padding: 36px 42px; }
+  .hero-description { font-size: 16px; }
+
+  #examListContainer > .folder-card,
+  #flashListContainer > .folder-card {
+    min-height: 240px;
+  }
+}
+
+@media(max-width:640px) {
+  .main-header { height: 400px; }
+
+  .hero-content {
+    padding: 20px 16px 55px;
+  }
+
+  .hero-panel {
+    padding: 24px 20px;
+  }
+
+  .hero-title {
+    font-size: 33px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  main {
+    padding-top: 28px;
+    padding-bottom: 40px;
+  }
+
+  .subject-card { padding: 22px; }
+
+  #viewExamLobby > div,
+  #viewFlashLobby > div { padding: 22px; }
+
+  #examQuestionsForm > div.question-card { padding: 19px; }
+
+  #viewExamList > div:first-child,
+  #viewFlashList > div:first-child {
+    padding: 22px 20px;
+  }
+
+  #examListSubject,
+  #flashListSubject {
+    font-size: 24px;
+  }
+
+  #examListContainer,
+  #flashListContainer {
+    gap: 14px;
+  }
+
+  #examListContainer > .folder-card,
+  #flashListContainer > .folder-card {
+    padding: 21px;
+  }
+
+  .folder-card h3 {
+    font-size: 18px;
+  }
+
+  .folder-card-action button {
+    width: 100%;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+
+  .folder-loading-indicator {
+    animation: none !important;
+  }
+}
+</style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+<!-- HERO HEADER -->
+
+<header class="main-header">
+
+  <div id="heroSlides" class="absolute inset-0 z-0">
+
+    <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80"
+      alt="Agricultural field" class="hero-slide active">
+
+    <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1600&q=80"
+      alt="Agricultural crops" class="hero-slide">
+
+    <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1600&q=80"
+      alt="Young plants" class="hero-slide">
+
+    <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1600&q=80"
+      alt="Fresh harvest" class="hero-slide">
+
+  </div>
+
+  <div class="hero-overlay"></div>
+  <div class="hero-bottom-fade"></div>
+
+  <div class="hero-content">
+
+    <div class="hero-panel" id="heroPanel">
+
+      <div class="hero-eyebrow">
+        Agricultural Licensure Review
+      </div>
+
+      <h1 id="heroIntroText" class="hero-title" aria-live="polite">
+        Preparing Future Agriculturists for Success.
+      </h1>
+
+      <p id="heroDescription" class="hero-description">
+        A dedicated learning space for strengthening agricultural knowledge, developing confidence, and preparing for professional excellence.
+      </p>
+
+      <div id="heroDots" class="hero-dots" aria-label="Introduction slides">
+        <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+        <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- MAIN -->
+
+<main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+<!-- HOME -->
+
+<section id="viewHome" class="space-y-12">
+
+  <div>
+    <div id="subjectsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+  </div>
+
+  <div class="relative overflow-hidden p-6 sm:p-10 lg:p-11 space-y-8">
+
+    <div class="relative border-b border-green-800/15 pb-6">
+
+      <span class="text-xs font-bold tracking-[.15em] uppercase text-emerald-700">
+        Welcome to
+      </span>
+
+      <h2 class="section-heading text-3xl sm:text-4xl mt-2">
+        AgriBoard Prep
+      </h2>
+
+      <p class="mt-4 text-base text-[#52665a] leading-relaxed max-w-4xl">
+        AgriBoard Prep brings together structured practice sets and active-recall review cards across all core agriculture licensure disciplines. Study at your own pace, test your readiness under timed conditions, and strengthen mastery before exam day.
+      </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+      <div class="rounded-2xl bg-white border border-green-100 p-6 sm:p-7">
+
+        <div class="w-9 h-1 rounded-full bg-emerald-700 mb-4"></div>
+
+        <h3 class="text-xl font-bold text-emerald-950 mb-3">
+          About Us
+        </h3>
+
+        <p class="body-copy">
+          We are an educational study initiative created for agriculture graduates and reviewees preparing for the board examination. Our materials are organized by subject area so learners can focus clearly on fundamentals, applied concepts, and recall speed.
+        </p>
+
+      </div>
+
+      <div class="rounded-2xl bg-white border border-green-100 p-6 sm:p-7">
+
+        <div class="w-9 h-1 rounded-full bg-amber-500 mb-4"></div>
+
+        <h3 class="text-xl font-bold text-emerald-950 mb-3">
+          Our Commitment
+        </h3>
+
+        <p class="body-copy">
+          We are committed to accessible, reliable, and distraction-free review tools that cultivate discipline, accuracy, and confidence—supporting the next generation of professionals serving farms, communities, and food systems.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PRACTICE EXAM FOLDER -->
+
+<section id="viewExamList" class="hidden space-y-6">
+
+  <div class="flex flex-wrap items-center justify-between gap-4 bg-white border border-emerald-100 p-6">
+
+    <div>
+      <p id="examListSubject" class="font-editorial text-2xl sm:text-3xl font-bold text-emerald-950"></p>
+      <h2 class="text-xs font-bold uppercase tracking-widest text-emerald-700 mt-2">Practice Exams</h2>
+    </div>
+
+    <button onclick="navigateHome()"
+      class="px-4 py-2.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-sm font-semibold">
+      ← Back to Subjects
+    </button>
+
+  </div>
+
+  <div id="examListContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+</section>
+
+<!-- EXAM LOBBY (REDESIGNED) -->
+
+<section id="viewExamLobby" class="hidden max-w-3xl mx-auto">
+
+  <div class="rounded-2xl bg-white border border-emerald-100 space-y-6">
+
+    <div class="flex flex-wrap items-start justify-between gap-4 border-b border-emerald-100 pb-5">
+
+      <div>
+        <p id="lobbySubject" class="text-xs font-bold uppercase tracking-widest text-emerald-700"></p>
+        <h2 id="lobbyTitle" class="font-editorial text-2xl sm:text-3xl font-bold text-emerald-950 mt-1.5"></h2>
+      </div>
+
+      <button type="button" onclick="openExamFolder(state.currentSubject)"
+        class="px-4 py-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-sm font-semibold shrink-0 border border-emerald-200/70">
+        ← Back to Exams
+      </button>
+
+    </div>
+
+    <div>
+      <h3 class="text-xs font-bold uppercase tracking-widest text-emerald-800 mb-2">
+        Coverage & Description
+      </h3>
+
+      <p id="lobbyDescription" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+    </div>
+
+    <!-- Redesigned Section List -->
+    <div id="lobbySectionsWrap" class="hidden space-y-3">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xs font-bold uppercase tracking-widest text-emerald-800">
+          Section
+        </h3>
+        <span id="lobbySectionsMeta" class="text-xs font-semibold text-slate-500"></span>
+      </div>
+      <div id="lobbySectionsList" class="space-y-3"></div>
+    </div>
+
+    <!-- Full Exam Action Buttons -->
+    <div id="lobbyFullExamActions" class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-emerald-100">
+      <button type="button" onclick="openDurationModal(null)"
+        class="flex-1 px-6 py-3 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-semibold text-sm">
+        Start Full Exam
+      </button>
+      <button type="button" onclick="startExam(null, true)"
+        class="flex-1 px-6 py-3 rounded-xl bg-white hover:bg-emerald-50 text-emerald-900 font-semibold text-sm border border-emerald-700">
+        Review All Answers
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ACTIVE EXAM / REVIEW MODE -->
+
+<section id="viewExamActive" class="hidden max-w-3xl mx-auto space-y-4">
+
+  <div class="exam-top-bar rounded-xl text-white px-4 py-2.5 flex items-center justify-between gap-3">
+
+    <button type="button" onclick="confirmExitExam()"
+      class="text-xs sm:text-sm font-semibold text-emerald-100 hover:text-white shrink-0">
+      ← Exit
+    </button>
+
+    <div class="min-w-0 flex-1 text-center">
+      <p id="activeExamTitle" class="text-xs sm:text-sm font-bold truncate"></p>
+      <p id="activeProgressText" class="text-[11px] text-emerald-200 leading-tight"></p>
+    </div>
+
+    <span id="activeModeBadge" class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-400/20 text-amber-200 border border-amber-300/30 hidden shrink-0">
+      Review
+    </span>
+
+  </div>
+
+  <div id="examTimerWrap" class="exam-sticky-timer">
+    <div class="exam-sticky-timer-pill">
+      <span class="text-[10px] uppercase tracking-widest text-emerald-300 font-semibold">Time</span>
+      <span id="examTimerDisplay" class="font-mono font-bold">60:00</span>
+    </div>
+  </div>
+
+  <form id="examQuestionsForm" class="space-y-5"
+    onsubmit="event.preventDefault(); confirmSubmitExam();"></form>
+
+  <div id="examSubmitWrap" class="pt-2 pb-8">
+    <button onclick="confirmSubmitExam()" type="button"
+      class="w-full px-8 py-3.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-semibold">
+      Submit Exam
+    </button>
+  </div>
+
+  <div id="examReviewExitWrap" class="hidden pt-2 pb-8">
+    <button onclick="openExamLobby(state.currentExam)" type="button"
+      class="w-full px-8 py-3.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-semibold">
+      Back to Exam Configuration
+    </button>
+  </div>
+
+</section>
+
+<!-- RESULTS -->
+
+<section id="viewExamResult" class="hidden max-w-3xl mx-auto space-y-6">
+
+  <div class="rounded-2xl bg-white border border-emerald-100 p-7 sm:p-9 text-center space-y-4">
+
+    <p id="resultExamTitle" class="text-xs font-bold uppercase tracking-widest text-emerald-700"></p>
+
+    <div id="resultScore" class="text-6xl font-bold text-emerald-950">0%</div>
+
+    <div id="resultBadge" class="inline-flex items-center px-4 py-1.5 rounded-full text-sm font-bold"></div>
+
+    <p id="resultBreakdown" class="text-sm text-slate-600"></p>
+
+  </div>
+
+  <div id="resultSummaryList" class="space-y-4"></div>
+
+  <div class="flex flex-wrap justify-center gap-3 pb-8">
+
+    <button onclick="retakeExam()"
+      class="px-7 py-3 rounded-lg bg-emerald-800 text-white font-semibold">
+      Retake Exam
+    </button>
+
+    <button onclick="openExamFolder(state.currentSubject)"
+      class="px-7 py-3 rounded-lg bg-white text-emerald-900 font-semibold border border-emerald-200">
+      Back to Exams
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FLASHCARD FOLDER -->
+
+<section id="viewFlashList" class="hidden space-y-6">
+
+  <div class="flex flex-wrap items-center justify-between gap-4 rounded-xl bg-white border border-emerald-100 p-5">
+
+    <div>
+      <p id="flashListSubject" class="font-editorial text-2xl sm:text-3xl font-bold text-emerald-950"></p>
+      <h2 class="text-xs font-bold tracking-widest text-emerald-700 mt-2">FLASHCARDS</h2>
+    </div>
+
+    <button onclick="navigateHome()"
+      class="px-4 py-2.5 rounded-lg bg-emerald-50 text-emerald-900 text-sm font-semibold">
+      ← Back to Subjects
+    </button>
+
+  </div>
+
+  <div id="flashListContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+</section>
+
+<!-- FLASHCARD CONFIGURATION LOBBY -->
+
+<section id="viewFlashLobby" class="hidden max-w-3xl mx-auto">
+
+  <div class="rounded-2xl bg-white border border-emerald-100 p-6 sm:p-8 space-y-6">
+
+    <div class="flex flex-wrap items-start justify-between gap-4 border-b border-emerald-100 pb-5">
+      <div>
+        <p id="flashLobbySubject" class="text-xs font-bold uppercase tracking-widest text-emerald-700"></p>
+        <h2 id="flashLobbyTitle" class="font-editorial text-3xl font-bold text-emerald-950 mt-2"></h2>
+      </div>
+      <button type="button" onclick="openFlashFolder(state.currentSubject)"
+        class="px-4 py-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-sm font-semibold">
+        ← Back to Sets
+      </button>
+    </div>
+
+    <div>
+      <h3 class="text-xs font-bold uppercase tracking-widest text-emerald-800 mb-2">
+        Deck Overview
+      </h3>
+      <p id="flashLobbyDescription" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+    </div>
+
+    <div class="space-y-3">
+      <h3 class="text-xs font-bold uppercase tracking-widest text-emerald-800 mb-2">
+        Flashcard Configuration
+      </h3>
+
+      <label class="config-toggle-card" for="flashShuffleToggle">
+        <div>
+          <p class="text-sm font-bold text-emerald-950">Shuffle Cards</p>
+          <p class="text-xs text-slate-500">Randomize the order of flashcards before starting the session.</p>
+        </div>
+        <span class="config-switch">
+          <input type="checkbox" id="flashShuffleToggle">
+          <span class="config-slider"></span>
+        </span>
+      </label>
+
+      <label class="config-toggle-card" for="flashReverseToggle">
+        <div>
+          <p class="text-sm font-bold text-emerald-950">Reverse Cards</p>
+          <p class="text-xs text-slate-500">Show the back (definition/answer) first and reveal the front term.</p>
+        </div>
+        <span class="config-switch">
+          <input type="checkbox" id="flashReverseToggle">
+          <span class="config-slider"></span>
+        </span>
+      </label>
+    </div>
+
+    <div class="pt-1">
+      <button type="button" onclick="startFlashStudy()"
+        class="w-full sm:w-auto px-8 py-3 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white font-semibold">
+        Start Review
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- FLASHCARD REVIEWER -->
+
+<section id="viewFlashStudy" class="hidden max-w-3xl mx-auto space-y-5">
+
+  <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white border border-emerald-100 p-5">
+
+    <div>
+      <p id="flashStudySubject" class="text-xs font-bold tracking-widest text-emerald-700"></p>
+      <h2 id="flashStudyTitle" class="font-editorial text-2xl font-bold text-emerald-950 mt-1"></h2>
+    </div>
+
+    <button onclick="openFlashFolder(state.currentSubject)"
+      class="text-sm font-semibold text-emerald-800 hover:text-emerald-950">
+      Back to Sets
+    </button>
+
+  </div>
+
+  <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white border border-emerald-100 px-4 py-3">
+
+    <span id="flashModeIndicator" class="text-xs font-semibold text-emerald-800"></span>
+
+    <span id="flashCounter" class="text-sm font-semibold text-slate-500"></span>
+
+  </div>
+
+  <div id="flashSwipeContainer" class="flashcard-swipe-wrap">
+    <div id="flashcardPerspective" class="flashcard-perspective cursor-pointer select-none"
+      role="button"
+      tabindex="0"
+      aria-label="Flip flashcard"
+      onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipFlashcard();}">
+
+      <div id="flashcardInner" class="flashcard-inner w-full min-h-[290px] sm:min-h-[340px]">
+
+        <div class="flashcard-face absolute inset-0 bg-white border border-emerald-200 p-6 sm:p-10 flex flex-col items-center justify-center text-center">
+
+          <span id="flashFrontLabel"
+            class="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full mb-5">
+            Front
+          </span>
+
+          <p id="flashFrontText" class="text-emerald-950"></p>
+
+          <span class="mt-7 text-xs font-medium text-emerald-700/60">
+            Tap anywhere on the card to reveal the answer
+          </span>
+
+        </div>
+
+        <div class="flashcard-face flashcard-back absolute inset-0 text-white border border-emerald-700 p-6 sm:p-10 flex flex-col items-center justify-center text-center">
+
+          <span id="flashBackLabel"
+            class="text-xs font-bold uppercase tracking-widest text-emerald-200 bg-white/10 px-3 py-1 rounded-full mb-5">
+            Back
+          </span>
+
+          <p id="flashBackText" class="text-white"></p>
+
+          <span class="mt-7 text-xs text-emerald-200/75">
+            Tap to return to the question
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flex items-center justify-between gap-4">
+
+    <button onclick="prevFlashcard()"
+      class="flex-1 px-5 py-3 rounded-xl bg-white text-emerald-900 font-semibold border border-emerald-200 hover:bg-emerald-50">
+      Previous
+    </button>
+
+    <button onclick="nextFlashcard()"
+      class="flex-1 px-5 py-3 rounded-xl bg-emerald-800 text-white font-semibold hover:bg-emerald-900">
+      Next
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FLASHCARD TEST YOUR KNOWLEDGE -->
+
+<section id="viewFlashTest" class="hidden flash-test-locked-view max-w-3xl mx-auto">
+
+  <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white border border-emerald-100 px-4 py-3 shrink-0">
+
+    <div>
+      <p id="flashTestSubject" class="text-xs font-bold uppercase tracking-widest text-emerald-700"></p>
+      <h2 id="flashTestTitle" class="font-editorial text-xl sm:text-2xl font-bold text-emerald-950 mt-0.5"></h2>
+    </div>
+
+    <button type="button" onclick="confirmExitFlashTest()"
+      class="text-sm font-semibold text-emerald-800 hover:text-emerald-950">
+      Exit Test
+    </button>
+
+  </div>
+
+  <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-[#f0f5f1] border border-[#e0e9e2] px-4 py-2 shrink-0">
+    <span class="text-xs font-semibold text-emerald-800">
+      Test Your Knowledge · No Time Limit
+    </span>
+    <span id="flashTestCounter" class="text-sm font-semibold text-slate-600"></span>
+  </div>
+
+  <div class="test-card rounded-2xl bg-white">
+
+    <div class="text-center space-y-2 overflow-y-auto min-h-0 px-1">
+      <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+        Definition / Description
+      </span>
+      <p id="flashTestPrompt" class="text-lg sm:text-2xl font-semibold text-emerald-950 leading-snug"></p>
+    </div>
+
+    <div class="space-y-2.5 pt-2 border-t border-emerald-100 shrink-0">
+      <div>
+        <span class="block text-[11px] font-bold uppercase tracking-widest text-emerald-800 mb-1">
+          Your Answer
+        </span>
+        <div id="flashTestAnswerDisplay" class="built-in-answer-box" aria-live="polite">
+          <span id="flashTestAnswerText" class="built-in-answer-placeholder">Tap keys below to type your answer...</span>
+          <button type="button" onclick="clearFlashTestAnswer()"
+            class="text-xs font-semibold text-emerald-800 hover:text-emerald-950 shrink-0 px-2 py-1 rounded">
+            Clear
+          </button>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-3">
+        <button type="button" id="flashTestPrevBtn" onclick="prevFlashTestCard()"
+          class="flex-1 px-4 py-2.5 rounded-xl bg-white text-emerald-900 font-semibold border border-emerald-200 hover:bg-emerald-50">
+          Prev
+        </button>
+        <button type="button" id="flashTestNextBtn" onclick="submitFlashTestAnswer()"
+          class="flex-1 px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-semibold">
+          Next
+        </button>
+      </div>
+
+      <div id="builtInKeyboard" class="built-in-keyboard" role="group" aria-label="Built-in keyboard"></div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FLASHCARD TEST RESULTS -->
+
+<section id="viewFlashTestResult" class="hidden max-w-3xl mx-auto space-y-6">
+
+  <div class="rounded-2xl bg-white border border-emerald-100 p-7 sm:p-9 text-center space-y-4">
+
+    <p id="flashTestResultTitle" class="text-xs font-bold uppercase tracking-widest text-emerald-700"></p>
+
+    <div id="flashTestResultScore" class="font-editorial text-6xl font-bold text-emerald-950">0%</div>
+
+    <div id="flashTestResultBadge" class="inline-flex items-center px-4 py-1.5 rounded-full text-sm font-bold"></div>
+
+    <p id="flashTestResultBreakdown" class="text-sm text-slate-600"></p>
+
+  </div>
+
+  <div id="flashTestSummaryList" class="space-y-4"></div>
+
+  <div class="flex flex-wrap justify-center gap-3 pb-8">
+
+    <button type="button" onclick="startFlashTest(state.currentFlashSet)"
+      class="px-7 py-3 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white font-semibold">
+      Retake Test
+    </button>
+
+    <button type="button" onclick="openFlashFolder(state.currentSubject)"
+      class="px-7 py-3 rounded-lg bg-white text-emerald-900 font-semibold border border-emerald-200 hover:bg-emerald-50">
+      Back to Sets
+    </button>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="py-7 text-center text-sm">
+
+  <p class="font-editorial text-lg font-bold text-emerald-950">
+    AgriBoard Prep
+  </p>
+
+  <p class="mt-1 text-xs tracking-wide">
+    &copy; <span id="footerYear">2026</span> AgriBoard Prep. All Rights Reserved.
+  </p>
+
+</footer>
+
+<!-- EXAM DURATION MODAL -->
+
+<div id="durationModal"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-emerald-950/60 backdrop-blur-sm p-4">
+
+  <div class="w-full max-w-md rounded-2xl bg-white border border-emerald-100 p-6 space-y-5">
+
+    <div>
+      <p id="durationModalSubtitle" class="text-xs font-bold uppercase tracking-widest text-emerald-700"></p>
+      <h3 id="durationModalTitle" class="text-2xl font-bold text-emerald-950 mt-1">
+        Select Exam Duration
+      </h3>
+    </div>
+
+    <div class="space-y-2">
+      <label for="timerSelect" class="block text-sm font-semibold text-emerald-900">
+        Timer Setting
+      </label>
+      <select id="timerSelect" class="w-full rounded-xl border border-emerald-200 bg-white px-4 py-3 text-sm font-medium text-emerald-950">
+        <option value="5">5 seconds</option>
+        <option value="3600" selected>60 mins (default)</option>
+        <option value="7200">120 mins</option>
+        <option value="0">No Timer</option>
+      </select>
+    </div>
+
+    <div class="flex items-center justify-end gap-3 pt-2">
+      <button type="button" id="durationCancelBtn"
+        class="px-5 py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold">
+        Cancel
+      </button>
+      <button type="button" id="durationStartBtn"
+        class="px-6 py-2.5 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-sm font-semibold">
+        Start Exam
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- CONFIRMATION MODAL -->
+
+<div id="confirmModal"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-emerald-950/60 backdrop-blur-sm p-4">
+
+  <div class="w-full max-w-md rounded-2xl bg-white border border-emerald-100 p-6 space-y-5">
+
+    <h3 id="modalTitle" class="text-2xl font-bold text-emerald-950">
+      Confirm Action
+    </h3>
+
+    <p id="modalMessage" class="text-sm text-slate-600 leading-relaxed"></p>
+
+    <div class="flex items-center justify-end gap-3 pt-2">
+
+      <button type="button" id="modalCancelBtn"
+        class="px-5 py-2.5 rounded-lg bg-slate-100 text-slate-700 text-sm font-semibold">
+        Cancel
+      </button>
+
+      <button type="button" id="modalConfirmBtn"
+        class="px-5 py-2.5 rounded-lg bg-emerald-800 text-white text-sm font-semibold">
+        Confirm
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+
+/* =====================================
+   SUBJECTS
+===================================== */
+
+const SUBJECTS = [
+  {
+    name: "Crop Science",
+    description: "Plant physiology, agronomy, genetics, breeding, seed technology, and crop production systems.",
+    icon: `<svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8m0 0c0-5-4-8-9-8 0 5 3 9 9 8zm0 0c0-5 4-8 9-8 0 5-3 9-9 8z"/></svg>`
+  },
+  {
+    name: "Crop Protection",
+    description: "Entomology, plant pathology, weed science, integrated pest management, and safe pesticide use.",
+    icon: `<svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z"/></svg>`
+  },
+  {
+    name: "Animal Science",
+    description: "Livestock nutrition, anatomy, physiology, breeding, reproduction, and herd management.",
+    icon: `<svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 14l2-5 4 1 3-3 5 1 2 4-2 6H6l-2-2z"/></svg>`
+  },
+  {
+    name: "Soil Science",
+    description: "Soil physics, chemistry, microbiology, fertility management, conservation, and classification.",
+    icon: `<svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16h18M5 12h14M8 8h8M4 20h16"/></svg>`
+  },
+  {
+    name: "Agricultural Economics and Marketing",
+    description: "Farm management, supply chains, price analysis, agribusiness finance, and trade policy.",
+    icon: `<svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M17 7h4v4"/></svg>`
+  },
+  {
+    name: "Agricultural Extension and Communication",
+    description: "Adult learning, community organizing, participatory rural appraisal, and advisory media.",
+    icon: `<svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8M8 14h5m8-2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`
+  }
+];
+
+/* =====================================
+   HERO INTRODUCTIONS
+===================================== */
+
+const HEADER_INTROS = [
+  {
+    title: "Preparing Future Agriculturists for Success.",
+    description: "A dedicated learning space for strengthening agricultural knowledge, developing confidence, and preparing for professional excellence."
+  },
+  {
+    title: "Rooted in Knowledge. Growing Through Learning.",
+    description: "Revisit essential agricultural concepts and build a stronger foundation for your professional journey."
+  },
+  {
+    title: "Your Journey Toward Licensure Starts Here.",
+    description: "Explore organized review materials designed to help you understand, practice, and master every subject."
+  },
+  {
+    title: "Learn Today. Lead Tomorrow.",
+    description: "Turn your agricultural education into lasting knowledge through consistent practice and meaningful review."
+  }
+];
+
+/* =====================================
+   FALLBACK DATA
+===================================== */
+
+const FALLBACK_DATA = {
+  exams: {
+    "Crop Science": [
+      {
+        id: "crop-science-1",
+        title: "Crop Science 1",
+        tag: "Anatomy and Physiology",
+        description: "Covers external and internal plant anatomy, tissue systems, photosynthesis pathways, and physiological processes.",
+        sections: [
+          {
+            title: "Part 1. External Anatomy",
+            questions: [
+              {
+                question: "Which external plant structure connects the leaf blade to the stem?",
+                choices: ["Petiole", "Stipule", "Node", "Internode"],
+                answer: "Petiole"
+              },
+              {
+                question: "What is the region of the stem where leaves and axillary buds originate?",
+                choices: ["Node", "Internode", "Apex", "Collar"],
+                answer: "Node"
+              },
+              {
+                question: "Which root system is characteristic of monocot crops such as rice and maize?",
+                choices: ["Fibrous root system", "Taproot system", "Tuberous root system", "Buttress root system"],
+                answer: "Fibrous root system"
+              }
+            ]
+          },
+          {
+            title: "Part 2. Internal Anatomy",
+            questions: [
+              {
+                question: "Which photosynthetic pathway is primarily found in maize and sugarcane?",
+                choices: ["C4 pathway", "C3 pathway", "CAM pathway", "Calvin-only cycle"],
+                answer: "C4 pathway"
+              },
+              {
+                question: "What physiological process regulates stomatal opening and closing in response to water stress?",
+                choices: ["Turgor pressure changes in guard cells", "Xylem cavitation", "Phloem translocation", "Chlorophyll fluorescence"],
+                answer: "Turgor pressure changes in guard cells"
+              },
+              {
+                question: "Which vascular tissue is primarily responsible for transporting water and dissolved minerals upward from the roots?",
+                choices: ["Xylem", "Phloem", "Cortex", "Pith"],
+                answer: "Xylem"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  flashcards: {
+    "Crop Science": [
+      {
+        id: "crop-science-fc-1",
+        title: "Crop Science 1",
+        cards: [
+          { front: "Photoperiodism", back: "The physiological reaction of plants to the lengths of day or night." },
+          { front: "Vernalization", back: "Induction of a plant's flowering process by exposure to prolonged cold temperatures." },
+          { front: "Tillering", back: "Production of lateral shoots from the base of grass and cereal crops." },
+          { front: "Ethylene", back: "Gaseous plant hormone involved in fruit ripening and senescence." }
+        ]
+      }
+    ]
+  }
+};
+
+/* =====================================
+   APPLICATION STATE
+===================================== */
+
+const state = {
+  currentSubject: null,
+  currentExam: null,
+  currentSectionIndex: null,
+  pendingSectionIndex: null,
+  isReviewMode: false,
+  currentFlashSet: null,
+  shuffledSections: [],
+  shuffledQuestions: [],
+  userAnswers: {},
+  timerRemaining: 3600,
+  timerInterval: null,
+  flashDeck: [],
+  flashIndex: 0,
+  flashReversed: false,
+  flashShuffled: false,
+  flashFlipped: false,
+  flashTestDeck: [],
+  flashTestIndex: 0,
+  flashTestAnswers: [],
+  flashTestShift: false,
+  heroIndex: 0,
+  heroInterval: null,
+  examFinished: false
+};
+
+/* =====================================
+   EXAM SECTION HELPERS
+===================================== */
+
+function getExamSections(exam) {
+  if (!exam) return [];
+  if (Array.isArray(exam.sections) && exam.sections.length) {
+    return exam.sections.filter(sec => sec && Array.isArray(sec.questions) && sec.questions.length);
+  }
+  if (Array.isArray(exam.questions) && exam.questions.length) {
+    return [{ title: null, description: exam.description || "", questions: exam.questions }];
+  }
+  return [];
+}
+
+function getExamQuestionCount(exam) {
+  return getExamSections(exam).reduce((sum, sec) => sum + sec.questions.length, 0);
+}
+
+/* =====================================
+   INITIALIZATION
+===================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("footerYear").textContent =
+    new Date().getFullYear();
+
+  renderSubjects();
+  initHeroAutoswipe();
+  initFlashcardSwipe();
+  initBuiltInKeyboard();
+  navigateHome();
+});
+
+/* =====================================
+   HERO SLIDESHOW
+===================================== */
+
+function initHeroAutoswipe() {
+  const slides = [...document.querySelectorAll(".hero-slide")];
+  const dots = [...document.querySelectorAll(".hero-dot")];
+
+  function setSlide(index) {
+    state.heroIndex = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === state.heroIndex);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("active", i === state.heroIndex);
+    });
+
+    const panel = document.getElementById("heroPanel");
+    const intro = HEADER_INTROS[state.heroIndex];
+
+    panel.style.opacity = "0";
+    panel.style.transform = "translateY(7px)";
+
+    setTimeout(() => {
+      document.getElementById("heroIntroText").textContent = intro.title;
+      document.getElementById("heroDescription").textContent = intro.description;
+
+      panel.style.opacity = "1";
+      panel.style.transform = "translateY(0)";
+    }, 250);
+  }
+
+  function restartTimer() {
+    clearInterval(state.heroInterval);
+
+    state.heroInterval = setInterval(() => {
+      setSlide(state.heroIndex + 1);
+    }, 6000);
+  }
+
+  dots.forEach(dot => {
+    dot.addEventListener("click", () => {
+      setSlide(Number(dot.dataset.slide));
+      restartTimer();
+    });
+  });
+
+  restartTimer();
+}
+
+/* =====================================
+   SUBJECT CARDS
+===================================== */
+
+function renderSubjects() {
+  const grid = document.getElementById("subjectsGrid");
+
+  const palettes = [
+    "from-[#14532d] to-[#22c55e]",
+    "from-[#0f3d2e] to-[#14b8a6]",
+    "from-[#365314] to-[#65a30d]",
+    "from-[#1e3a2f] to-[#0d9488]",
+    "from-[#14532d] to-[#ca8a04]",
+    "from-[#064e3b] to-[#10b981]"
+  ];
+
+  grid.innerHTML = SUBJECTS.map((subject, i) => `
+    <article class="subject-card flex flex-col justify-between">
+
+      <div>
+
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br ${palettes[i]} flex items-center justify-center mb-5">
+          ${subject.icon}
+        </div>
+
+        <h3 class="font-bold text-emerald-950">
+          ${escapeHtml(subject.name)}
+        </h3>
+
+        <p class="mt-3">
+          ${escapeHtml(subject.description)}
+        </p>
+
+      </div>
+
+      <div class="mt-6 grid grid-cols-2 gap-3">
+
+        <button onclick="openExamFolder('${escapeAttr(subject.name)}')"
+          class="bg-emerald-800 hover:bg-emerald-900 text-white font-semibold">
+          Practice Exam
+        </button>
+
+        <button onclick="openFlashFolder('${escapeAttr(subject.name)}')"
+          class="bg-emerald-50 hover:bg-emerald-100 text-emerald-950 font-semibold border border-emerald-200">
+          Flashcards
+        </button>
+
+      </div>
+
+    </article>
+  `).join("");
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+function showView(viewId) {
+  const views = [
+    "viewHome",
+    "viewExamList",
+    "viewExamLobby",
+    "viewExamActive",
+    "viewExamResult",
+    "viewFlashList",
+    "viewFlashLobby",
+    "viewFlashStudy",
+    "viewFlashTest",
+    "viewFlashTestResult"
+  ];
+
+  const isFlashTest = viewId === "viewFlashTest";
+  document.body.classList.toggle("flash-test-locked", isFlashTest);
+
+  document.querySelector("header").classList.toggle(
+    "hidden",
+    viewId !== "viewHome"
+  );
+
+  views.forEach(id => {
+    document.getElementById(id).classList.toggle(
+      "hidden",
+      id !== viewId
+    );
+  });
+
+  if (isFlashTest) {
+    window.scrollTo(0, 0);
+  } else {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+}
+
+function navigateHome() {
+  stopTimer();
+  state.currentSubject = null;
+  state.currentExam = null;
+  showView("viewHome");
+}
+
+/* =====================================
+   MANIFEST LOADER
+===================================== */
+
+async function loadSubjectManifest(folder, subject, fallback) {
+  const encodedSubject = encodeURIComponent(subject);
+  const manifestUrl = `${folder}/${encodedSubject}/manifest.json`;
+
+  try {
+    const res = await fetch(manifestUrl, { cache: "no-store" });
+    if (!res.ok) return fallback;
+
+    const manifest = await res.json();
+    const files = Array.isArray(manifest.files) ? manifest.files : [];
+    if (!files.length) return fallback;
+
+    const loaded = await Promise.all(
+      files.map(async file => {
+        try {
+          const itemRes = await fetch(
+            `${folder}/${encodedSubject}/${encodeURIComponent(file)}`,
+            { cache: "no-store" }
+          );
+          if (!itemRes.ok) return null;
+          return await itemRes.json();
+        } catch {
+          return null;
+        }
+      })
+    );
+
+    const valid = loaded.filter(Boolean);
+    return valid.length ? valid : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+/* =====================================
+   PRACTICE EXAM FOLDER
+===================================== */
+
+async function openExamFolder(subject) {
+  stopTimer();
+  state.currentSubject = subject;
+
+  document.getElementById("examListSubject").textContent = subject;
+
+  const container = document.getElementById("examListContainer");
+
+  container.innerHTML = `
+    <div class="folder-loading">
+      <div class="folder-loading-indicator"></div>
+      Preparing your practice exam library...
+    </div>
+  `;
+
+  showView("viewExamList");
+
+  const fallback = FALLBACK_DATA.exams[subject] || [];
+
+  const exams = await loadSubjectManifest(
+    "Practice Exam",
+    subject,
+    fallback
+  );
+
+  if (
+    state.currentSubject !== subject ||
+    document.getElementById("viewExamList").classList.contains("hidden")
+  ) {
+    return;
+  }
+
+  if (!exams.length) {
+    container.innerHTML = `
+      <div class="folder-empty">
+        <div class="folder-empty-icon">📚</div>
+        <h3>No Practice Exams Available</h3>
+        <p>
+          There are currently no practice exam sets for
+          ${escapeHtml(subject)}. New review materials can be added here.
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = exams.map((exam, index) => {
+
+    const sections = getExamSections(exam);
+    const hasNamedSections = sections.some(s => s.title);
+    const questionCount = getExamQuestionCount(exam);
+
+    const title = exam.title || `${subject} ${index + 1}`;
+    const tag = exam.tag ? String(exam.tag).trim() : "";
+
+    return `
+      <article class="folder-card">
+
+        <div>
+
+          <div class="folder-card-top">
+
+            <div class="folder-card-icon">
+
+              <svg width="23" height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <path d="M8 4h8l4 4v12H4V4h4"/>
+                <path d="M14 4v5h6"/>
+                <path d="M8 13h8M8 17h5"/>
+
+              </svg>
+
+            </div>
+
+            <span class="folder-card-number">
+              EXAM ${String(index + 1).padStart(2, "0")}
+            </span>
+
+          </div>
+
+          <h3>${escapeHtml(title)}</h3>
+
+          ${tag ? `
+            <div class="exam-tag-wrap">
+              <span class="exam-tag-pill">${escapeHtml(tag)}</span>
+            </div>
+          ` : ""}
+
+          <div class="folder-card-meta">
+
+            <span class="folder-meta-item">
+              <span aria-hidden="true">☷</span>
+              ${questionCount} Questions
+            </span>
+
+            ${hasNamedSections ? `
+              <span class="folder-meta-item">
+                <span aria-hidden="true">§</span>
+                ${sections.length} Sections
+              </span>
+            ` : ""}
+
+            <span class="folder-meta-item">
+              <span aria-hidden="true">◷</span>
+              Timed Assessment
+            </span>
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <div class="folder-card-divider"></div>
+
+          <div class="folder-card-action">
+
+            <button
+              type="button"
+              data-exam-index="${index}"
+              ${questionCount === 0 ? "disabled" : ""}
+              ${questionCount === 0
+                ? 'style="opacity:.5;cursor:not-allowed"'
+                : ""}>
+
+              ${questionCount === 0 ? "Unavailable" : "Start Practice Exam"}
+
+              <span class="folder-action-arrow" aria-hidden="true">→</span>
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+    `;
+  }).join("");
+
+  [...container.querySelectorAll("[data-exam-index]")].forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      const exam = exams[Number(button.dataset.examIndex)];
+
+      if (exam && getExamQuestionCount(exam) > 0) {
+        openExamLobby(exam);
+      }
+
+    });
+
+  });
+}
+
+/* =====================================
+   EXAM LOBBY (REDESIGNED WITH SECTIONS)
+===================================== */
+
+function openExamLobby(exam) {
+  stopTimer();
+  state.currentExam = exam;
+
+  document.getElementById("lobbySubject").textContent =
+    state.currentSubject;
+
+  document.getElementById("lobbyTitle").textContent =
+    exam.title || "Practice Exam";
+
+  document.getElementById("lobbyDescription").textContent =
+    exam.description || "Answer all questions before time expires.";
+
+  const sections = getExamSections(exam);
+  const totalQuestions = getExamQuestionCount(exam);
+  const hasMultipleSections = sections.length >= 2;
+
+  const sectionsWrap = document.getElementById("lobbySectionsWrap");
+  const sectionsMeta = document.getElementById("lobbySectionsMeta");
+  const sectionsList = document.getElementById("lobbySectionsList");
+
+  if (hasMultipleSections) {
+    sectionsMeta.textContent = `${sections.length} sections · ${totalQuestions} items total`;
+
+    sectionsList.innerHTML = sections.map((sec, idx) => {
+      const secTitle = sec.title || `Part ${idx + 1}`;
+
+      return `
+        <div class="lobby-section-card">
+          <div class="lobby-section-header">
+            <span class="lobby-section-title">${escapeHtml(secTitle)}</span>
+            <span class="lobby-section-count">${sec.questions.length} ${sec.questions.length === 1 ? "item" : "items"}</span>
+          </div>
+          <div class="lobby-section-actions">
+            <button type="button" class="lobby-btn-take" onclick="openDurationModal(${idx})">
+              Take Exam
+            </button>
+            <button type="button" class="lobby-btn-review" onclick="startExam(${idx}, true)">
+              Review
+            </button>
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    sectionsWrap.classList.remove("hidden");
+  } else {
+    sectionsWrap.classList.add("hidden");
+    sectionsList.innerHTML = "";
+  }
+
+  showView("viewExamLobby");
+}
+
+/* =====================================
+   DURATION MODAL
+===================================== */
+
+function openDurationModal(sectionIndex = null) {
+  state.pendingSectionIndex = sectionIndex;
+  const sections = getExamSections(state.currentExam);
+  const subtitle = sectionIndex !== null && sections[sectionIndex]?.title
+    ? sections[sectionIndex].title
+    : (state.currentExam?.title || "Full Exam");
+
+  document.getElementById("durationModalSubtitle").textContent = subtitle;
+  document.getElementById("timerSelect").value = "3600";
+
+  const modal = document.getElementById("durationModal");
+  modal.classList.remove("hidden");
+  modal.classList.add("flex");
+}
+
+function closeDurationModal() {
+  state.pendingSectionIndex = null;
+  const modal = document.getElementById("durationModal");
+  modal.classList.add("hidden");
+  modal.classList.remove("flex");
+}
+
+document.getElementById("durationCancelBtn")
+  .addEventListener("click", closeDurationModal);
+
+document.getElementById("durationStartBtn")
+  .addEventListener("click", () => {
+    const secIdx = state.pendingSectionIndex;
+    const durationVal = Number(document.getElementById("timerSelect").value);
+    closeDurationModal();
+    startExam(secIdx, false, durationVal);
+  });
+
+document.getElementById("durationModal")
+  .addEventListener("click", event => {
+    if (event.target.id === "durationModal") {
+      closeDurationModal();
+    }
+  });
+
+/* =====================================
+   START EXAM OR REVIEW MODE
+   sectionIndex: null for full exam, number for single section
+   reviewMode: boolean
+   durationSeconds: number (0 = No Timer)
+===================================== */
+
+function startExam(sectionIndex = null, reviewMode = false, durationSeconds = null) {
+  const exam = state.currentExam;
+  const allSections = getExamSections(exam);
+
+  if (!exam || !allSections.length) {
+    return;
+  }
+
+  state.currentSectionIndex = sectionIndex;
+  state.isReviewMode = Boolean(reviewMode);
+  state.userAnswers = {};
+  state.examFinished = false;
+
+  const targetSections = sectionIndex !== null && allSections[sectionIndex]
+    ? [allSections[sectionIndex]]
+    : allSections;
+
+  const flatQuestions = [];
+  state.shuffledSections = targetSections.map(sec => {
+    const qList = state.isReviewMode ? sec.questions : shuffleArray(sec.questions);
+    const prepared = qList.map(question => {
+      const qObj = {
+        sectionTitle: sec.title || null,
+        question: question.question,
+        answer: question.answer,
+        choices: state.isReviewMode ? (question.choices || []) : shuffleArray(question.choices || []),
+        globalIndex: flatQuestions.length
+      };
+      flatQuestions.push(qObj);
+      return qObj;
+    });
+    return {
+      title: sec.title || null,
+      questions: prepared
+    };
+  });
+
+  state.shuffledQuestions = flatQuestions;
+
+  const titleSuffix = sectionIndex !== null && targetSections[0]?.title
+    ? ` — ${targetSections[0].title}`
+    : "";
+  document.getElementById("activeExamTitle").textContent =
+    (exam.title || "Practice Exam") + titleSuffix;
+
+  // Toggle UI elements for Review Mode vs Timed Exam Mode
+  const modeBadge = document.getElementById("activeModeBadge");
+  const timerWrap = document.getElementById("examTimerWrap");
+  const submitWrap = document.getElementById("examSubmitWrap");
+  const reviewExitWrap = document.getElementById("examReviewExitWrap");
+
+  if (state.isReviewMode) {
+    stopTimer();
+    modeBadge.classList.remove("hidden");
+    timerWrap.classList.add("hidden");
+    submitWrap.classList.add("hidden");
+    reviewExitWrap.classList.remove("hidden");
+    document.getElementById("activeProgressText").textContent =
+      `Review Mode · Showing correct answers (${flatQuestions.length} items)`;
+  } else {
+    const selected = durationSeconds !== null
+      ? Number(durationSeconds)
+      : Number(document.getElementById("timerSelect").value);
+
+    modeBadge.classList.add("hidden");
+    submitWrap.classList.remove("hidden");
+    reviewExitWrap.classList.add("hidden");
+    updateAnsweredCounter();
+    stopTimer();
+
+    if (selected === 0) {
+      // No Timer
+      timerWrap.classList.add("hidden");
+    } else {
+      state.timerRemaining = selected || 3600;
+      timerWrap.classList.remove("hidden");
+      updateTimerDisplay();
+
+      state.timerInterval = setInterval(() => {
+        state.timerRemaining--;
+        updateTimerDisplay();
+
+        if (state.timerRemaining <= 0) {
+          stopTimer();
+          finishExam();
+        }
+      }, 1000);
+    }
+  }
+
+  renderExamQuestions();
+  showView("viewExamActive");
+}
+
+function renderExamQuestions() {
+  const form = document.getElementById("examQuestionsForm");
+
+  form.innerHTML = state.shuffledSections.map(section => {
+    const headerHtml = section.title ? `
+      <div class="exam-section-banner">
+        <span class="exam-section-banner-title">${escapeHtml(section.title)}</span>
+        <span class="exam-section-banner-count">${section.questions.length} ${section.questions.length === 1 ? "Question" : "Questions"}</span>
+      </div>
+    ` : "";
+
+    const questionsHtml = section.questions.map(question => {
+      const index = question.globalIndex;
+      return `
+        <div class="question-card rounded-2xl bg-white border border-emerald-100 space-y-4">
+
+          <div class="flex items-start gap-3">
+
+            <span class="shrink-0 w-9 h-9 rounded-lg bg-emerald-800 text-white font-bold text-sm flex items-center justify-center">
+              ${index + 1}
+            </span>
+
+            <h3 class="pt-1">
+              ${escapeHtml(question.question)}
+            </h3>
+
+          </div>
+
+          <div class="space-y-2.5 sm:pl-12">
+
+            ${question.choices.map((choice, choiceIndex) => {
+
+              const inputId = `q_${index}_c_${choiceIndex}`;
+              const isCorrect = state.isReviewMode && choice === question.answer;
+
+              if (state.isReviewMode) {
+                return `
+                  <div class="choice-option ${isCorrect ? "review-correct" : ""} flex items-center gap-3 p-3.5">
+                    <span class="choice-text">${escapeHtml(choice)}</span>
+                    ${isCorrect ? `<span class="review-answer-badge">✓ Correct Answer</span>` : ""}
+                  </div>
+                `;
+              }
+
+              return `
+                <label for="${inputId}" class="choice-option flex items-center gap-3 p-3.5 cursor-pointer">
+
+                  <input
+                    id="${inputId}"
+                    type="radio"
+                    name="question_${index}"
+                    value="${escapeAttr(choice)}"
+                    onchange="recordAnswer(${index}, this.value)"
+                    class="w-4 h-4">
+
+                  <span>${escapeHtml(choice)}</span>
+
+                </label>
+              `;
+
+            }).join("")}
+
+          </div>
+
+        </div>
+      `;
+    }).join("");
+
+    return headerHtml + questionsHtml;
+  }).join("");
+}
+
+function recordAnswer(index, value) {
+  state.userAnswers[index] = value;
+  updateAnsweredCounter();
+}
+
+function updateAnsweredCounter() {
+  const total = state.shuffledQuestions.length;
+  const answered = Object.keys(state.userAnswers).length;
+
+  document.getElementById("activeProgressText").textContent =
+    `${answered} of ${total} answered`;
+}
+
+function updateTimerDisplay() {
+  const seconds = Math.max(0, state.timerRemaining);
+
+  const minutes = Math.floor(seconds / 60);
+  const remaining = seconds % 60;
+
+  document.getElementById("examTimerDisplay").textContent =
+    `${String(minutes).padStart(2,"0")}:${String(remaining).padStart(2,"0")}`;
+}
+
+function stopTimer() {
+  if (state.timerInterval) {
+    clearInterval(state.timerInterval);
+    state.timerInterval = null;
+  }
+}
+
+function confirmExitExam() {
+  if (state.isReviewMode) {
+    openExamLobby(state.currentExam);
+    return;
+  }
+
+  openConfirmModal(
+    "Exit Exam?",
+    "Are you sure you want to leave this exam? Your current progress will not be graded.",
+    () => {
+      stopTimer();
+      openExamLobby(state.currentExam);
+    }
+  );
+}
+
+function confirmSubmitExam() {
+  if (state.examFinished || state.isReviewMode) return;
+
+  const total = state.shuffledQuestions.length;
+  const answered = Object.keys(state.userAnswers).length;
+
+  openConfirmModal(
+    "Submit Exam?",
+    `You have answered ${answered} out of ${total} questions. Do you want to submit and view your results?`,
+    () => {
+      stopTimer();
+      finishExam();
+    }
+  );
+}
+
+function finishExam() {
+  if (state.examFinished) return;
+
+  state.examFinished = true;
+  stopTimer();
+
+  const total = state.shuffledQuestions.length;
+  let correct = 0;
+
+  const summary = state.shuffledSections.map(section => {
+    const headerHtml = section.title ? `
+      <div class="exam-section-banner">
+        <span class="exam-section-banner-title">${escapeHtml(section.title)}</span>
+        <span class="exam-section-banner-count">${section.questions.length} Questions</span>
+      </div>
+    ` : "";
+
+    const itemsHtml = section.questions.map(question => {
+      const index = question.globalIndex;
+      const userAnswer = state.userAnswers[index] || "No answer";
+      const isCorrect = userAnswer === question.answer;
+
+      if (isCorrect) correct++;
+
+      return `
+        <div class="result-item-card rounded-2xl bg-white border ${isCorrect ? "border-emerald-200" : "border-rose-200"} p-5 space-y-2">
+
+          <p class="font-bold text-emerald-950 leading-relaxed">
+            ${index + 1}. ${escapeHtml(question.question)}
+          </p>
+
+          <p class="text-sm ${isCorrect ? "text-emerald-700" : "text-rose-700"} font-semibold">
+            Your Answer: ${escapeHtml(userAnswer)}
+          </p>
+
+          <p class="text-sm text-emerald-900 font-semibold">
+            Correct Answer: ${escapeHtml(question.answer)}
+          </p>
+
+        </div>
+      `;
+    }).join("");
+
+    return headerHtml + itemsHtml;
+  }).join("");
+
+  const percentage = total
+    ? Math.round((correct / total) * 100)
+    : 0;
+
+  const passed = percentage >= 75;
+
+  document.getElementById("resultExamTitle").textContent =
+    state.currentExam.title;
+
+  document.getElementById("resultScore").textContent =
+    `${percentage}%`;
+
+  const badge = document.getElementById("resultBadge");
+
+  badge.textContent = passed
+    ? "PASSED · 75% PASSING RATE"
+    : "NEEDS REVIEW · 75% PASSING RATE";
+
+  badge.className =
+    `inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold ${
+      passed
+        ? "bg-emerald-100 text-emerald-900"
+        : "bg-rose-100 text-rose-900"
+    }`;
+
+  document.getElementById("resultBreakdown").textContent =
+    `${correct} of ${total} correct answers`;
+
+  document.getElementById("resultSummaryList").innerHTML = summary;
+
+  showView("viewExamResult");
+}
+
+function retakeExam() {
+  openDurationModal(state.currentSectionIndex);
+}
+
+/* =====================================
+   FLASHCARD FOLDER
+===================================== */
+
+async function openFlashFolder(subject) {
+  state.currentSubject = subject;
+
+  document.getElementById("flashListSubject").textContent = subject;
+
+  const container = document.getElementById("flashListContainer");
+
+  container.innerHTML = `
+    <div class="folder-loading">
+      <div class="folder-loading-indicator"></div>
+      Preparing your flashcard collection...
+    </div>
+  `;
+
+  showView("viewFlashList");
+
+  const fallback = FALLBACK_DATA.flashcards[subject] || [];
+
+  const sets = await loadSubjectManifest(
+    "Flashcards",
+    subject,
+    fallback
+  );
+
+  if (
+    state.currentSubject !== subject ||
+    document.getElementById("viewFlashList").classList.contains("hidden")
+  ) {
+    return;
+  }
+
+  if (!sets.length) {
+    container.innerHTML = `
+      <div class="folder-empty">
+        <div class="folder-empty-icon">▤</div>
+        <h3>No Flashcard Sets Available</h3>
+        <p>
+          There are currently no flashcard collections for
+          ${escapeHtml(subject)}. New study sets can be added here.
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = sets.map((set, index) => {
+
+    const cards = Array.isArray(set.cards) ? set.cards : [];
+    const cardCount = cards.length;
+    const title = set.title || `${subject} ${index + 1}`;
+
+    return `
+      <article class="folder-card">
+
+        <div>
+
+          <div class="folder-card-top">
+
+            <div class="folder-card-icon flash">
+
+              <svg width="23" height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <rect x="4" y="5" width="13" height="15" rx="2"/>
+                <path d="M8 3h10a2 2 0 0 1 2 2v13"/>
+                <path d="M8 10h5M8 14h5"/>
+
+              </svg>
+
+            </div>
+
+            <span class="folder-card-number">
+              SET ${String(index + 1).padStart(2, "0")}
+            </span>
+
+          </div>
+
+          <h3>${escapeHtml(title)}</h3>
+
+          <p class="folder-card-description">
+            Review essential terms, concepts, and definitions through
+            an active-recall study session.
+          </p>
+
+          <div class="folder-card-meta">
+
+            <span class="folder-meta-item">
+              <span aria-hidden="true">▤</span>
+              ${cardCount} Flashcards
+            </span>
+
+            <span class="folder-meta-item">
+              <span aria-hidden="true">↻</span>
+              Self-Paced Review
+            </span>
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <div class="folder-card-divider"></div>
+
+          <div class="folder-card-action">
+
+            <button
+              type="button"
+              data-set-index="${index}"
+              ${cardCount === 0 ? "disabled" : ""}
+              ${cardCount === 0
+                ? 'style="opacity:.5;cursor:not-allowed"'
+                : ""}>
+
+              ${cardCount === 0 ? "Unavailable" : "Review Flashcards"}
+
+              <span class="folder-action-arrow" aria-hidden="true">→</span>
+
+            </button>
+
+            <button
+              type="button"
+              class="secondary-action"
+              data-test-index="${index}"
+              ${cardCount === 0 ? "disabled" : ""}
+              ${cardCount === 0
+                ? 'style="opacity:.5;cursor:not-allowed"'
+                : ""}>
+
+              Test Your Knowledge
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+    `;
+  }).join("");
+
+  [...container.querySelectorAll("[data-set-index]")].forEach(button => {
+    button.addEventListener("click", () => {
+      const set = sets[Number(button.dataset.setIndex)];
+      if (set && Array.isArray(set.cards) && set.cards.length) {
+        openFlashLobby(set);
+      }
+    });
+  });
+
+  [...container.querySelectorAll("[data-test-index]")].forEach(button => {
+    button.addEventListener("click", () => {
+      const set = sets[Number(button.dataset.testIndex)];
+      if (set && Array.isArray(set.cards) && set.cards.length) {
+        startFlashTest(set);
+      }
+    });
+  });
+}
+
+/* =====================================
+   FLASHCARD CONFIGURATION LOBBY
+===================================== */
+
+function openFlashLobby(set) {
+  state.currentFlashSet = set;
+
+  document.getElementById("flashLobbySubject").textContent =
+    state.currentSubject;
+
+  document.getElementById("flashLobbyTitle").textContent =
+    set.title || "Flashcard Set";
+
+  const count = Array.isArray(set.cards) ? set.cards.length : 0;
+  document.getElementById("flashLobbyDescription").textContent =
+    set.description ||
+    `This deck contains ${count} flashcard${count === 1 ? "" : "s"}. Configure your study preferences below before starting.`;
+
+  document.getElementById("flashShuffleToggle").checked = false;
+  document.getElementById("flashReverseToggle").checked = false;
+
+  showView("viewFlashLobby");
+}
+
+function startFlashStudy() {
+  const set = state.currentFlashSet;
+  if (!set || !Array.isArray(set.cards) || !set.cards.length) return;
+
+  const shuffle = document.getElementById("flashShuffleToggle").checked;
+  const reverse = document.getElementById("flashReverseToggle").checked;
+
+  state.flashShuffled = shuffle;
+  state.flashReversed = reverse;
+  state.flashDeck = shuffle ? shuffleArray(set.cards) : [...set.cards];
+  state.flashIndex = 0;
+  state.flashFlipped = false;
+
+  document.getElementById("flashStudySubject").textContent =
+    state.currentSubject;
+
+  document.getElementById("flashStudyTitle").textContent =
+    set.title || "Flashcard Review";
+
+  const modes = [];
+  if (shuffle) modes.push("Shuffled");
+  if (reverse) modes.push("Reversed");
+  document.getElementById("flashModeIndicator").textContent =
+    modes.length ? `Mode: ${modes.join(" · ")}` : "Mode: Standard Order";
+
+  renderFlashcard();
+  showView("viewFlashStudy");
+}
+
+/* =====================================
+   FLASHCARD REVIEWER & SWIPE
+===================================== */
+
+function renderFlashcard() {
+  const inner = document.getElementById("flashcardInner");
+
+  inner.classList.toggle("flipped", state.flashFlipped);
+
+  if (!state.flashDeck.length) {
+    document.getElementById("flashFrontText").textContent =
+      "No cards in this set.";
+
+    document.getElementById("flashBackText").textContent = "";
+
+    document.getElementById("flashCounter").textContent =
+      "Card 0 of 0";
+
+    return;
+  }
+
+  const card = state.flashDeck[state.flashIndex];
+
+  document.getElementById("flashFrontLabel").textContent =
+    state.flashReversed ? "Back (Reversed)" : "Front";
+
+  document.getElementById("flashBackLabel").textContent =
+    state.flashReversed ? "Front (Reversed)" : "Back";
+
+  document.getElementById("flashFrontText").textContent =
+    state.flashReversed ? card.back : card.front;
+
+  document.getElementById("flashBackText").textContent =
+    state.flashReversed ? card.front : card.back;
+
+  document.getElementById("flashCounter").textContent =
+    `Card ${state.flashIndex + 1} of ${state.flashDeck.length}`;
+}
+
+function flipFlashcard() {
+  if (!state.flashDeck.length) return;
+
+  state.flashFlipped = !state.flashFlipped;
+
+  document.getElementById("flashcardInner")
+    .classList.toggle("flipped", state.flashFlipped);
+}
+
+function animateSwipeChange(direction, callback) {
+  const wrap = document.getElementById("flashSwipeContainer");
+  if (!wrap) {
+    callback();
+    return;
+  }
+
+  wrap.style.transform = `translateX(${direction === "left" ? "-48px" : "48px"})`;
+  wrap.style.opacity = "0";
+
+  setTimeout(() => {
+    callback();
+    wrap.style.transition = "none";
+    wrap.style.transform = `translateX(${direction === "left" ? "48px" : "-48px"})`;
+
+    requestAnimationFrame(() => {
+      wrap.style.transition = "transform .22s ease, opacity .22s ease";
+      wrap.style.transform = "translateX(0)";
+      wrap.style.opacity = "1";
+    });
+  }, 150);
+}
+
+function nextFlashcard() {
+  if (!state.flashDeck.length) return;
+
+  animateSwipeChange("left", () => {
+    state.flashFlipped = false;
+    state.flashIndex = (state.flashIndex + 1) % state.flashDeck.length;
+    renderFlashcard();
+  });
+}
+
+function prevFlashcard() {
+  if (!state.flashDeck.length) return;
+
+  animateSwipeChange("right", () => {
+    state.flashFlipped = false;
+    state.flashIndex =
+      (state.flashIndex - 1 + state.flashDeck.length) % state.flashDeck.length;
+    renderFlashcard();
+  });
+}
+
+function initFlashcardSwipe() {
+  const perspective = document.getElementById("flashcardPerspective");
+  if (!perspective) return;
+
+  let startX = 0;
+  let startY = 0;
+  let tracking = false;
+  const SWIPE_THRESHOLD = 55;
+
+  perspective.addEventListener("pointerdown", e => {
+    startX = e.clientX;
+    startY = e.clientY;
+    tracking = true;
+  });
+
+  perspective.addEventListener("pointerup", e => {
+    if (!tracking) return;
+    tracking = false;
+
+    const dx = e.clientX - startX;
+    const dy = e.clientY - startY;
+
+    if (Math.abs(dx) >= SWIPE_THRESHOLD && Math.abs(dx) > Math.abs(dy)) {
+      if (dx < 0) {
+        nextFlashcard();
+      } else {
+        prevFlashcard();
+      }
+    } else if (Math.abs(dx) < 12 && Math.abs(dy) < 12) {
+      flipFlashcard();
+    }
+  });
+
+  perspective.addEventListener("pointercancel", () => {
+    tracking = false;
+  });
+}
+
+/* =====================================
+   FLASHCARD TEST YOUR KNOWLEDGE
+===================================== */
+
+function startFlashTest(set) {
+  if (!set || !Array.isArray(set.cards) || !set.cards.length) return;
+
+  state.currentFlashSet = set;
+  state.flashTestDeck = shuffleArray(set.cards);
+  state.flashTestIndex = 0;
+  state.flashTestAnswers = set.cards.map(() => "");
+  state.flashTestShift = false;
+
+  document.getElementById("flashTestSubject").textContent =
+    state.currentSubject;
+
+  document.getElementById("flashTestTitle").textContent =
+    set.title || "Test Your Knowledge";
+
+  renderFlashTestCard();
+  showView("viewFlashTest");
+}
+
+function renderFlashTestCard() {
+  const total = state.flashTestDeck.length;
+  const current = state.flashTestDeck[state.flashTestIndex];
+
+  document.getElementById("flashTestCounter").textContent =
+    `Card ${state.flashTestIndex + 1} of ${total}`;
+
+  document.getElementById("flashTestPrompt").textContent =
+    current.back || "";
+
+  updateFlashTestAnswerDisplay();
+
+  const nextBtn = document.getElementById("flashTestNextBtn");
+  if (nextBtn) {
+    nextBtn.textContent =
+      state.flashTestIndex === total - 1 ? "Finish" : "Next";
+  }
+
+  const prevBtn = document.getElementById("flashTestPrevBtn");
+  if (prevBtn) {
+    prevBtn.disabled = state.flashTestIndex === 0;
+    prevBtn.style.opacity = state.flashTestIndex === 0 ? ".45" : "1";
+  }
+}
+
+function clearFlashTestAnswer() {
+  state.flashTestAnswers[state.flashTestIndex] = "";
+  updateFlashTestAnswerDisplay();
+}
+
+function updateFlashTestAnswerDisplay() {
+  const displayEl = document.getElementById("flashTestAnswerText");
+  if (!displayEl) return;
+
+  const current = state.flashTestAnswers[state.flashTestIndex] || "";
+  if (current.length === 0) {
+    displayEl.textContent = "Tap keys below to type your answer...";
+    displayEl.className = "built-in-answer-placeholder";
+  } else {
+    displayEl.textContent = current;
+    displayEl.className = "";
+  }
+}
+
+function prevFlashTestCard() {
+  if (state.flashTestIndex <= 0) return;
+  state.flashTestIndex--;
+  renderFlashTestCard();
+}
+
+function initBuiltInKeyboard() {
+  const kb = document.getElementById("builtInKeyboard");
+  if (!kb) return;
+
+  const rows = [
+    ["q","w","e","r","t","y","u","i","o","p"],
+    ["a","s","d","f","g","h","j","k","l"],
+    ["SHIFT","z","x","c","v","b","n","m","BKSP"],
+    ["SPACE","-","'"]
+  ];
+
+  kb.innerHTML = rows.map(row => `
+    <div class="built-in-kb-row">
+      ${row.map(key => {
+        if (key === "SHIFT") {
+          return `<button type="button" class="built-in-key fn-key" data-key="SHIFT" aria-label="Shift">⇧</button>`;
+        }
+        if (key === "BKSP") {
+          return `<button type="button" class="built-in-key fn-key" data-key="BKSP" aria-label="Backspace">⌫</button>`;
+        }
+        if (key === "SPACE") {
+          return `<button type="button" class="built-in-key space-key" data-key="SPACE">Space</button>`;
+        }
+        return `<button type="button" class="built-in-key" data-key="${escapeAttr(key)}">${escapeHtml(key)}</button>`;
+      }).join("")}
+    </div>
+  `).join("");
+
+  kb.addEventListener("click", e => {
+    const btn = e.target.closest("[data-key]");
+    if (!btn) return;
+    handleBuiltInKey(btn.dataset.key);
+  });
+}
+
+function handleBuiltInKey(key) {
+  const idx = state.flashTestIndex;
+  const current = state.flashTestAnswers[idx] || "";
+
+  if (key === "SHIFT") {
+    state.flashTestShift = !state.flashTestShift;
+    const shiftBtn = document.querySelector('#builtInKeyboard [data-key="SHIFT"]');
+    if (shiftBtn) {
+      shiftBtn.classList.toggle("shift-active", state.flashTestShift);
+    }
+    document.querySelectorAll('#builtInKeyboard [data-key]').forEach(btn => {
+      const k = btn.dataset.key;
+      if (k.length === 1 && /[a-z]/i.test(k)) {
+        btn.textContent = state.flashTestShift ? k.toUpperCase() : k.toLowerCase();
+      }
+    });
+    return;
+  }
+
+  if (key === "BKSP") {
+    state.flashTestAnswers[idx] = current.slice(0, -1);
+    updateFlashTestAnswerDisplay();
+    return;
+  }
+
+  if (key === "SPACE") {
+    if (!current.endsWith(" ")) {
+      state.flashTestAnswers[idx] = current + " ";
+      updateFlashTestAnswerDisplay();
+    }
+    return;
+  }
+
+  const char = /[a-z]/i.test(key) && state.flashTestShift
+    ? key.toUpperCase()
+    : key;
+
+  state.flashTestAnswers[idx] = current + char;
+  updateFlashTestAnswerDisplay();
+
+  if (state.flashTestShift && /[a-z]/i.test(key)) {
+    handleBuiltInKey("SHIFT");
+  }
+}
+
+function submitFlashTestAnswer() {
+  if (state.flashTestIndex < state.flashTestDeck.length - 1) {
+    state.flashTestIndex++;
+    renderFlashTestCard();
+  } else {
+    finishFlashTest();
+  }
+}
+
+function finishFlashTest() {
+  const total = state.flashTestDeck.length;
+  let correct = 0;
+
+  const summary = state.flashTestDeck.map((card, index) => {
+    const prompt = card.back || "";
+    const correctAnswer = card.front || "";
+    const userAnswer = (state.flashTestAnswers[index] || "").trim();
+
+    const normalizedUser = userAnswer.toLowerCase();
+    const normalizedCorrect = correctAnswer.trim().toLowerCase();
+    const isCorrect = normalizedUser !== "" && normalizedUser === normalizedCorrect;
+
+    if (isCorrect) correct++;
+
+    return `
+      <div class="rounded-2xl bg-white border ${isCorrect ? "border-emerald-200" : "border-rose-200"} p-5 space-y-2">
+        <p class="font-bold text-emerald-950 leading-relaxed">
+          ${index + 1}. ${escapeHtml(prompt)}
+        </p>
+        <p class="text-sm ${isCorrect ? "text-emerald-700" : "text-rose-700"} font-semibold">
+          Your Answer: ${escapeHtml(userAnswer || "No answer")}
+        </p>
+        <p class="text-sm text-emerald-900 font-semibold">
+          Correct Answer: ${escapeHtml(correctAnswer)}
+        </p>
+      </div>
+    `;
+  }).join("");
+
+  const percentage = total ? Math.round((correct / total) * 100) : 0;
+  const passed = percentage >= 75;
+
+  document.getElementById("flashTestResultTitle").textContent =
+    state.currentFlashSet.title || "Test Your Knowledge";
+
+  document.getElementById("flashTestResultScore").textContent =
+    `${percentage}%`;
+
+  const badge = document.getElementById("flashTestResultBadge");
+  badge.textContent = passed
+    ? "PASSED · 75% PASSING RATE"
+    : "NEEDS REVIEW · 75% PASSING RATE";
+
+  badge.className =
+    `inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold ${
+      passed
+        ? "bg-emerald-100 text-emerald-900"
+        : "bg-rose-100 text-rose-900"
+    }`;
+
+  document.getElementById("flashTestResultBreakdown").textContent =
+    `${correct} of ${total} correct answers`;
+
+  document.getElementById("flashTestSummaryList").innerHTML = summary;
+
+  showView("viewFlashTestResult");
+}
+
+function confirmExitFlashTest() {
+  openConfirmModal(
+    "Exit Test?",
+    "Are you sure you want to leave this test? Your current answers will not be saved.",
+    () => {
+      openFlashFolder(state.currentSubject);
+    }
+  );
+}
+
+/* =====================================
+   CONFIRMATION MODAL
+===================================== */
+
+let pendingModalAction = null;
+
+function openConfirmModal(title, message, action) {
+  pendingModalAction = action;
+
+  document.getElementById("modalTitle").textContent = title;
+  document.getElementById("modalMessage").textContent = message;
+
+  const modal = document.getElementById("confirmModal");
+
+  modal.classList.remove("hidden");
+  modal.classList.add("flex");
+}
+
+function closeConfirmModal() {
+  pendingModalAction = null;
+
+  const modal = document.getElementById("confirmModal");
+
+  modal.classList.add("hidden");
+  modal.classList.remove("flex");
+}
+
+document.getElementById("modalCancelBtn")
+  .addEventListener("click", closeConfirmModal);
+
+document.getElementById("modalConfirmBtn")
+  .addEventListener("click", () => {
+
+    const action = pendingModalAction;
+
+    closeConfirmModal();
+
+    if (typeof action === "function") {
+      action();
+    }
+  });
+
+document.getElementById("confirmModal")
+  .addEventListener("click", event => {
+    if (event.target.id === "confirmModal") {
+      closeConfirmModal();
+    }
+  });
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    const durationModal = document.getElementById("durationModal");
+    if (!durationModal.classList.contains("hidden")) {
+      closeDurationModal();
+      return;
+    }
+
+    const modal = document.getElementById("confirmModal");
+    if (!modal.classList.contains("hidden")) {
+      closeConfirmModal();
+    }
+  }
+});
+
+/* =====================================
+   UTILITIES
+===================================== */
+
+function shuffleArray(array) {
+  const copy = [...array];
+
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+
+  return copy;
+}
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function escapeAttr(value) {
+  return escapeHtml(value);
+}
+
+</script>
+
+</body>
+</html>
